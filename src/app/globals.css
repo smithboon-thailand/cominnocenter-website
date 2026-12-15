@@ -250,3 +250,16 @@ html[lang="zh-Hans"] .font-sans {
 @media (prefers-reduced-motion: reduce) {
   .insight-pulse { animation: none; display: none; }
 }
+
+/* เข้าหน้าใหม่แบบนุ่ม (ช่วงที่ 2 · ธ.ค. 2569) — ทุกหน้ามี <main> ของตัวเอง เปลี่ยนหน้าแล้ว
+   main ถูก mount ใหม่ animation จึงเล่นซ้ำเอง ไม่ต้องพึ่ง View Transitions API
+   - เริ่มที่ opacity .6 ไม่ใช่ 0: องค์ประกอบที่ opacity 0 ไม่ถูกนับเป็น LCP จนกว่าจะเห็น
+   - ไม่ใช้ fill-mode forwards และปลายทางเป็น transform:none — transform ที่ค้างอยู่จะทำให้
+     ลูกที่เป็น position:fixed (lightbox ของแกลเลอรี) ยึดกับ main แทนจอ */
+@keyframes page-enter {
+  from { opacity: 0.6; transform: translate3d(0, 10px, 0); }
+  to   { opacity: 1;   transform: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  main { animation: page-enter 320ms cubic-bezier(0.2, 0, 0, 1) backwards; }
+}

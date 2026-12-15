@@ -124,7 +124,7 @@ export default function ChineseHomePage() {
       </div>
 
       {/* ตัวเลขจริงจากข้อมูล ไม่ใช่คำโฆษณา (Rigorous — PART A1) */}
-      <section className="mx-auto max-w-7xl px-6 py-24">
+      <section className="mx-auto max-w-7xl px-6 py-16 md:py-24">
         <div className="grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-4">
           <Stat value={projects.length} unit="个项目" label="已完成的项目" />
           <Stat value={partners.length} unit="家机构" label="合作伙伴" delay={120} />
@@ -134,7 +134,7 @@ export default function ChineseHomePage() {
       </section>
 
       <section className="border-y border-ink-300 bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-24">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SectionHeader
               locale="zh"
@@ -164,7 +164,7 @@ export default function ChineseHomePage() {
       </section>
 
       {/* ความเชี่ยวชาญ — Ink ล้วน ไม่ใช้สี SDG */}
-      <section className="mx-auto max-w-7xl px-6 py-24">
+      <section className="mx-auto max-w-7xl px-6 py-16 md:py-24">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <SectionHeader
             locale="zh"
@@ -200,7 +200,7 @@ export default function ChineseHomePage() {
 
       {/* ผู้บริหารศูนย์ — การ์ดลิงก์ไปประวัติเต็มบนหน้าเกี่ยวกับเรา (ไม่ใช้สี SDG, PART H) */}
       <section className="border-y border-ink-300 bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-24">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SectionHeader
               locale="zh"
@@ -253,7 +253,7 @@ export default function ChineseHomePage() {
           src="/images/home/cta-bg.webp"
           video={{ webm: "/videos/cta-loop.webm", mp4: "/videos/cta-loop.mp4" }}
         />
-        <div className="relative mx-auto max-w-7xl px-6 py-24 text-center">
+        <div className="relative mx-auto max-w-7xl px-6 py-16 md:py-24 text-center">
           <SectionIcon role="invite" onDark className="mx-auto mb-4 h-9 w-9" />
           <h2 className="text-h2-m md:text-h2 text-white">
             有需要切实成效的传播难题吗？

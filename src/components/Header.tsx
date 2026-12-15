@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import SiteSearch from "@/components/search/SiteSearch";
+import BottomNav from "@/components/ui/BottomNav";
 import { HTML_LANG, localePath, type Locale } from "@/lib/locale";
 
 type PageKey =
@@ -143,6 +144,7 @@ export default function Header({ active, locale = "th", switchHrefs }: HeaderPro
       : "text-neutral-800 text-lg hover:text-pink-500 transition-colors";
 
   return (
+    <>
     <header className="sticky top-0 z-50 bg-neutral-50/95 backdrop-blur-md border-b border-neutral-200">
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
         <Link
@@ -265,5 +267,7 @@ export default function Header({ active, locale = "th", switchHrefs }: HeaderPro
         </div>
       )}
     </header>
+    <BottomNav locale={locale} active={active} />
+    </>
   );
 }

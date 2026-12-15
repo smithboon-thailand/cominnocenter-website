@@ -65,7 +65,7 @@ export default function CollaboratePage() {
       </section>
 
       <section className="border-y border-ink-300 bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-24">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-5">
             <div className="lg:col-span-3">
               <SectionHeader

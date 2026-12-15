@@ -8,7 +8,8 @@ const LABEL = { th: "กลับขึ้นด้านบน", en: "Back to t
 /**
  * ปุ่มกลับขึ้นบน — โผล่เมื่อเลื่อนลงเกินสองจอ (ธ.ค. 2569)
  * หลายหน้ายาวเกิน 10 จอมือถือ (ผลงาน · งานวิจัย · เกี่ยวกับเรา) และเมนูอยู่บนสุดที่เดียว
- * วางมุมขวาล่าง สูงจากขอบพอไม่ทับแถบคุกกี้ (z ต่ำกว่าแถบคุกกี้และ header ซึ่งเป็น z-50)
+ * วางมุมขวาล่าง — จอเล็กยกขึ้นเหนือแถบเมนูล่าง (BottomNav สูง 56px)
+ * สูงจากขอบพอไม่ทับแถบคุกกี้ (z ต่ำกว่าแถบคุกกี้และ header ซึ่งเป็น z-50)
  */
 export default function BackToTop({ locale }: { locale: Locale }) {
   const [show, setShow] = useState(false);
@@ -38,7 +39,7 @@ export default function BackToTop({ locale }: { locale: Locale }) {
         const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         window.scrollTo({ top: 0, behavior: reduced ? "auto" : "smooth" });
       }}
-      className={`fixed bottom-5 right-4 z-40 flex h-12 w-12 items-center justify-center rounded-full border border-ink-300 bg-white text-ink-900 shadow-[0_2px_12px_rgba(0,0,0,0.12)] transition-[opacity,transform] duration-200 ease-brand hover:border-pink-700 hover:text-pink-700 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)] motion-reduce:transition-none md:bottom-8 md:right-8 ${
+      className={`fixed bottom-[4.75rem] right-4 z-40 flex h-12 w-12 items-center justify-center rounded-full border border-ink-300 bg-white text-ink-900 shadow-[0_2px_12px_rgba(0,0,0,0.12)] transition-[opacity,transform] duration-200 ease-brand hover:border-pink-700 hover:text-pink-700 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)] motion-reduce:transition-none md:bottom-8 md:right-8 ${
         show ? "opacity-100" : "pointer-events-none translate-y-2 opacity-0"
       }`}
     >

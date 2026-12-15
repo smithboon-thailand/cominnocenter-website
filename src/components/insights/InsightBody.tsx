@@ -1,3 +1,4 @@
+import ArticleNav from "@/components/ui/ArticleNav";
 import type { InsightBlock } from "@/data/insights";
 import InsightChart from "@/components/insights/InsightChart";
 import Link from "next/link";
@@ -35,7 +36,8 @@ export default function InsightBody({
   palette?: Palette;
 }) {
   return (
-    <div className="space-y-6">
+    <div className="space-y-6" data-toc-root>
+      <ArticleNav locale={locale} />
       {blocks.map((b, i) => {
         if (b.kind === "h2")
           return (

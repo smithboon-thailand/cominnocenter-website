@@ -96,7 +96,7 @@ export default function ImpactPage() {
       </Suspense>
 
       <section className="bg-ink-900">
-        <div className="mx-auto max-w-7xl px-6 py-24 text-center">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24 text-center">
           <SectionIcon role="invite" onDark className="mx-auto mb-4 h-9 w-9" />
           <h2 className="text-h2-m md:text-h2 text-white">
             อยากสร้างผลลัพธ์แบบนี้กับเป้าหมายของคุณ
