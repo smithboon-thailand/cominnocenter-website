@@ -73,15 +73,22 @@ export default function VideoShowcase({
   const select = (id: string) => {
     setActiveId(id);
     setPlaying(false);
+    // จอเล็ก: รายการเป็นแถวปัดซ้ายขวาอยู่ใต้จอหลัก ถ้าจอหลักเลื่อนพ้นไปแล้ว
+    // ผู้ใช้จะกดเลือกแล้วไม่เห็นอะไรเปลี่ยน จึงพากลับขึ้นไปหาจอหลัก
+    const stage = stageRef.current;
+    if (stage && stage.getBoundingClientRect().top < 0) {
+      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      stage.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+    }
   };
 
   return (
-    <div className="grid gap-8 lg:grid-cols-12 lg:gap-10">
+    <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-10">
       {/* จอหลัก */}
-      <div className="lg:col-span-7">
+      <div className="min-w-0 lg:col-span-7">
         <div
           ref={stageRef}
-          className="relative aspect-video overflow-hidden rounded-lg border border-ink-300 bg-ink-900"
+          className="relative aspect-video scroll-mt-24 overflow-hidden rounded-lg border border-ink-300 bg-ink-900"
         >
           {playing ? (
             <iframe
@@ -164,20 +171,23 @@ export default function VideoShowcase({
         </div>
       </div>
 
-      {/* รายการเลือก */}
+      {/* รายการเลือก — จอเล็กเป็นแถวปัดซ้ายขวา (เดิมเรียงลงมา 25 รายการ ยาว 6 จอมือถือ)
+          จอ lg ขึ้นไปเป็นรายการแนวตั้งข้างจอหลักเหมือนเดิม */}
       <ul
-        className="space-y-1 lg:col-span-5 lg:max-h-[520px] lg:overflow-y-auto lg:pr-1"
+        className="-mx-6 flex min-w-0 snap-x snap-mandatory gap-2 overflow-x-auto px-6 pb-3 [scrollbar-width:thin] lg:col-span-5 lg:mx-0 lg:block lg:max-h-[520px] lg:snap-none lg:space-y-1 lg:overflow-x-visible lg:overflow-y-auto lg:px-0 lg:pb-0 lg:pr-1"
         aria-label={t.listLabel}
       >
         {videos.map((video) => {
           const isActive = video.id === active.id;
           return (
-            <li key={video.id}>
+            <li key={video.id} className="w-[220px] shrink-0 snap-start lg:w-auto">
               <button
                 type="button"
                 onClick={() => select(video.id)}
                 aria-current={isActive ? "true" : undefined}
-                className={`group grid w-full grid-cols-[104px_1fr] items-start gap-4 rounded-lg border p-2 text-left transition-colors duration-150 ease-brand focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)] ${
+                // relative จำเป็น: ข้างในมี sr-only ซึ่งเป็น position:absolute ถ้าปุ่มไม่เป็น
+                // containing block มันจะหลุดออกนอกแถวเลื่อนไปดันหน้าทั้งหน้าให้ล้นจอ (วัดได้ 6,873px)
+                className={`group relative grid h-full w-full grid-cols-1 content-start items-start gap-2 rounded-lg border p-2 lg:h-auto lg:grid-cols-[104px_1fr] lg:gap-4 text-left transition-colors duration-150 ease-brand focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)] ${
                   isActive
                     ? "border-ink-300 bg-ink-0"
                     : "border-transparent hover:bg-ink-0"
@@ -213,7 +223,7 @@ export default function VideoShowcase({
                     )}
                   </span>
                   <span
-                    className={`mt-1 block text-[15px] leading-[1.5] line-clamp-2 ${
+                    className={`mt-1 text-[15px] leading-[1.5] line-clamp-3 lg:line-clamp-2 ${
                       isActive ? "text-ink-900" : "text-ink-700"
                     }`}
                   >

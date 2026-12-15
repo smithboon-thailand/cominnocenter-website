@@ -1,3 +1,4 @@
+import MobileCollapse from "@/components/ui/MobileCollapse";
 import Image from "next/image";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -217,17 +218,18 @@ export default function ChineseAboutPage() {
                           {m.value.toLocaleString()}
                           {m.suffix || ""}
                         </p>
-                        <p className="mt-0.5 text-[11px] text-ink-500">
+                        <p className="mt-0.5 text-[13px] text-ink-500">
                           {metricLabel[m.label] ?? m.label}
                         </p>
                       </div>
                     ))}
                   </div>
-                  <p className="mt-2 text-[11px] leading-[1.6] text-ink-500">{person.metricsNoteZh}</p>
+                  <p className="mt-2 text-[13px] leading-[1.6] text-ink-500">{person.metricsNoteZh}</p>
                   <p className="mt-5 max-w-prose text-[17px] leading-[1.7] text-ink-700">
                     {person.focusZh}
                   </p>
 
+                  <MobileCollapse more="查看完整履历" less="收起">
                   <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2">
                     <div>
                       <h4 className="mb-2 text-[15px] font-medium text-ink-900">教育背景</h4>
@@ -267,10 +269,10 @@ export default function ChineseAboutPage() {
                           {items.slice(0, 3).map((h) => (
                             <div key={h.id} className="rounded-lg border border-ink-300 bg-ink-0 p-4">
                               <div className="mb-1.5 flex flex-wrap items-center gap-2">
-                                <span className="inline-flex rounded border border-ink-300 px-2 py-0.5 text-[11px] font-medium text-ink-700">
+                                <span className="inline-flex rounded border border-ink-300 px-2 py-0.5 text-[13px] font-medium text-ink-700">
                                   {typeLabel[h.type] || h.type}
                                 </span>
-                                <span className="text-[11px] text-ink-500">{h.date.slice(0, 4)}</span>
+                                <span className="text-[13px] text-ink-500">{h.date.slice(0, 4)}</span>
                               </div>
                               <p className="text-[15px] font-medium leading-snug text-ink-900">
                                 {h.titleZh}
@@ -298,6 +300,7 @@ export default function ChineseAboutPage() {
                       </div>
                     );
                   })()}
+                  </MobileCollapse>
 
                   <div className="mt-8">
                     <h4 className="mb-3 text-[15px] font-medium text-ink-900">
@@ -318,7 +321,7 @@ export default function ChineseAboutPage() {
                             {typeof pub.citations === "number" && (
                               <div className="shrink-0 text-right">
                                 <p className="text-lg font-medium text-ink-900">{pub.citations}</p>
-                                <p className="text-[11px] text-ink-500">次被引</p>
+                                <p className="text-[13px] text-ink-500">次被引</p>
                               </div>
                             )}
                           </div>
@@ -392,7 +395,7 @@ export default function ChineseAboutPage() {
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-flex items-center rounded border border-ink-300 px-2.5 py-1
-                          text-[11px] font-medium text-ink-700 transition-colors duration-150
+                          text-[13px] font-medium text-ink-700 transition-colors duration-150
                           hover:border-pink-300 hover:text-pink-700"
                       >
                         {link.label}

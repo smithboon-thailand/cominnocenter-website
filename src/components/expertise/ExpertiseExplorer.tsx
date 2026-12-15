@@ -118,7 +118,7 @@ export default function ExpertiseExplorer({ locale = "th" }: ExpertiseExplorerPr
           <a
             key={stage.key}
             href={`#stage-${stage.key}`}
-            className="inline-flex items-center gap-2 rounded-full border border-ink-300 bg-white px-4 py-2
+            className="inline-flex min-h-11 items-center gap-2 rounded-full border border-ink-300 bg-white px-4 py-2 md:min-h-0
               text-[13px] font-medium leading-[1.4] text-ink-700
               transition-colors duration-150 ease-brand hover:border-ink-500 hover:text-ink-900
               focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
