@@ -38,7 +38,7 @@ function formatDate(m: MediaMention, locale: "th" | "en"): string {
 }
 
 const chipBase =
-  "inline-flex h-8 items-center rounded border px-3 text-[13px] font-medium leading-none " +
+  "inline-flex h-11 items-center rounded border px-3.5 text-[14px] md:h-8 md:px-3 md:text-[13px] font-medium leading-none " +
   "transition-colors duration-150 ease-brand cursor-pointer " +
   "focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]";
 
@@ -148,11 +148,11 @@ export default function MediaExplorer({ locale = "th" }: MediaExplorerProps) {
                 <div className="flex flex-1 flex-col p-5">
                   <div className="mb-2 flex flex-wrap items-center gap-2">
                     {featured && (
-                      <span className="inline-flex rounded bg-ink-900 px-2 py-0.5 text-[11px] font-medium text-white">
+                      <span className="inline-flex rounded bg-ink-900 px-2 py-0.5 text-[13px] font-medium text-white">
                         {t.featured}
                       </span>
                     )}
-                    <span className="inline-flex rounded border border-ink-300 px-2 py-0.5 text-[11px] font-medium text-ink-700">
+                    <span className="inline-flex rounded border border-ink-300 px-2 py-0.5 text-[13px] font-medium text-ink-700">
                       {MEDIA_TYPE_LABEL[m.type][locale]}
                     </span>
                     <span className="text-[12px] text-ink-500">{formatDate(m, locale)}</span>

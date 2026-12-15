@@ -19,7 +19,7 @@ type SdgFilterChipsProps = {
 export default function SdgFilterChips({ basePath, active, locale = "th" }: SdgFilterChipsProps) {
   const allLabel = { th: "ทั้งหมด", en: "All", zh: "全部" }[locale];
   const base =
-    "inline-flex h-8 items-center gap-1.5 rounded border-2 px-2.5 text-[13px] font-medium " +
+    "inline-flex h-11 shrink-0 items-center gap-1.5 rounded border-2 px-3 text-[14px] md:h-8 md:px-2.5 md:text-[13px] font-medium " +
     "leading-none transition-colors duration-150 ease-brand " +
     "focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]";
 
@@ -28,7 +28,8 @@ export default function SdgFilterChips({ basePath, active, locale = "th" }: SdgF
       aria-label={
         { th: "กรองผลงานตามเป้าหมาย SDG", en: "Filter projects by SDG", zh: "按可持续发展目标筛选项目" }[locale]
       }
-      className="flex flex-wrap gap-2"
+      // จอเล็ก: แถวเดียวปัดซ้ายขวา (เดิมพับ 4 แถว สูง 176px ตรึงไว้ขณะเลื่อนไม่ได้) · จอ md ขึ้นไปพับหลายแถวเหมือนเดิม
+      className="-mx-6 flex gap-2 overflow-x-auto px-6 py-1 [scrollbar-width:none] md:mx-0 md:flex-wrap md:overflow-visible md:px-0 md:py-0"
     >
       <Link
         href={basePath}

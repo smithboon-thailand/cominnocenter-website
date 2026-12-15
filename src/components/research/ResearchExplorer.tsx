@@ -30,6 +30,9 @@ const COPY = {
     filterType: "กรองตามประเภท",
     all: "ทั้งหมด",
     showing: (n: number) => `${n} รายการ`,
+    expandAll: "กางทุกปี",
+    collapseAll: "พับปีก่อนหน้า",
+    yearCount: (n: number) => `${n} รายการ`,
     empty: "ไม่พบผลงานตามเงื่อนไขที่เลือก",
     citations: (n: number) => `อ้างอิง ${n} ครั้ง`,
     chapters: (n: number) => `${n} บท`,
@@ -50,6 +53,9 @@ const COPY = {
     filterType: "Filter by type",
     all: "All",
     showing: (n: number) => `${n} ${n === 1 ? "item" : "items"}`,
+    expandAll: "Expand all years",
+    collapseAll: "Collapse earlier years",
+    yearCount: (n: number) => `${n} ${n === 1 ? "item" : "items"}`,
     empty: "No publications match the selected filters",
     citations: (n: number) => `${n} ${n === 1 ? "citation" : "citations"}`,
     chapters: (n: number) => `${n} ${n === 1 ? "chapter" : "chapters"}`,
@@ -69,6 +75,9 @@ const COPY = {
     filterType: "按类型筛选",
     all: "全部",
     showing: (n: number) => `${n} 项`,
+    expandAll: "展开全部年份",
+    collapseAll: "收起较早年份",
+    yearCount: (n: number) => `${n} 项`,
     empty: "没有符合所选条件的成果",
     citations: (n: number) => `被引 ${n} 次`,
     chapters: (n: number) => `${n} 章`,
@@ -141,8 +150,27 @@ export default function ResearchExplorer({ locale = "th" }: ResearchExplorerProp
     return [...groups.entries()].sort((a, b) => b[0] - a[0]);
   }, [filtered]);
 
+  /**
+   * พับตามปี (ธ.ค. 2569) — เดิมกางครบ 91 รายการ หน้านี้ยาว 30 จอมือถือ
+   * ค่าเริ่มต้น: กางสองปีล่าสุด ที่เหลือพับเป็นหัวปี + จำนวนรายการ
+   * เมื่อกรองด้วยผู้เขียน/ประเภท รายการสั้นลงมากแล้ว จึงกางทุกปีให้เห็นผลกรองทันที
+   * รายการที่พับซ่อนด้วย class `hidden` ไม่ถอดออกจาก DOM — HTML ที่ build ยังมีครบทุกรายการ
+   * (ลิงก์บทสรุป · ตัวตรวจ check:routes · บอต อ่านได้เหมือนเดิม)
+   */
+  const [openYears, setOpenYears] = useState<Set<number> | "all" | "default">("default");
+  const filtering = author !== null || type !== null;
+  const isYearOpen = (year: number, index: number) =>
+    filtering || openYears === "all" || (openYears === "default" ? index < 2 : openYears.has(year));
+  const toggleYear = (year: number) => {
+    const current = new Set(byYear.filter(([y], i) => isYearOpen(y, i)).map(([y]) => y));
+    if (current.has(year)) current.delete(year);
+    else current.add(year);
+    setOpenYears(current);
+  };
+  const allOpen = byYear.every(([y], i) => isYearOpen(y, i));
+
   const chip = (active: boolean) =>
-    `inline-flex items-center rounded-full border px-3.5 py-1.5 text-[13px] font-medium leading-[1.4]
+    `inline-flex min-h-11 items-center rounded-full border px-4 py-1.5 text-[14px] font-medium leading-[1.4] md:min-h-0 md:px-3.5 md:text-[13px]
      transition-colors duration-150 ease-brand
      focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)] ${
        active
@@ -198,20 +226,63 @@ export default function ResearchExplorer({ locale = "th" }: ResearchExplorerProp
       {/* บอกที่มาของหลักฐานตรงๆ — ผู้อ่านงานวิชาการต้องรู้ว่าอะไรตรวจสอบได้แค่ไหน */}
       <p className="mt-6 max-w-prose text-[13px] leading-[1.6] text-ink-500">{t.provenance}</p>
 
-      <p aria-live="polite" className="mt-4 text-[13px] leading-[1.4] text-ink-500">
-        {t.showing(filtered.length)}
-      </p>
+      <div className="mt-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+        <p aria-live="polite" className="text-[14px] leading-[1.4] text-ink-500 md:text-[13px]">
+          {t.showing(filtered.length)}
+        </p>
+        {!filtering && byYear.length > 2 ? (
+          <button
+            type="button"
+            onClick={() => setOpenYears(allOpen ? "default" : "all")}
+            className="inline-flex min-h-11 items-center text-[15px] font-medium text-pink-700 transition-colors duration-150 ease-brand hover:text-pink-900 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)] md:min-h-0"
+          >
+            {allOpen ? t.collapseAll : t.expandAll}
+          </button>
+        ) : null}
+      </div>
 
       {filtered.length === 0 ? (
         <p className="mt-10 text-[17px] leading-[1.7] text-ink-700">{t.empty}</p>
       ) : (
-        <div className="mt-6 flex flex-col gap-10">
+        <div className="mt-6 flex flex-col gap-4">
           {/* ปรากฏทีละกลุ่มปี ไม่ใช่ทีละแถว — 72 แถวจะกินตัวสังเกตการณ์เกินจำเป็น
               และจังหวะ "ปีละระลอก" อ่านง่ายกว่าแถวละระลอกในรายการยาวขนาดนี้ */}
           {byYear.map(([year, items], gi) => (
             <Reveal key={year} as="section" delay={stagger(gi)}>
-              <h2 className="text-h3-m md:text-h3 text-ink-900">{year}</h2>
-              <ul className="mt-3 flex flex-col divide-y divide-ink-100 border-t border-ink-100">
+              <h2 className="text-h3-m md:text-h3 text-ink-900">
+                <button
+                  type="button"
+                  onClick={() => toggleYear(year)}
+                  aria-expanded={isYearOpen(year, gi)}
+                  aria-controls={`pub-year-${year}`}
+                  disabled={filtering}
+                  className="flex min-h-12 w-full items-center justify-between gap-4 border-b border-ink-300 py-2 text-left transition-colors duration-150 ease-brand hover:text-pink-700 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)] disabled:hover:text-ink-900"
+                >
+                  <span>{year}</span>
+                  <span className="flex items-center gap-3 text-[14px] font-normal leading-[1.4] text-ink-500">
+                    {t.yearCount(items.length)}
+                    {filtering ? null : (
+                      <svg
+                        aria-hidden
+                        viewBox="0 0 20 20"
+                        className={`h-5 w-5 transition-transform duration-150 ease-brand motion-reduce:transition-none ${
+                          isYearOpen(year, gi) ? "rotate-180" : ""
+                        }`}
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.8"
+                      >
+                        <path d="M5 7.5l5 5 5-5" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    )}
+                  </span>
+                </button>
+              </h2>
+              <ul
+                id={`pub-year-${year}`}
+                // ซ่อนด้วย class ไม่ใช่ attribute hidden — display:flex ของ Tailwind ชนะ [hidden] ของเบราว์เซอร์
+                className={`flex-col divide-y divide-ink-100 ${isYearOpen(year, gi) ? "flex" : "hidden"}`}
+              >
                 {items.map((p) => (
                   <li key={`${p.doi || p.title}-${p.year}`} className="py-4">
                     <div className="flex flex-wrap items-center gap-x-3 gap-y-1">

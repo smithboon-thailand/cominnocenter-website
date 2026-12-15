@@ -66,7 +66,9 @@ export default function ImpactExplorer({
 
   return (
     <>
-      <section className="mx-auto max-w-7xl px-6 pt-8 pb-8">
+      {/* จอเล็ก: ตรึงตัวกรองไว้ใต้ header (สูง 81px) ขณะเลื่อนดูการ์ด — รายการยาว 12 จอ
+          ถ้าไม่ตรึง ผู้อ่านต้องเลื่อนกลับขึ้นบนสุดทุกครั้งที่จะเปลี่ยนเป้าหมาย */}
+      <section className="sticky top-[81px] z-30 mx-auto max-w-7xl border-b border-ink-100 bg-neutral-50/95 px-6 py-2 backdrop-blur-md md:static md:border-0 md:bg-transparent md:pb-8 md:pt-8 md:backdrop-blur-none">
         <SdgFilterChips basePath={basePath} active={active} locale={locale} />
       </section>
 

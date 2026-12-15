@@ -131,14 +131,14 @@ function MemberCard({ person, locale }: { person: TeamMember; locale: Locale }) 
         )}
       </div>
       <div className="p-4">
-        <p className="text-[11px] font-medium text-ink-500">{t.role}</p>
+        <p className="text-[13px] font-medium text-ink-500">{t.role}</p>
         <h3 className="mt-0.5 text-[15px] font-medium leading-snug text-ink-900">{t.name}</h3>
         {t.secondaryName && <p className="text-[13px] text-ink-500">{t.secondaryName}</p>}
         {t.funding && (
-          <p className="mt-2 text-[11px] leading-snug text-ink-500">{t.funding}</p>
+          <p className="mt-2 text-[13px] leading-snug text-ink-500">{t.funding}</p>
         )}
         {t.affiliation && (
-          <p className="mt-1.5 text-[11px] leading-[1.6] text-ink-500">{t.affiliation}</p>
+          <p className="mt-1.5 text-[13px] leading-[1.6] text-ink-500">{t.affiliation}</p>
         )}
         {t.focus && (
           <p className="mt-2 text-[13px] leading-[1.6] text-ink-700 line-clamp-3">{t.focus}</p>
@@ -152,7 +152,7 @@ function MemberCard({ person, locale }: { person: TeamMember; locale: Locale }) 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center rounded border border-ink-300 px-2 py-0.5
-                  text-[11px] font-medium text-ink-700 transition-colors duration-150
+                  text-[13px] font-medium text-ink-700 transition-colors duration-150
                   hover:border-pink-300 hover:text-pink-700"
               >
                 {link.label}

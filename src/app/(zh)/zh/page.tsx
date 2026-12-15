@@ -74,9 +74,9 @@ export default function ChineseHomePage() {
         <HeroArtwork
           src="/images/home/hero-bg.webp"
           video={{ webm: "/videos/hero-loop.webm", mp4: "/videos/hero-loop.mp4" }}
-          className="absolute inset-0 hidden md:block"
+          className="absolute inset-x-0 bottom-0 h-[340px] md:inset-0 md:h-auto"
         />
-        <div className="relative mx-auto max-w-7xl px-6 py-24 md:py-32">
+        <div className="relative mx-auto max-w-7xl px-6 pb-60 pt-14 md:py-32">
         <p className="mb-4 text-[13px] font-medium leading-[1.4] tracking-[0.12em] text-pink-500">
           朱拉隆功大学传播艺术学院
         </p>

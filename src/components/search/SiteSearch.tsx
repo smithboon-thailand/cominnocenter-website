@@ -136,7 +136,7 @@ export default function SiteSearch({ locale = "th" }: SiteSearchProps) {
         type="button"
         onClick={() => setOpen(true)}
         aria-label={t.open}
-        className="inline-flex h-9 w-9 items-center justify-center rounded-lg text-neutral-600
+        className="inline-flex h-11 w-11 items-center justify-center rounded-lg text-neutral-600
           transition-colors duration-150 ease-brand hover:text-pink-500
           focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
       >

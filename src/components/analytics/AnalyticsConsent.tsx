@@ -40,6 +40,8 @@ const COPY = {
       "เว็บนี้ขอเก็บสถิติการเข้าชมด้วย Google Analytics เพื่อนำไปปรับปรุงเนื้อหาให้ตรงกับผู้อ่านมากขึ้น " +
       "ข้อมูลที่เก็บเป็นภาพรวมการใช้งานผ่านคุกกี้ ศูนย์ฯ ไม่ได้ใช้เพื่อระบุตัวบุคคล " +
       "และจะไม่เก็บอะไรเลยหากคุณไม่กดยอมรับ",
+    short: "ขอเก็บสถิติการเข้าชมด้วยคุกกี้ของ Google Analytics จะไม่เก็บอะไรเลยหากคุณไม่กดยอมรับ",
+    more: "รายละเอียด",
     accept: "ยอมรับ",
     decline: "ไม่ยอมรับ",
     note: "เปลี่ยนการตั้งค่านี้ได้ทุกเมื่อจากลิงก์ “การตั้งค่าคุกกี้” ท้ายเว็บ",
@@ -51,6 +53,8 @@ const COPY = {
       "This site would like to collect visit statistics with Google Analytics so we can improve what we publish. " +
       "The data is aggregate usage collected through cookies, the centre does not use it to identify individuals, " +
       "and nothing is collected unless you accept.",
+    short: "We would like to collect visit statistics with Google Analytics cookies. Nothing is collected unless you accept.",
+    more: "Details",
     accept: "Accept",
     decline: "Decline",
     note: "You can change this at any time from the “Cookie settings” link in the footer.",
@@ -62,6 +66,8 @@ const COPY = {
       "本网站希望通过 Google Analytics 收集访问统计，以便改进所发布的内容。" +
       "收集的是通过 Cookie 获得的整体使用情况，中心不会用它来识别个人；" +
       "如果您不点击接受，则不会收集任何数据。",
+    short: "本网站希望通过 Google Analytics 的 Cookie 收集访问统计。如果您不点击接受，则不会收集任何数据。",
+    more: "详情",
     accept: "接受",
     decline: "拒绝",
     note: "您随时可以通过页脚的“Cookie 设置”链接更改此选择",
@@ -93,6 +99,8 @@ export default function AnalyticsConsent({ locale }: { locale: Locale }) {
    * จึงไม่ render อะไรจนกว่า effect จะอ่าน localStorage เสร็จ
    */
   const [choice, setChoice] = useState<Choice | null | undefined>(undefined);
+  // จอเล็ก: เริ่มด้วยประโยคสั้น กด "รายละเอียด" ถึงจะกางข้อความเต็ม (จอ md ขึ้นไปเห็นเต็มเสมอ)
+  const [expanded, setExpanded] = useState(false);
   const t = COPY[locale];
 
   useEffect(() => {
@@ -147,24 +155,40 @@ export default function AnalyticsConsent({ locale }: { locale: Locale }) {
           aria-label={t.label}
           className="fixed inset-x-0 bottom-0 z-50 border-t border-ink-300 bg-neutral-50 shadow-[0_-2px_16px_rgba(0,0,0,0.08)]"
         >
-          <div className="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-5 md:flex-row md:items-center md:justify-between">
+          {/* จอเล็กเดิมแถบนี้สูง 241px (29% ของจอ 844px) ทับปุ่มหลักของ hero ตอนเข้าครั้งแรก
+              จึงย่อเป็นประโยคเดียว + ปุ่มสองปุ่มเต็มแถว ข้อความเต็มยังอยู่ครบหลังปุ่ม "รายละเอียด" */}
+          <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-3 md:flex-row md:items-center md:justify-between md:gap-4 md:px-6 md:py-5">
             <div className="max-w-2xl">
-              <p className="text-[15px] font-medium text-ink-900">{t.heading}</p>
-              <p className="mt-1 text-[14px] leading-[1.6] text-ink-700">{t.body}</p>
-              <p className="mt-1 text-[13px] text-ink-700">{t.note}</p>
+              <p className="hidden text-[15px] font-medium text-ink-900 md:block">{t.heading}</p>
+              <p className={`text-[14px] leading-[1.5] text-ink-700 md:hidden ${expanded ? "hidden" : ""}`}>
+                {t.short}{" "}
+                <button
+                  type="button"
+                  onClick={() => setExpanded(true)}
+                  aria-expanded={expanded}
+                  className="font-medium text-pink-700 underline underline-offset-2 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
+                >
+                  {t.more}
+                </button>
+              </p>
+              <div className={expanded ? "block" : "hidden md:block"}>
+                <p className="text-[15px] font-medium text-ink-900 md:hidden">{t.heading}</p>
+                <p className="mt-1 text-[14px] leading-[1.6] text-ink-700">{t.body}</p>
+                <p className="mt-1 text-[14px] text-ink-700 md:text-[13px]">{t.note}</p>
+              </div>
             </div>
-            <div className="flex shrink-0 flex-wrap gap-3">
+            <div className="flex shrink-0 gap-3">
               <button
                 type="button"
                 onClick={() => decide("granted")}
-                className="inline-flex h-11 items-center justify-center rounded bg-pink-700 px-6 text-[15px] font-medium text-white transition-colors duration-150 hover:bg-pink-900 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
+                className="inline-flex h-11 flex-1 items-center justify-center rounded bg-pink-700 px-6 text-[15px] font-medium text-white transition-colors duration-150 hover:bg-pink-900 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)] md:flex-none"
               >
                 {t.accept}
               </button>
               <button
                 type="button"
                 onClick={() => decide("denied")}
-                className="inline-flex h-11 items-center justify-center rounded border border-ink-300 px-6 text-[15px] font-medium text-ink-900 transition-colors duration-150 hover:bg-ink-100 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
+                className="inline-flex h-11 flex-1 items-center justify-center rounded border border-ink-300 px-6 text-[15px] font-medium text-ink-900 transition-colors duration-150 hover:bg-ink-100 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)] md:flex-none"
               >
                 {t.decline}
               </button>
