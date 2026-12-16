@@ -4,6 +4,7 @@ import Stat from "@/components/ui/Stat";
 import Button from "@/components/ui/Button";
 import PageHero from "@/components/ui/PageHero";
 import ResearchExplorer from "@/components/research/ResearchExplorer";
+import ResearchSpotlight from "@/components/research/ResearchSpotlight";
 import JsonLd from "@/components/seo/JsonLd";
 import SectionIcon from "@/components/ui/SectionIcon";
 import { publicationListSchema } from "@/lib/schema";
@@ -61,7 +62,9 @@ export default function ResearchPageZh() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 pb-24">
+      <ResearchSpotlight locale="zh" />
+
+      <section className="mx-auto max-w-7xl px-6 pb-24 pt-16">
         <ResearchExplorer locale="zh" />
       </section>
 
