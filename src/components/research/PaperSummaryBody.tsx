@@ -14,6 +14,7 @@
  * เพื่อให้คนที่อ่านแค่ผลแล้วจะเอาไปอ้างต่อ เห็นเงื่อนไขก่อนปิดหน้า
  */
 
+import ArticleNav from "@/components/ui/ArticleNav";
 import SectionIcon from "@/components/ui/SectionIcon";
 import type { Locale } from "@/lib/locale";
 
@@ -176,7 +177,8 @@ export default function PaperSummaryBody({
   const t = { ...COPY[locale], ...(notice ?? {}) };
 
   return (
-    <div className="mt-12 flex flex-col gap-10">
+    <div className="mt-12 flex flex-col gap-10" data-toc-root>
+      <ArticleNav locale={locale} />
       {notice ? (
         /* ป้ายอยู่**เหนือ**เนื้อบทสรุป ไม่ใช่ท้ายหน้าแบบกล่องข้อจำกัด เพราะเป็น
            ข้อมูลที่เปลี่ยนวิธีอ่านทั้งหน้า ต้องเห็นก่อนอ่าน ไม่ใช่รู้ทีหลัง */

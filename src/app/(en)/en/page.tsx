@@ -142,7 +142,7 @@ export default function EnglishHomePage() {
       </div>
 
       {/* Real numbers from data, not marketing claims (Rigorous — PART A1) */}
-      <section className="mx-auto max-w-7xl px-6 py-24">
+      <section className="mx-auto max-w-7xl px-6 py-16 md:py-24">
         {/* 2×2 on mobile · single row of 4 on tablet/desktop · staggered count-up */}
         <div className="grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-4">
           <Stat value={projects.length} unit="projects" label="Delivered work" />
@@ -154,7 +154,7 @@ export default function EnglishHomePage() {
 
       {/* Featured impact */}
       <section className="border-y border-ink-300 bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-24">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SectionHeader
               locale="en"
@@ -184,7 +184,7 @@ export default function EnglishHomePage() {
       </section>
 
       {/* Expertise — pure Ink, no SDG colors */}
-      <section className="mx-auto max-w-7xl px-6 py-24">
+      <section className="mx-auto max-w-7xl px-6 py-16 md:py-24">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <SectionHeader
             locale="en"
@@ -220,7 +220,7 @@ export default function EnglishHomePage() {
 
       {/* Videos from the center's channel — the YouTube iframe loads only on play */}
       <section className="border-y border-ink-300 bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-24">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SectionHeader
               locale="en"
@@ -248,7 +248,7 @@ export default function EnglishHomePage() {
       </section>
 
       {/* Center leadership — cards link to full bios on the About page (no SDG colors, PART H) */}
-      <section className="mx-auto max-w-7xl px-6 py-24">
+      <section className="mx-auto max-w-7xl px-6 py-16 md:py-24">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <SectionHeader
             locale="en"
@@ -296,7 +296,7 @@ export default function EnglishHomePage() {
 
       {/* Latest news — from the Phase 0-C archive */}
       <section className="border-y border-ink-300 bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-24">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SectionHeader locale="en" eyebrow="News & events" title="Latest from the center" />
             <Button variant="ghost" href="/en/news">
@@ -342,7 +342,7 @@ export default function EnglishHomePage() {
           src="/images/home/cta-bg.webp"
           video={{ webm: "/videos/cta-loop.webm", mp4: "/videos/cta-loop.mp4" }}
         />
-        <div className="relative mx-auto max-w-7xl px-6 py-24 text-center">
+        <div className="relative mx-auto max-w-7xl px-6 py-16 md:py-24 text-center">
           <SectionIcon role="invite" onDark className="mx-auto mb-4 h-9 w-9" />
           <h2 className="text-h2-m md:text-h2 text-white">
             Have a communication challenge that needs real results?

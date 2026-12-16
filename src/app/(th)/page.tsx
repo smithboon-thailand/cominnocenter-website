@@ -142,7 +142,7 @@ export default function HomePage() {
       </div>
 
       {/* ตัวเลขจริงจากข้อมูล ไม่ใช่ตัวเลขการตลาด (Rigorous — PART A1) */}
-      <section className="mx-auto max-w-7xl px-6 py-24">
+      <section className="mx-auto max-w-7xl px-6 py-16 md:py-24">
         {/* 2×2 บนมือถือ · แถวเดียว 4 ช่องบน tablet/desktop · นับไต่ขึ้นไล่กันแบบโดมิโน */}
         <div className="grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-4">
           <Stat value={projects.length} unit="โครงการ" label="ผลงานที่ส่งมอบแล้ว" />
@@ -154,7 +154,7 @@ export default function HomePage() {
 
       {/* ผลงานเด่น */}
       <section className="border-y border-ink-300 bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-24">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SectionHeader
               eyebrow="ผลงานเด่น"
@@ -182,7 +182,7 @@ export default function HomePage() {
       </section>
 
       {/* ความเชี่ยวชาญ — Ink ล้วน ไม่มีสี SDG */}
-      <section className="mx-auto max-w-7xl px-6 py-24">
+      <section className="mx-auto max-w-7xl px-6 py-16 md:py-24">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <SectionHeader
             eyebrow="ความเชี่ยวชาญ"
@@ -217,7 +217,7 @@ export default function HomePage() {
 
       {/* วิดีโอจากช่องของศูนย์ฯ — iframe ของ YouTube โหลดเมื่อกดเล่นเท่านั้น */}
       <section className="border-y border-ink-300 bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-24">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SectionHeader
               eyebrow="วิดีโอความรู้"
@@ -244,7 +244,7 @@ export default function HomePage() {
       </section>
 
       {/* ผู้นำของศูนย์ — คลิกไปประวัติเต็มบนหน้า About (ไม่มีสี SDG ตาม PART H) */}
-      <section className="mx-auto max-w-7xl px-6 py-24">
+      <section className="mx-auto max-w-7xl px-6 py-16 md:py-24">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <SectionHeader
             icon="people"
@@ -292,7 +292,7 @@ export default function HomePage() {
 
       {/* ข่าวล่าสุด — เชื่อมกับคลังข่าวจาก Phase 0-C */}
       <section className="border-y border-ink-300 bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-24">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SectionHeader
               eyebrow="ข่าวและกิจกรรม"
@@ -341,7 +341,7 @@ export default function HomePage() {
           src="/images/home/cta-bg.webp"
           video={{ webm: "/videos/cta-loop.webm", mp4: "/videos/cta-loop.mp4" }}
         />
-        <div className="relative mx-auto max-w-7xl px-6 py-24 text-center">
+        <div className="relative mx-auto max-w-7xl px-6 py-16 md:py-24 text-center">
           <SectionIcon role="invite" onDark className="mx-auto mb-4 h-9 w-9" />
           <h2 className="text-h2-m md:text-h2 text-white">
             มีโจทย์การสื่อสารที่อยากเห็นผลจริงไหม

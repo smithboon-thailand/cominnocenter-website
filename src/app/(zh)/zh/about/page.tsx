@@ -149,7 +149,7 @@ export default function ChineseAboutPage() {
       </section>
 
       <section className="border-y border-ink-300 bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-24">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
           <SectionHeader icon="mission" locale="zh" title="我们的目标" />
           <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3 md:gap-10">
             {objectives.map((item, i) => (
@@ -166,7 +166,7 @@ export default function ChineseAboutPage() {
       <CentreResearchStats locale="zh" />
 
       {/* ผู้บริหาร — ไม่ใช้สี SDG (BRAND PART H) */}
-      <section id="leadership" className="mx-auto max-w-7xl scroll-mt-24 px-6 py-24">
+      <section id="leadership" className="mx-auto max-w-7xl scroll-mt-24 px-6 py-16 md:py-24">
         <SectionHeader
           locale="zh"
           icon="people"
@@ -342,7 +342,7 @@ export default function ChineseAboutPage() {
       </section>
 
       <section className="border-y border-ink-300 bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-24">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
           <SectionHeader
             locale="zh"
             icon="people"
@@ -413,7 +413,7 @@ export default function ChineseAboutPage() {
       <TeamAndPartners locale="zh" />
 
       <section className="bg-ink-900">
-        <div className="mx-auto max-w-7xl px-6 py-24 text-center">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24 text-center">
           <SectionIcon role="invite" onDark className="mx-auto mb-4 h-9 w-9" />
           <h2 className="text-h2-m md:text-h2 text-white">有兴趣与我们合作吗？</h2>
           <p className="mx-auto mt-3 max-w-prose text-[17px] leading-[1.7] text-ink-300">

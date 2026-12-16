@@ -171,7 +171,7 @@ export default function TeamAndPartners({ locale = "th" }: { locale?: Locale }) 
 
   return (
     <>
-      <section className="mx-auto max-w-7xl px-6 py-24">
+      <section className="mx-auto max-w-7xl px-6 py-16 md:py-24">
         <SectionHeader
           locale={locale}
           icon="people"
@@ -187,7 +187,7 @@ export default function TeamAndPartners({ locale = "th" }: { locale?: Locale }) 
       </section>
 
       <section className="border-y border-ink-300 bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-24">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
           <SectionHeader
             locale={locale}
             icon="people"
@@ -202,7 +202,7 @@ export default function TeamAndPartners({ locale = "th" }: { locale?: Locale }) 
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-6 py-24">
+      <section className="mx-auto max-w-7xl px-6 py-16 md:py-24">
         <SectionHeader
           locale={locale}
           icon="people"
@@ -217,7 +217,7 @@ export default function TeamAndPartners({ locale = "th" }: { locale?: Locale }) 
       </section>
 
       <section className="border-y border-ink-300 bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-24">
+        <div className="mx-auto max-w-7xl px-6 py-16 md:py-24">
           <SectionHeader
             locale={locale}
             icon="partners"
