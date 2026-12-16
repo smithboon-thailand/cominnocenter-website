@@ -5205,6 +5205,7 @@ export const insights: InsightPost[] = [
     date: "2026-12-16",
     author: SMITH,
     palette: [16, 9],
+    cover: "/images/insights/russian-media-trump-frames-hero",
     evidence: [
       "trump-popularity-russian-media-2016",
       "trump-image-russian-media-2017-2018",
@@ -5215,6 +5216,8 @@ export const insights: InsightPost[] = [
     th: {
       title: "ข่าวต่างประเทศเล่าเรื่องของใคร บทเรียนจากงานวิจัยห้าชิ้นตลอดแปดปี",
       dek: "งานวิจัยห้าชิ้นที่ติดตามสื่อรัสเซียรายงานเรื่องผู้นำสหรัฐฯ คนเดียวกันตั้งแต่ปี 2559 ถึงต้นปี 2568 ให้เครื่องมืออ่านข่าวต่างประเทศที่ใช้ได้กับสื่อทุกประเทศ",
+      coverAlt: "ภาพประกอบกระดาษ กรอบกระดาษสีครีมซ้อนกันหลายชั้น ภายในกรอบถูกแบ่งเฉียงเป็นสองส่วน ด้านซ้ายสีน้ำเงิน ด้านขวาสีส้ม บนพื้นกระดาษสีครีม",
+      coverCaption: "ภาพประกอบสร้างด้วย AI",
       body: [
         {
           kind: "p",
@@ -5355,6 +5358,8 @@ export const insights: InsightPost[] = [
     en: {
       title: "Whose story is foreign news telling? Lessons from five studies across eight years",
       dek: "Five studies that follow Russian media coverage of one U.S. leader from 2016 to early 2025 offer a way of reading foreign news that works for media in any country.",
+      coverAlt: "Paper-craft illustration on cream paper: a stack of cream paper frames whose opening is split diagonally, blue on the left and orange on the right",
+      coverCaption: "Illustration generated with AI",
       body: [
         {
           kind: "p",
@@ -5498,6 +5503,7 @@ export const insights: InsightPost[] = [
     date: "2026-12-16",
     author: SMITH,
     palette: [17, 5],
+    cover: "/images/insights/sdg-from-report-to-practice-hero",
     evidence: [
       "sdg-reporting-five-countries",
       "indigenous-education-sdgs-philippines",
@@ -5506,6 +5512,8 @@ export const insights: InsightPost[] = [
     th: {
       title: "เป้าหมายความยั่งยืนที่วัดไม่ได้ เป็นเรื่องเล่า ไม่ใช่แผน",
       dek: "งานวิจัยสามชิ้นจากห้องประชุมบริษัทใหญ่ ห้องเรียนในชุมชนชนพื้นเมือง และร้านค้าออนไลน์ของผู้ประกอบการหญิง ชี้ว่าช่องว่างไม่ได้อยู่ที่การรับรู้เป้าหมาย แต่อยู่ที่การทำให้เป้าหมายวัดได้และมีทรัพยากรรองรับ",
+      coverAlt: "ภาพประกอบกระดาษ สมุดสีกรมท่าที่กางอยู่ มีบันไดกระดาษสีแดงส้มห้าขั้นพับขึ้นจากหน้าขวา บนพื้นกระดาษสีครีม",
+      coverCaption: "ภาพประกอบสร้างด้วย AI",
       body: [
         {
           kind: "p",
@@ -5617,6 +5625,8 @@ export const insights: InsightPost[] = [
     en: {
       title: "A sustainability goal you cannot measure is a story, not a plan",
       dek: "Three studies, from the boardrooms of large companies, classrooms in indigenous communities and the online shops of women entrepreneurs, suggest the gap is not awareness of the goals but making them measurable and resourcing them.",
+      coverAlt: "Paper-craft illustration on cream paper: an open navy notebook with a five-step red-orange paper staircase folding up from its right-hand page",
+      coverCaption: "Illustration generated with AI",
       body: [
         {
           kind: "p",
@@ -5731,10 +5741,13 @@ export const insights: InsightPost[] = [
     date: "2026-12-16",
     author: SMITH,
     palette: [16, 10],
+    cover: "/images/insights/speech-on-someone-elses-platform-hero",
     evidence: ["colorism-advertising-free-speech", "social-media-moderation-property-rights"],
     th: {
       title: "เมื่อโพสต์ถูกลบ ถามสองข้อก่อนเรียกว่าเซ็นเซอร์",
       dek: "งานสองชิ้นที่นักวิจัยของศูนย์ฯ เขียนและร่วมเขียน ไม่ได้ให้คำตอบสำเร็จรูปเรื่องเสรีภาพในการแสดงออก แต่ให้วิธีแยกคำถาม และตัวเลขหนึ่งตัวที่ชวนให้ตรวจว่าวงถกเถียงของเราขาดเสียงของฝ่ายใดไป",
+      coverAlt: "ภาพประกอบกระดาษ บ้านกระดาษสีน้ำเงิน มีกล่องคำพูดสีชมพูเข้มวางอยู่เหนือปลายหลังคา บนพื้นกระดาษสีครีม",
+      coverCaption: "ภาพประกอบสร้างด้วย AI",
       body: [
         {
           kind: "p",
@@ -5822,6 +5835,8 @@ export const insights: InsightPost[] = [
     en: {
       title: "When a post is removed, ask two questions before calling it censorship",
       dek: "Two papers written or co-written by one of the centre's researchers offer no ready-made answer on freedom of expression. They offer a way of splitting the question, and one number that invites us to check which side of a debate is missing.",
+      coverAlt: "Paper-craft illustration on cream paper: a blue paper house with a deep pink speech bubble resting on the tip of its roof",
+      coverCaption: "Illustration generated with AI",
       body: [
         {
           kind: "p",
