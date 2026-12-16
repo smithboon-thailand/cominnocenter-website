@@ -6,6 +6,7 @@ import SdgBadge from "@/components/ui/SdgBadge";
 import SdgFilterChips from "@/components/ui/SdgFilterChips";
 import Button from "@/components/ui/Button";
 import PageHero from "@/components/ui/PageHero";
+import ConnectionMapSection from "@/components/impact/ConnectionMapSection";
 import ImpactExplorer, { type ImpactCardData } from "@/components/impact/ImpactExplorer";
 import SectionIcon from "@/components/ui/SectionIcon";
 import { projects, type Project } from "@/data/projects";
@@ -94,6 +95,8 @@ export default function ImpactPage() {
           {grouped}
         </ImpactExplorer>
       </Suspense>
+
+      <ConnectionMapSection locale="th" />
 
       <section className="bg-ink-900">
         <div className="mx-auto max-w-7xl px-6 py-16 md:py-24 text-center">
