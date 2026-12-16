@@ -1,4 +1,5 @@
 import Image from "next/image";
+import StoryThread from "@/components/effects/StoryThread";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
@@ -117,19 +118,22 @@ export default async function EnglishCaseStudyPage({ params }: Props) {
       </section>
 
       <section className="mx-auto max-w-7xl px-6 pb-12">
-        <div className="relative aspect-[21/9] overflow-hidden rounded-lg border border-ink-300 md:aspect-[2.4/1]">
+        <div className="vt-media relative aspect-[21/9] overflow-hidden rounded-lg border border-ink-300 md:aspect-[2.4/1]">
           <Image
             src={project.image}
             alt={`${project.titleEn} — project cover photo`}
             fill
-            className="object-cover"
+            className="scroll-settle object-cover"
             sizes="100vw"
             priority
           />
         </div>
       </section>
 
-      <section className="mx-auto max-w-3xl space-y-12 px-6 pb-16">
+      {/* ช่วงเล่าเรื่อง: เส้นด้ายสีของ SDG หลักวาดตามการเลื่อน (CSS ล้วน · เฉพาะเบราว์เซอร์ที่รองรับ) */}
+      <div className="story-thread-scope">
+      <StoryThread color={goal.pure} />
+      <section className="scroll-assemble mx-auto max-w-3xl space-y-12 px-6 pb-16">
         <SectionHeader locale="en" title="Challenge" icon="challenge" description={copy.challenge} />
         <div className="space-y-5">
           <SectionHeader locale="en" title="Our approach" icon="approach" description={copy.approach} />
@@ -190,6 +194,7 @@ export default async function EnglishCaseStudyPage({ params }: Props) {
           )}
         </div>
       </section>
+      </div>
 
       {/* Partner voice — the whole block is dropped when there is nothing to quote */}
       {copy.testimonial && (

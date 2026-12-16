@@ -1,5 +1,6 @@
 import Image from "next/image";
 import HeroArtwork from "@/components/effects/HeroArtwork";
+import HeroDepth from "@/components/effects/HeroDepth";
 import CtaBackdrop from "@/components/effects/CtaBackdrop";
 import Link from "next/link";
 import HomeSdgExplorer from "@/components/sdg/HomeSdgExplorer";
@@ -87,6 +88,8 @@ export default function HomePage() {
           video={{ webm: "/videos/hero-loop.webm", mp4: "/videos/hero-loop.mp4" }}
           className="absolute inset-x-0 bottom-0 h-[340px] md:inset-0 md:h-auto"
         />
+        {/* เศษกระดาษพับลอยคนละระยะหน้าภาพ hero — ขยับตามเมาส์/การเลื่อนเฉพาะเครื่องที่ไหว */}
+        <HeroDepth className="absolute inset-x-0 bottom-0 h-[340px] md:inset-0 md:h-auto" />
         <div className="relative mx-auto max-w-7xl px-6 pb-60 pt-14 md:py-32">
         <p className="mb-4 text-[13px] font-medium leading-[1.4] tracking-[0.12em] text-pink-500">
           คณะนิเทศศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย

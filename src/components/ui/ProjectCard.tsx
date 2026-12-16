@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import TransitionLink from "@/components/effects/TransitionLink";
 import { SDG, type SdgId } from "@/data/sdg";
 import SdgBadge from "./SdgBadge";
 import type { Locale } from "@/lib/locale";
@@ -40,7 +40,7 @@ export default function ProjectCard({
   const pure = primary ? SDG[primary].pure : "var(--ink-300)";
 
   return (
-    <Link
+    <TransitionLink
       href={href}
       style={{ "--card-sdg": pure } as React.CSSProperties}
       className="paper-card group block overflow-hidden rounded-lg border border-ink-300 bg-white
@@ -50,7 +50,7 @@ export default function ProjectCard({
         motion-reduce:hover:translate-y-0"
     >
       <span aria-hidden className="block h-1" style={{ backgroundColor: pure }} />
-      <span className="relative block aspect-[16/10] overflow-hidden">
+      <span data-vt-media className="relative block aspect-[16/10] overflow-hidden">
         <Image
           src={image}
           alt={alt}
@@ -72,6 +72,6 @@ export default function ProjectCard({
           {description}
         </span>
       </span>
-    </Link>
+    </TransitionLink>
   );
 }

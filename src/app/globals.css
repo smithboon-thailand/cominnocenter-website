@@ -304,3 +304,118 @@ html.paper-ready .paper-card.paper-tilt {
     transition: translate 500ms ease-out;
   }
 }
+
+/* ───────── ฉากกระดาษหลายชั้นบน hero (คู่กับ src/components/effects/HeroDepth.tsx) ─────────
+   ค่าเริ่มต้นคือภาพนิ่ง — ขยับก็ต่อเมื่อ HeroDepth ใส่ class hero-depth-live (JS ทำงาน + เครื่องไหว +
+   ผู้ใช้ไม่ได้ตั้งลดการเคลื่อนไหว) ตัวแปร --hx/--hy อยู่ในช่วง −1…1 */
+.hero-depth { --hx: 0; --hy: 0; }
+.hero-shard {
+  transform: translate(-50%, -50%) rotate(var(--rot, 0deg));
+  filter: drop-shadow(0 6px 5px rgba(26, 22, 19, 0.16));
+}
+.hero-depth-live .hero-shard {
+  transform:
+    translate(-50%, -50%)
+    translate3d(
+      calc(var(--hx) * var(--depth) * -34px),
+      calc(var(--hy) * var(--depth) * -26px),
+      0
+    )
+    rotate(calc(var(--rot, 0deg) + var(--hx) * var(--depth) * 8deg));
+  /* เงาเลื่อนสวนทางกับชิ้นกระดาษ = แสงมาจากฝั่งเมาส์ · ชิ้นที่ใกล้เงาห่างกว่า */
+  filter: drop-shadow(
+    calc(var(--hx) * var(--depth) * -10px)
+    calc(6px + var(--depth) * 8px + var(--hy) * var(--depth) * -8px)
+    calc(4px + var(--depth) * 6px)
+    rgba(26, 22, 19, 0.18)
+  );
+  transition: transform 420ms cubic-bezier(0.2, 0.8, 0.2, 1), filter 420ms ease-out;
+  will-change: transform;
+}
+
+/* ───────── เปลี่ยนหน้าแบบภาพต่อเนื่อง (คู่กับ TransitionLink / routeTransition.ts) ─────────
+   .vt-media = ภาพหัวของหน้าปลายทาง · การ์ดต้นทางได้ชื่อเดียวกันชั่วคราวตอนกด (ใส่ด้วย JS)
+   เบราว์เซอร์ที่ไม่รู้จัก view-transition-name จะข้ามกฎเหล่านี้ไปเอง */
+.vt-media { view-transition-name: vt-media; }
+/* ระหว่างเปลี่ยนหน้าแบบนี้ ปิด page-enter ของ main — ไม่งั้นภาพปลายทางถูกถ่ายตอน opacity .6 */
+html.vt-active main { animation: none; }
+::view-transition-group(vt-media) {
+  animation-duration: 460ms;
+  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+::view-transition-old(vt-media),
+::view-transition-new(vt-media) {
+  /* สองภาพสัดส่วนต่างกัน (การ์ด 16:10 → หัวหน้า 21:9) ให้ครอปแทนการบีบ */
+  height: 100%;
+  object-fit: cover;
+}
+::view-transition-old(root),
+::view-transition-new(root) { animation-duration: 260ms; }
+@media (prefers-reduced-motion: reduce) {
+  .vt-media { view-transition-name: none; }
+}
+
+/* ───────── เล่าเรื่องตามการเลื่อน — CSS ล้วน (scroll-driven animations) ─────────
+   ทั้งบล็อกอยู่ใน @supports + no-preference: เบราว์เซอร์/เครื่องที่ไม่รองรับไม่ได้กฎเหล่านี้เลย
+   หน้าแสดงครบแบบเดิม · องค์ประกอบที่อยู่ในจออยู่แล้วตอนโหลดมีค่าความคืบหน้าเกินช่วงแล้ว จึงไม่ถูกซ่อน
+   (ไม่กระทบ LCP) */
+.story-thread { display: none; }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    /* ภาพหัว: ค่อยๆ "วางลง" จากขยายเล็กน้อยขณะเลื่อนผ่าน */
+    @keyframes scroll-settle {
+      from { transform: scale(1.14) translate3d(0, -2%, 0); }
+      to   { transform: scale(1) translate3d(0, 2%, 0); }
+    }
+    .scroll-settle {
+      animation: scroll-settle linear both;
+      animation-timeline: view();
+      animation-range: entry 0% exit 100%;
+    }
+    /* ชิ้นส่วนของเรื่อง: ลูกแต่ละชิ้นพับขึ้นมาเมื่อเลื่อนถึง */
+    @keyframes scroll-assemble {
+      from { opacity: 0; transform: perspective(900px) translate3d(0, 28px, 0) rotateX(-14deg); }
+      to   { opacity: 1; transform: none; }
+    }
+    .scroll-assemble > * {
+      transform-origin: 50% 0;
+      animation: scroll-assemble cubic-bezier(0.2, 0.8, 0.2, 1) both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 90%;
+    }
+    /* เส้นด้ายเล่าเรื่อง */
+    @media (min-width: 1280px) {
+      .story-thread-scope {
+        position: relative;
+        view-timeline-name: --story;
+        view-timeline-axis: block;
+      }
+      .story-thread {
+        display: block;
+        position: absolute;
+        top: 0;
+        left: max(1rem, calc(50% - 36rem));
+        width: 40px;
+        height: 100%;
+        pointer-events: none;
+        overflow: visible;
+      }
+      .story-thread path {
+        fill: none;
+        stroke-linecap: round;
+        vector-effect: non-scaling-stroke;
+      }
+      .story-thread-track { stroke: var(--ink-300); stroke-width: 1; opacity: 0.6; }
+      @keyframes thread-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      .story-thread-ink {
+        stroke: var(--thread);
+        stroke-width: 2;
+        stroke-dasharray: 1;
+        stroke-dashoffset: 1;
+        animation: thread-draw linear both;
+        animation-timeline: --story;
+        animation-range: entry 60% exit 40%;
+      }
+    }
+  }
+}
