@@ -1,3 +1,4 @@
+import ChulaAffiliation from "@/components/ui/ChulaAffiliation";
 import MobileCollapse from "@/components/ui/MobileCollapse";
 import Image from "next/image";
 import Link from "next/link";
@@ -96,6 +97,7 @@ export default function EnglishAboutPage() {
                 innovation genuinely benefits Thai society and the region.
               </p>
             </div>
+            <ChulaAffiliation locale="en" className="mt-8 border-t border-ink-300 pt-6" />
           </Reveal>
           <Reveal delay={stagger(1)} className="rounded-lg border border-ink-300 bg-white p-8 md:p-10">
             <h3 className="text-h3-m md:text-h3 text-ink-900">Vision</h3>
