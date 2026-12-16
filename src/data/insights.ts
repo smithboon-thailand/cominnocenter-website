@@ -5197,6 +5197,716 @@ export const insights: InsightPost[] = [
       ],
     },
   },
+  // ───────── ชุดที่ 7 (16 ธ.ค. 2569) — สามเรื่องจากบทสรุปงานวิจัยที่ยังไม่เคยใช้ 10 ชิ้น ─────────
+  // ภาพ hero ยังไม่มี (รอภาพจาก Grok ในโฟลเดอร์ Drive "ComInno — Grok inbox") จึงยังไม่ใส่ `cover`
+  // palette ตั้งตามคู่สีที่ให้ไว้ในชุด prompt ของภาพ เพื่อให้กราฟกับภาพใช้สีเดียวกันเมื่อภาพมาถึง
+  {
+    slug: "russian-media-trump-frames",
+    date: "2026-12-16",
+    author: SMITH,
+    palette: [16, 9],
+    evidence: [
+      "trump-popularity-russian-media-2016",
+      "trump-image-russian-media-2017-2018",
+      "russian-media-mueller-investigation",
+      "russian-media-capitol-riots",
+      "trump-2024-russian-media-narratives",
+    ],
+    th: {
+      title: "ข่าวต่างประเทศเล่าเรื่องของใคร บทเรียนจากงานวิจัยห้าชิ้นตลอดแปดปี",
+      dek: "งานวิจัยห้าชิ้นที่ติดตามสื่อรัสเซียรายงานเรื่องผู้นำสหรัฐฯ คนเดียวกันตั้งแต่ปี 2559 ถึงต้นปี 2568 ให้เครื่องมืออ่านข่าวต่างประเทศที่ใช้ได้กับสื่อทุกประเทศ",
+      body: [
+        {
+          kind: "p",
+          text: "ฝ่ายสื่อสารขององค์กรแห่งหนึ่ง (สถานการณ์สมมติ) ต้องสรุปข่าวต่างประเทศให้ผู้บริหารทุกเช้า วันหนึ่งเธอสังเกตว่าสำนักข่าวต่างชาติที่เธออ่านประจำเรียกนักการเมืองคนเดิมด้วยคำใหม่ เมื่อเดือนก่อนเขาคือนักสู้ที่ถูกรังแก เดือนนี้เขาคือผู้สร้างสันติภาพ ตัวนักการเมืองไม่ได้เปลี่ยน สิ่งที่เปลี่ยนคือประโยชน์ของเขาต่อคนเล่า",
+        },
+        {
+          kind: "p",
+          text: "ข้อสังเกตแบบนี้มีงานวิจัยรองรับ รศ.ดร. Pavel Slutskiy ร่วมกับผู้ร่วมวิจัยตีพิมพ์งานห้าชิ้นระหว่างปี 2560 ถึง 2568 ที่ติดตามสื่อรัสเซียกลุ่มใกล้ชิดรัฐรายงานเรื่องโดนัลด์ ทรัมป์ ตั้งแต่การหาเสียงปี 2559 จนถึงวันรับตำแหน่งรอบสองต้นปี 2568 เราไม่ระบุชื่อสำนักข่าวและบุคคลอื่นในงาน เพราะข้อวิจารณ์เป็นของผู้วิจัย และบทเรียนที่นำไปใช้ได้ไม่ต้องอาศัยชื่อเหล่านั้น",
+        },
+        { kind: "h2", text: "คำชมที่มาในรูปคำพูดของเขาเอง" },
+        {
+          kind: "p",
+          text: "งานชิ้นแรก (ตีพิมพ์ปี 2560) วิเคราะห์ข้อความ 91 ชิ้นระหว่างมีนาคมถึงกรกฎาคม 2559 พบว่าจากหน่วยข้อความ 347 หน่วยที่บรรยายตัวทรัมป์ มี 326 หน่วยเป็นเชิงบวก คิดเป็นเกือบ 94% แต่คำชมส่วนใหญ่ไม่ได้มาจากปากสื่อเอง มันมาในรูปคำพูดของทรัมป์ที่ถูกยกมา และประโยคเงื่อนไขว่าเขา \"ทำได้\" ซึ่งพิสูจน์ไม่ได้และหักล้างไม่ได้",
+          links: [{ match: "วิเคราะห์ข้อความ 91 ชิ้นระหว่างมีนาคมถึงกรกฎาคม 2559", href: "/research/trump-popularity-russian-media-2016" }],
+        },
+        {
+          kind: "p",
+          text: "ทีมวิจัยยังพบว่าสื่อย้ายประเทศของตัวเองเข้าไปอยู่กลางเรื่องเลือกตั้งของอีกประเทศ เช่น เสนอว่าการสนับสนุนจากผู้นำรัสเซียทำให้ทรัมป์ได้คะแนน",
+        },
+        { kind: "h2", text: "น้ำเสียงเปลี่ยนตามผลประโยชน์ ไม่ใช่ตามตัวบุคคล" },
+        {
+          kind: "p",
+          text: "งานชิ้นที่สอง (ตีพิมพ์ปี 2561) เก็บข้อความ 275 ชิ้นจากหนังสือพิมพ์รายวันสามฉบับตลอดสิบหกเดือนแรกของการดำรงตำแหน่ง น้ำเสียงโดยรวมเป็นบวกหรือกลาง และติดลบเพียงสี่เดือน ทั้งสี่เดือนตรงกับช่วงที่สหรัฐฯ ลงมือในเรื่องที่ขัดกับผลประโยชน์ของรัสเซีย แม้ในเดือนเหล่านั้นสื่อก็เลี่ยงการกล่าวหาตรงๆ ใช้วิธียกคำของสื่อและนักการเมืองฝ่ายค้านในสหรัฐฯ แทน",
+          links: [{ match: "เก็บข้อความ 275 ชิ้นจากหนังสือพิมพ์รายวันสามฉบับ", href: "/research/trump-image-russian-media-2017-2018" }],
+        },
+        { kind: "h2", text: "การปฏิเสธมีหลายแบบ และเปลี่ยนไปตามเวลา" },
+        {
+          kind: "p",
+          text: "งานชิ้นที่สาม (ตีพิมพ์ปี 2563) ศึกษาการรายงานข้อกล่าวหาเรื่องการแทรกแซงการเลือกตั้งระหว่างมกราคม 2560 ถึงกันยายน 2562 ข้อความ 86% ปฏิเสธข้อกล่าวหา อีก 14% รายงานโดยไม่ถกเถียง และไม่มีข้อความใดเลยที่ยอมรับ แม้ในเชิงสมมติ",
+          links: [{ match: "ศึกษาการรายงานข้อกล่าวหาเรื่องการแทรกแซงการเลือกตั้ง", href: "/research/russian-media-mueller-investigation" }],
+        },
+        {
+          kind: "chart",
+          chart: {
+            type: "bar",
+            title: "ไม่มีข้อความใดยอมรับข้อกล่าวหา",
+            subtitle: "ท่าทีของข้อความต่อข้อกล่าวหาเรื่องการแทรกแซงการเลือกตั้ง · หนังสือพิมพ์สามฉบับและโทรทัศน์ของรัฐหนึ่งช่อง มกราคม 2560 ถึงกันยายน 2562",
+            alt: "กราฟแท่งแสดงท่าทีของข้อความต่อข้อกล่าวหา ปฏิเสธ 86% รายงานโดยไม่ถกเถียง 14% และยอมรับ 0%",
+            source: "ที่มา: Gavra และ Slutskiy (2020) American Behavioral Scientist · บทความไม่ได้รายงานจำนวนข้อความทั้งหมด",
+            data: [
+              { label: "ปฏิเสธ", value: 86, highlight: true },
+              { label: "รายงานโดยไม่ถกเถียง", value: 14 },
+              { label: "ยอมรับ", value: 0 },
+            ],
+          },
+        },
+        {
+          kind: "p",
+          text: "ที่น่าสนใจกว่าตัวเลขรวมคือรูปแบบของการปฏิเสธ ทีมวิจัยแยกได้สามแบบ และสัดส่วนของแต่ละแบบเปลี่ยนไปในสามปี",
+        },
+        {
+          kind: "ul",
+          items: [
+            "\"ไม่มีหลักฐาน ให้อีกฝ่ายแสดงมา\" ลดจาก 71.5% ในปี 2560 เหลือ 21.4% ในปี 2562",
+            "\"ไม่ใช่ธุระของเรา เราไม่ต้องแก้ตัว\" เพิ่มจาก 21.4% เป็น 42.9%",
+            "\"เรื่องแต่งที่ตั้งใจสร้างปัญหาให้เรา\" เพิ่มจาก 7.1% เป็น 35.7%",
+          ],
+        },
+        {
+          kind: "p",
+          text: "การเลื่อนจากแบบแรกไปสองแบบหลัง คือจังหวะที่ผู้เล่าเลิกเถียงกันด้วยข้อเท็จจริง สัญญาณนี้วัดได้ และใช้สังเกตการตอบโต้ข้อกล่าวหาขององค์กรใดก็ได้",
+        },
+        { kind: "h2", text: "วิจารณ์ด้วยค่านิยมของอีกฝ่ายเอง" },
+        {
+          kind: "p",
+          text: "งานชิ้นที่สี่ (ตีพิมพ์ปี 2565) อ่านการรายงานเหตุบุกอาคารรัฐสภาสหรัฐฯ ตลอดเดือนมกราคม 2564 ด้วยการวิเคราะห์กรอบการนำเสนอ ทีมวิจัยพบกรอบสี่ชั้น ตั้งแต่การเลือกคำเรียกผู้ชุมนุม จนถึงการแข่งขันเป็นผู้นำโลก ข้อสังเกตที่ทีมวิจัยให้น้ำหนักที่สุดคือทั้งสี่กรอบยอมรับว่าประชาธิปไตยเป็นสิ่งดี คำวิจารณ์ทุกข้อจึงมีรูปเดียวกัน คือคุณไม่ได้ทำสิ่งที่คุณเองเรียกว่าดี ซึ่งตอบยากกว่าการปฏิเสธค่านิยมนั้นตรงๆ",
+          links: [{ match: "อ่านการรายงานเหตุบุกอาคารรัฐสภาสหรัฐฯ", href: "/research/russian-media-capitol-riots" }],
+        },
+        { kind: "h2", text: "คนเดิม ภาพใหม่ ภายในไม่กี่สัปดาห์" },
+        {
+          kind: "p",
+          text: "งานชิ้นล่าสุด (ตีพิมพ์ปี 2568) ลงรหัสบทความ 254 ชิ้นจากหนังสือพิมพ์รายวันสี่ฉบับ แบ่งเป็น 79 ชิ้นก่อนวันเลือกตั้งปี 2567 และ 175 ชิ้นตั้งแต่ทราบผลจนถึงวันรับตำแหน่ง ก่อนเลือกตั้ง กรอบ \"เหยื่อที่ถูกรังแก\" ปรากฏใน 47.5% ของบทความ หลังทราบผล กรอบนี้เหลือ 5%",
+          links: [{ match: "ลงรหัสบทความ 254 ชิ้นจากหนังสือพิมพ์รายวันสี่ฉบับ", href: "/research/trump-2024-russian-media-narratives" }],
+        },
+        {
+          kind: "chart",
+          chart: {
+            type: "race",
+            title: "กรอบ \"ผู้สร้างสันติภาพ\" พุ่งขึ้นหลังทราบผล",
+            subtitle: "สัดส่วนบทความที่ใช้กรอบผู้สร้างสันติภาพ · หนังสือพิมพ์รายวันสี่ฉบับ กันยายน 2567 ถึงมกราคม 2568",
+            alt: "กราฟแท่งแสดงสัดส่วนบทความที่ใช้กรอบผู้สร้างสันติภาพ ก่อนวันเลือกตั้ง 29% หลังทราบผล 63%",
+            source: "ที่มา: Slutskiy และ Gavra (2025) American Behavioral Scientist · 254 บทความ",
+            guess: "หลังทราบผล",
+            prompt: "ลองทายก่อน: หลังทราบผลเลือกตั้ง กี่เปอร์เซ็นต์ของบทความใช้กรอบผู้สร้างสันติภาพ",
+            answerNote: "มากกว่าสองเท่าของก่อนเลือกตั้ง",
+            data: [
+              { label: "ก่อนวันเลือกตั้ง", value: 29 },
+              { label: "หลังทราบผล", value: 63 },
+            ],
+          },
+        },
+        {
+          kind: "p",
+          text: "กรอบผู้สร้างสันติภาพผูกอยู่กับคำสัญญาว่าจะยุติสงครามในยูเครน และบทความในกลุ่มตัวอย่างไม่ได้ตั้งคำถามว่าคำสัญญานั้นทำได้จริงหรือไม่ ทีมวิจัยอ่านการกลับภาพนี้ว่ารับใช้การเมืองภายในของประเทศผู้เล่า",
+        },
+        { kind: "h2", text: "ห้าคำถามก่อนเชื่อข่าวต่างประเทศ" },
+        {
+          kind: "tips",
+          items: [
+            {
+              title: "ใครเป็นคนพูดในข่าว",
+              text: "ดูว่าใครถูกเลือกมาให้พูด ถูกแนะนำว่าเป็นใคร และคำพูดถูกวางไว้ตรงไหนของเรื่อง สามข้อนี้บอกทิศของกรอบได้ก่อนอ่านจบ",
+            },
+            {
+              title: "คำชมมาจากใคร",
+              text: "คำชมที่มาในรูปคำพูดที่ยกมา ไม่มีใครต้องรับผิดชอบเท่าประโยคประเมินของสื่อเอง",
+            },
+            {
+              title: "ประเทศของคนเล่าไปอยู่กลางเรื่องหรือไม่",
+              text: "ถ้าข่าวของอีกประเทศจบลงที่การพูดถึงประเทศของคนเล่า ข่าวนั้นอาจไม่ได้เขียนถึงประเทศที่เป็นข่าว",
+            },
+            {
+              title: "น้ำเสียงพลิกเมื่อไร",
+              text: "จดจังหวะที่น้ำเสียงเปลี่ยน แล้วดูว่าตรงกับการกระทำของตัวบุคคล หรือตรงกับผลประโยชน์ของคนเล่า",
+            },
+            {
+              title: "เทียบก่อนกับหลังเหตุการณ์",
+              text: "อ่านสำนักเดิมก่อนและหลังเหตุการณ์สำคัญ ส่วนที่ต่างกันคือสารที่ผู้เล่าตั้งใจส่ง",
+            },
+          ],
+        },
+        { kind: "h2", text: "ข้อควรระวังในการอ่านข้อมูล" },
+        {
+          kind: "p",
+          text: "ทั้งห้างานวิเคราะห์ตัวข้อความเท่านั้น จึงบอกไม่ได้ว่าผู้อ่านเชื่อตามหรือไม่ กลุ่มตัวอย่างเป็นสื่อไม่กี่สำนักที่ใกล้ชิดรัฐ ไม่ใช่สื่อรัสเซียทั้งหมด ผู้วิจัยลงรหัสและแปลข้อความเอง และมีเพียงงานชิ้นล่าสุดที่รายงานค่าความสอดคล้องระหว่างผู้ลงรหัส ในงานชิ้นล่าสุดตัวบทกับตารางไม่ตรงกันบางจุด ตัวเลขในบทความนี้ยึดตามตาราง งานชิ้นที่สามศึกษาว่าสื่อรายงานข้อกล่าวหาอย่างไร ไม่ได้ตัดสินตัวข้อกล่าวหา บทนำของบทความเองระบุว่ารายงานของอัยการพิเศษสรุปว่ามีการแทรกแซงเกิดขึ้นจริง",
+        },
+        { kind: "h2", text: "เครื่องมือเดียวกันใช้ได้กับสื่อทุกประเทศ" },
+        {
+          kind: "p",
+          text: "งานชุดนี้ศึกษาสื่อของประเทศเดียว แต่คำถามทั้งห้าข้อไม่ได้ผูกกับประเทศใด สื่อที่ใกล้ชิดผู้มีอำนาจที่ไหนก็เล่าเรื่องของคนอื่นเพื่อพูดถึงตัวเองได้ คนทำงานสื่อสารที่ต้องสรุปข่าวต่างประเทศให้องค์กร จึงควรอ่านให้เห็นทั้งเรื่องที่ถูกเล่าและคนที่เล่า",
+        },
+        {
+          kind: "note",
+          text: "หากหน่วยงานของคุณต้องการวิเคราะห์ว่าสื่อต่างประเทศนำเสนอประเทศไทยหรือองค์กรของคุณอย่างไร ศูนย์ความเป็นเลิศด้านนวัตกรรมการสื่อสาร คณะนิเทศศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย ยินดีพูดคุยและออกแบบร่วมกับคุณ",
+        },
+      ],
+    },
+    en: {
+      title: "Whose story is foreign news telling? Lessons from five studies across eight years",
+      dek: "Five studies that follow Russian media coverage of one U.S. leader from 2016 to early 2025 offer a way of reading foreign news that works for media in any country.",
+      body: [
+        {
+          kind: "p",
+          text: "A communications officer (a fictional scenario) briefs her executives on foreign news every morning. One day she notices that an outlet she reads regularly has a new word for the same politician. Last month he was a fighter under attack; this month he is a peacemaker. The politician has not changed. What changed is his usefulness to the people telling the story.",
+        },
+        {
+          kind: "p",
+          text: "Research supports that observation. Assoc. Prof. Dr Pavel Slutskiy and co-authors published five studies between 2017 and 2025 that follow government-aligned Russian media covering Donald Trump, from the 2016 campaign to his second inauguration in early 2025. We do not name the outlets or the other people in the studies, because the criticism belongs to the researchers and the transferable lessons do not need those names.",
+        },
+        { kind: "h2", text: "Praise delivered in his own words" },
+        {
+          kind: "p",
+          text: "The first study (published in 2017) analysed 91 texts from March to July 2016. Of 347 text units describing Trump, 326 were positive, almost 94%. Most of that praise did not come in the outlets' own voice. It arrived as quotations from Trump and as conditional statements that he \"can\", which can be neither proved nor refuted.",
+          links: [{ match: "analysed 91 texts from March to July 2016", href: "/en/research/trump-popularity-russian-media-2016" }],
+        },
+        {
+          kind: "p",
+          text: "The research team also found the outlets moving their own country to the centre of another country's election, for example by suggesting that the Russian leader's support won Trump votes.",
+        },
+        { kind: "h2", text: "Tone follows interests, not the person" },
+        {
+          kind: "p",
+          text: "The second study (published in 2018) collected 275 texts from three national dailies across the first sixteen months of the presidency. Overall tone was positive or neutral, and turned negative in only four months. All four coincided with U.S. actions that cut against Russian interests. Even then the papers avoided direct accusation and quoted U.S. media and opposition politicians instead.",
+          links: [{ match: "collected 275 texts from three national dailies", href: "/en/research/trump-image-russian-media-2017-2018" }],
+        },
+        { kind: "h2", text: "Denial comes in several forms, and the mix shifts over time" },
+        {
+          kind: "p",
+          text: "The third study (published in 2020) examined coverage of the election-interference allegations between January 2017 and September 2019. The allegations were denied in 86% of texts and reported without discussion in 14%. Not one text conceded them, even hypothetically.",
+          links: [{ match: "examined coverage of the election-interference allegations", href: "/en/research/russian-media-mueller-investigation" }],
+        },
+        {
+          kind: "chart",
+          chart: {
+            type: "bar",
+            title: "No text conceded the allegations",
+            subtitle: "Stance of texts toward the election-interference allegations · three newspapers and one state television channel, January 2017 to September 2019",
+            alt: "Bar chart of the stance of texts toward the allegations: denied 86%, reported without discussion 14%, acknowledged 0%",
+            source: "Source: Gavra and Slutskiy (2020), American Behavioral Scientist · the article does not report the total number of texts",
+            data: [
+              { label: "Denied", value: 86, highlight: true },
+              { label: "Reported without discussion", value: 14 },
+              { label: "Acknowledged", value: 0 },
+            ],
+          },
+        },
+        {
+          kind: "p",
+          text: "More revealing than the total is the form the denial took. The research team identified three frames, and their shares changed over the three years.",
+        },
+        {
+          kind: "ul",
+          items: [
+            "\"There is no evidence, let the other side provide it\" fell from 71.5% in 2017 to 21.4% in 2019",
+            "\"Not our business, we will not justify ourselves\" rose from 21.4% to 42.9%",
+            "\"A hoax made up to cause us problems\" rose from 7.1% to 35.7%",
+          ],
+        },
+        {
+          kind: "p",
+          text: "The drift from the first frame to the other two marks the moment the narrator stops arguing on the facts. It is a measurable signal, and it can be used to watch how any organisation responds to an accusation.",
+        },
+        { kind: "h2", text: "Criticism built on the other side's own values" },
+        {
+          kind: "p",
+          text: "The fourth study (published in 2022) read coverage of the storming of the U.S. Capitol throughout January 2021 using frame analysis. The research team found four layered frames, from the choice of words for the participants up to the contest for global leadership. The observation they weigh most heavily is that all four frames accept democracy as a good. Every criticism therefore takes the same shape: you are not doing what you yourself call good. That is harder to answer than a direct rejection of the value.",
+          links: [{ match: "read coverage of the storming of the U.S. Capitol", href: "/en/research/russian-media-capitol-riots" }],
+        },
+        { kind: "h2", text: "Same person, new picture, within weeks" },
+        {
+          kind: "p",
+          text: "The latest study (published in 2025) coded 254 articles from four national dailies: 79 before the 2024 election day and 175 from the result to the inauguration. Before the vote, the \"persecuted victim\" frame appeared in 47.5% of articles. After the result it fell to 5%.",
+          links: [{ match: "coded 254 articles from four national dailies", href: "/en/research/trump-2024-russian-media-narratives" }],
+        },
+        {
+          kind: "chart",
+          chart: {
+            type: "race",
+            title: "The \"peacemaker\" frame jumped after the result",
+            subtitle: "Share of articles using the peacemaker frame · four national dailies, September 2024 to January 2025",
+            alt: "Bar chart of the share of articles using the peacemaker frame: 29% before election day, 63% after the result",
+            source: "Source: Slutskiy and Gavra (2025), American Behavioral Scientist · 254 articles",
+            guess: "After the result",
+            prompt: "Guess first: after the election result, what share of articles used the peacemaker frame?",
+            answerNote: "More than double the share before the vote",
+            data: [
+              { label: "Before election day", value: 29 },
+              { label: "After the result", value: 63 },
+            ],
+          },
+        },
+        {
+          kind: "p",
+          text: "The peacemaker frame hung on promises to end the war in Ukraine, and the sampled articles did not question whether those promises were feasible. The research team reads the pivot as serving the narrating country's domestic politics.",
+        },
+        { kind: "h2", text: "Five questions before trusting foreign news" },
+        {
+          kind: "tips",
+          items: [
+            {
+              title: "Who is speaking in the story?",
+              text: "Look at who was chosen to speak, how they were introduced, and where the quote sits in the story. Those three tell you the direction of the frame before you finish reading.",
+            },
+            {
+              title: "Where does the praise come from?",
+              text: "Praise delivered as a quotation carries none of the accountability of the outlet's own evaluative sentence.",
+            },
+            {
+              title: "Has the narrator's country moved to the centre?",
+              text: "If a story about another country ends up talking about the narrator's own, it may not be written about the country in the news.",
+            },
+            {
+              title: "When does the tone flip?",
+              text: "Note when the tone changes, then check whether it tracks what the person did or what the narrator stands to gain.",
+            },
+            {
+              title: "Compare before and after",
+              text: "Read the same outlet before and after a major event. The difference is the message the narrator intends to send.",
+            },
+          ],
+        },
+        { kind: "h2", text: "Limits to keep in mind" },
+        {
+          kind: "p",
+          text: "All five studies analyse texts only, so they cannot show whether audiences were persuaded. The samples are a handful of outlets close to the state, not Russian media as a whole. The researchers coded and translated the material themselves, and only the latest study reports inter-coder agreement. In that study the text and the tables disagree in places, and the figures in this article follow the tables. The third study examines how media treated the allegations, not the allegations themselves; its own introduction notes that the Special Counsel report concluded interference did occur.",
+        },
+        { kind: "h2", text: "The same tools work for media anywhere" },
+        {
+          kind: "p",
+          text: "These studies examine one country's media, but none of the five questions is tied to a country. Outlets close to power anywhere can tell someone else's story in order to talk about themselves. Communication professionals who brief their organisations on foreign news should read for both the story being told and the people telling it.",
+        },
+        {
+          kind: "note",
+          text: "If your organisation wants to analyse how foreign media present Thailand or your organisation, the Center of Excellence in Communication Innovation at Chulalongkorn University's Faculty of Communication Arts would be glad to talk and design it with you.",
+        },
+      ],
+    },
+  },
+  {
+    slug: "sdg-from-report-to-practice",
+    date: "2026-12-16",
+    author: SMITH,
+    palette: [17, 5],
+    evidence: [
+      "sdg-reporting-five-countries",
+      "indigenous-education-sdgs-philippines",
+      "women-entrepreneurs-qatar-social-media",
+    ],
+    th: {
+      title: "เป้าหมายความยั่งยืนที่วัดไม่ได้ เป็นเรื่องเล่า ไม่ใช่แผน",
+      dek: "งานวิจัยสามชิ้นจากห้องประชุมบริษัทใหญ่ ห้องเรียนในชุมชนชนพื้นเมือง และร้านค้าออนไลน์ของผู้ประกอบการหญิง ชี้ว่าช่องว่างไม่ได้อยู่ที่การรับรู้เป้าหมาย แต่อยู่ที่การทำให้เป้าหมายวัดได้และมีทรัพยากรรองรับ",
+      body: [
+        {
+          kind: "p",
+          text: "ผู้จัดการฝ่ายสื่อสารองค์กรแห่งหนึ่ง (สถานการณ์สมมติ) เพิ่งส่งรายงานความยั่งยืนเล่มใหม่ขึ้นเว็บ รายงานมีภาพสวย มีเป้าหมายครบทุกด้าน กรรมการท่านหนึ่งถามคำถามเดียว ปีหน้าเราจะรู้ได้อย่างไรว่าทำสำเร็จ เธอเปิดหาคำตอบในเล่ม แล้วพบว่าเป้าหมายส่วนใหญ่ไม่มีตัวเลขและไม่มีกำหนดเวลา",
+        },
+        {
+          kind: "p",
+          text: "รายงานของเธอไม่ได้แปลกกว่าของคนอื่น งานวิจัยสามชิ้นที่นักวิจัยของศูนย์ฯ ร่วมเขียน มองเรื่องเดียวกันจากสามที่ และพบช่องว่างแบบเดียวกันระหว่างสิ่งที่ประกาศกับสิ่งที่ลงมือได้",
+        },
+        { kind: "h2", text: "บริษัทไทยตั้งเป้ามากที่สุด แต่เป้าที่วัดได้ยังน้อย" },
+        {
+          kind: "p",
+          text: "งานที่ รศ.ดร. Pavel Slutskiy ร่วมเขียน (ตีพิมพ์ปี 2559) อ่านรายงานของบริษัทที่มีมูลค่าตลาดสูงสุด 25 แห่งในห้าประเทศ ได้แก่ ออสเตรเลีย ไทย มาเลเซีย กาตาร์ และสหรัฐอาหรับเอมิเรตส์ รวม 125 ฉบับ รายงาน 83.2% พูดถึงความยั่งยืน แต่มีเพียง 24.8% ที่เป้าหมายมีกรอบเวลา และ 30.4% ที่เป้าหมายวัดได้",
+          links: [{ match: "อ่านรายงานของบริษัทที่มีมูลค่าตลาดสูงสุด 25 แห่งในห้าประเทศ", href: "/research/sdg-reporting-five-countries" }],
+        },
+        {
+          kind: "p",
+          text: "ไทยนำทั้งห้าประเทศในการตั้งเป้าหมาย รายงาน 96% พูดถึงความยั่งยืน และ 88% ระบุเป้าหมาย ทีมวิจัยให้เหตุผลว่ามาจากข้อกำหนดของตลาดหลักทรัพย์และหน่วยงานกำกับ แต่เมื่อดูคุณภาพของเป้าหมาย ภาพเปลี่ยนไป",
+        },
+        {
+          kind: "chart",
+          chart: {
+            type: "race",
+            title: "บริษัทไทยตั้งเป้าเกือบทุกแห่ง แต่เป้าที่มีกรอบเวลามีไม่ถึงหนึ่งในสี่",
+            subtitle: "สัดส่วนรายงานของบริษัทไทย 25 แห่งที่มีมูลค่าตลาดสูงสุด · ปีรายงานราว 2558",
+            alt: "กราฟแท่งแสดงสัดส่วนรายงานของบริษัทไทย พูดถึงความยั่งยืน 96% ระบุเป้าหมาย 88% เป้าหมายวัดได้ 40% และเป้าหมายมีกรอบเวลา 24%",
+            source: "ที่มา: Pillai และคณะ (2016) Communication, Culture and Change in Asia · ตัวเลขรายประเทศอ่านจากกราฟในบท อาจมีการปัดเศษ",
+            guess: "เป้าหมายมีกรอบเวลา",
+            prompt: "ลองทายก่อน: กี่เปอร์เซ็นต์ของรายงานบริษัทไทยมีเป้าหมายที่กำหนดกรอบเวลา",
+            answerNote: "ออสเตรเลียซึ่งนำด้านคุณภาพของเป้าหมายอยู่ที่ 72%",
+            data: [
+              { label: "พูดถึงความยั่งยืน", value: 96 },
+              { label: "ระบุเป้าหมาย", value: 88 },
+              { label: "เป้าหมายวัดได้", value: 40 },
+              { label: "เป้าหมายมีกรอบเวลา", value: 24 },
+            ],
+          },
+        },
+        {
+          kind: "p",
+          text: "ทีมวิจัยสรุปว่าเป้าหมายที่ไม่มีกรอบเวลาและไม่มีตัววัดประเมินผลไม่ได้ สำหรับบริษัทไทย โจทย์จึงไม่ใช่การรับรู้เรื่องความยั่งยืน แต่เป็นคุณภาพของการรายงาน",
+        },
+        { kind: "h2", text: "ครูทำได้ดีในห้องเรียน และทำได้น้อยลงเมื่องานออกนอกรั้วโรงเรียน" },
+        {
+          kind: "p",
+          text: "งานที่ ดร.ร็อบบี้ แจน วินเซนต์ ที. บูเอโล ร่วมเขียน (ตีพิมพ์ปี 2567) สำรวจครู 131 คนในโรงเรียนการศึกษาชนพื้นเมืองของเขตการศึกษาหนึ่งในฟิลิปปินส์ และสัมภาษณ์ครูกับผู้มีส่วนได้ส่วนเสียอีกส่วนหนึ่ง ครูให้คะแนนตัวเองสูงสุดในงานที่อยู่ในมือ และต่ำลงเรื่อยๆ เมื่องานต้องอาศัยคนนอก",
+          links: [{ match: "สำรวจครู 131 คนในโรงเรียนการศึกษาชนพื้นเมือง", href: "/research/indigenous-education-sdgs-philippines" }],
+        },
+        {
+          kind: "ul",
+          items: [
+            "การจัดการชั้นเรียน 4.36 จาก 5 ซึ่งเป็นด้านที่สูงที่สุด",
+            "ความร่วมมือกับสถาบันภายนอก 3.44",
+            "การพัฒนาองค์ความรู้ 3.19 โดยข้อที่ต่ำที่สุดในแบบสำรวจคือการทำวิจัยของตัวเองเรื่องทรัพยากรในเขตบรรพบุรุษ 2.86",
+          ],
+        },
+        {
+          kind: "p",
+          text: "ครูยอมรับว่าความรู้เรื่องเป้าหมายการพัฒนาที่ยั่งยืนของตนอาจไม่แน่น แต่มีวิธีของตัวเองที่ทำให้เป้าหมายเกิดจริง เช่น แปลงผักของโรงเรียนที่ลดความหิวซึ่งเป็นเหตุให้เด็กออกจากโรงเรียน และสื่อการสอนภาษาแม่ที่เล่าเรื่องของชุมชนเอง สิ่งที่ครูทำได้น้อยที่สุดคืองานที่ต้องใช้ทรัพยากร เครือข่าย และเวลาเกินกำลังของโรงเรียน",
+        },
+        { kind: "h2", text: "ผู้ประกอบการหญิงเข้าตลาดได้ง่ายขึ้น แต่กังวลเรื่องชื่อเสียงมากที่สุด" },
+        {
+          kind: "p",
+          text: "งานชิ้นที่สามไม่ได้ตั้งต้นจากเป้าหมายการพัฒนาที่ยั่งยืน แต่เราอ่านว่าเกี่ยวกับโอกาสทางเศรษฐกิจของผู้หญิง ซึ่งเป็นเรื่องเดียวกับเป้าหมายข้อ 5 และข้อ 8 งานที่ รศ.ดร.สมิทธิ์ บุญชุติมา และ ดร.มุฮัมมัด อิบเตซาม มาซาฮีร์ ร่วมเขียน (ตีพิมพ์ปี 2568) สัมภาษณ์เชิงลึกผู้ประกอบการหญิงสิบคนในกาตาร์เมื่อปี 2565 งานนี้ต่อยอดจากผลงานวิจัยของนิสิตคณะนิเทศศาสตร์ โดยมีอาจารย์ของศูนย์ฯ เป็นที่ปรึกษา",
+          links: [{ match: "สัมภาษณ์เชิงลึกผู้ประกอบการหญิงสิบคนในกาตาร์", href: "/research/women-entrepreneurs-qatar-social-media" }],
+        },
+        {
+          kind: "p",
+          text: "ผู้ให้สัมภาษณ์ใช้โซเชียลมีเดียเพราะสะดวก คุ้มค่าที่สุดเท่าที่พวกเธอเข้าถึงได้ และเปิดโอกาสทางธุรกิจ แต่สิ่งที่รู้สึกเปราะบางที่สุดไม่ใช่การโพสต์ มันคือการรับมือความเห็นเชิงลบและการรักษาชื่อเสียง ผู้ให้สัมภาษณ์คนหนึ่งเตือนว่าความผิดพลาดครั้งเดียวอาจนำไปสู่การคว่ำบาตรธุรกิจได้",
+        },
+        { kind: "h2", text: "สี่ข้อสำหรับคนเขียนรายงานและคนออกแบบโครงการ" },
+        {
+          kind: "tips",
+          items: [
+            {
+              title: "ทุกเป้าหมายต้องมีตัวเลขและกำหนดเวลา",
+              text: "ก่อนเผยแพร่ ลองถามคำถามเดียวกับกรรมการในเรื่องเปิด ปีหน้าเราจะรู้ได้อย่างไรว่าทำสำเร็จ ถ้าตอบจากรายงานไม่ได้ เป้าหมายนั้นยังไม่ใช่แผน",
+            },
+            {
+              title: "เทียบเป้ากับผลในเล่มเดียวกัน",
+              text: "ในงานห้าประเทศ มีรายงานเพียงครึ่งเดียวที่เทียบเป้าหมายกับผลที่ทำได้ การเทียบให้เห็นคือสิ่งที่แยกรายงานออกจากเอกสารประชาสัมพันธ์",
+            },
+            {
+              title: "ลงทุนกับช่องทางที่พาคนนอกเข้ามา",
+              text: "ครูทำได้ดีอยู่แล้วในสิ่งที่อยู่ในมือ งานที่ยังขาดคืองานที่ต้องอาศัยสถาบันภายนอก โครงการที่อยากเห็นผลในชุมชนควรลงทุนตรงรอยต่อนี้ และเคารพขั้นตอนขออนุญาตผู้นำชุมชนก่อนเสมอ",
+            },
+            {
+              title: "สอนการรับมือ ไม่ใช่แค่การเพิ่มผู้ติดตาม",
+              text: "การอบรมผู้ประกอบการรายย่อยควรครอบคลุมการตอบความเห็นเชิงลบและการรักษาชื่อเสียง ซึ่งเป็นจุดที่ผู้ให้สัมภาษณ์รู้สึกเปราะบางที่สุด",
+            },
+          ],
+        },
+        { kind: "h2", text: "ข้อควรระวังในการอ่านข้อมูล" },
+        {
+          kind: "p",
+          text: "งานห้าประเทศใช้รายงานของปีเดียวราวปี 2558 ก่อนที่กรอบการรายงานตามเป้าหมายการพัฒนาที่ยั่งยืนจะแพร่หลาย และตัวเลขรายประเทศอ่านจากกราฟในบท ภาพของวันนี้อาจต่างออกไป งานในฟิลิปปินส์เป็นการประเมินตัวเองของครูในเขตการศึกษาเดียว ไม่มีการสังเกตชั้นเรียนและไม่ได้วัดผลที่เกิดกับผู้เรียน งานในกาตาร์สัมภาษณ์สิบคนและไม่ได้บอกว่ามีกี่คนพูดถึงแต่ละประเด็น การเชื่อมงานชิ้นนี้กับเป้าหมายข้อ 5 และข้อ 8 เป็นการอ่านของเรา ไม่ใช่ข้อสรุปของผู้วิจัย",
+        },
+        { kind: "h2", text: "จากเรื่องเล่าเป็นแผน" },
+        {
+          kind: "p",
+          text: "ทั้งสามงานชี้ไปทางเดียวกัน คนส่วนใหญ่รู้จักเป้าหมายแล้ว และหลายคนลงมือแล้วในส่วนที่ตัวเองทำได้ สิ่งที่ยังขาดคือตัวเลขที่บอกว่าไปถึงไหน และทรัพยากรสำหรับงานที่เกินกำลังของคนคนเดียวหรือโรงเรียนแห่งเดียว",
+        },
+        {
+          kind: "note",
+          text: "หากหน่วยงานของคุณกำลังเขียนรายงานความยั่งยืนหรือออกแบบโครงการที่อยากวัดผลได้จริง ศูนย์ความเป็นเลิศด้านนวัตกรรมการสื่อสาร คณะนิเทศศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย ยินดีพูดคุยและออกแบบร่วมกับคุณ",
+        },
+      ],
+    },
+    en: {
+      title: "A sustainability goal you cannot measure is a story, not a plan",
+      dek: "Three studies, from the boardrooms of large companies, classrooms in indigenous communities and the online shops of women entrepreneurs, suggest the gap is not awareness of the goals but making them measurable and resourcing them.",
+      body: [
+        {
+          kind: "p",
+          text: "A corporate communications manager (a fictional scenario) has just published a new sustainability report. It has handsome photographs and a goal for every area. One board member asks a single question: how will we know next year that we succeeded? She looks for the answer in the report and finds that most of the goals have no number and no deadline.",
+        },
+        {
+          kind: "p",
+          text: "Her report is not unusual. Three studies co-authored by the centre's researchers look at the same issue from three places and find the same kind of gap between what is declared and what can actually be done.",
+        },
+        { kind: "h2", text: "Thai companies set the most goals, but few are measurable" },
+        {
+          kind: "p",
+          text: "A study co-authored by Assoc. Prof. Dr Pavel Slutskiy (published in 2016) read the reports of the 25 largest companies by market capitalisation in five countries: Australia, Thailand, Malaysia, Qatar and the United Arab Emirates, 125 reports in all. Sustainability is mentioned in 83.2% of them, but only 24.8% set time-framed goals and 30.4% measurable ones.",
+          links: [{ match: "read the reports of the 25 largest companies by market capitalisation in five countries", href: "/en/research/sdg-reporting-five-countries" }],
+        },
+        {
+          kind: "p",
+          text: "Thailand leads all five countries on setting goals: 96% of reports mention sustainability and 88% state goals. The research team attributes this to stock exchange and regulator requirements. On the quality of those goals, the picture changes.",
+        },
+        {
+          kind: "chart",
+          chart: {
+            type: "race",
+            title: "Almost every Thai company sets goals, but fewer than a quarter put a deadline on them",
+            subtitle: "Share of reports from Thailand's 25 largest companies by market capitalisation · reporting year around 2015",
+            alt: "Bar chart of the share of Thai company reports: sustainability mentioned 96%, goals stated 88%, measurable goals 40%, time-framed goals 24%",
+            source: "Source: Pillai et al. (2016), Communication, Culture and Change in Asia · country figures are read from charts in the chapter and may be rounded",
+            guess: "Time-framed goals",
+            prompt: "Guess first: what share of Thai company reports set goals with a time frame?",
+            answerNote: "Australia, which leads on goal quality, is at 72%",
+            data: [
+              { label: "Sustainability mentioned", value: 96 },
+              { label: "Goals stated", value: 88 },
+              { label: "Measurable goals", value: 40 },
+              { label: "Time-framed goals", value: 24 },
+            ],
+          },
+        },
+        {
+          kind: "p",
+          text: "The research team concludes that a goal with no time frame and no measure cannot be evaluated. For Thai companies the issue is therefore not awareness of sustainability but the quality of reporting.",
+        },
+        { kind: "h2", text: "Teachers do well in the classroom, and less as the work moves beyond the school" },
+        {
+          kind: "p",
+          text: "A study co-authored by Dr Robbie Jan Vincent T. Buelo (published in 2024) surveyed 131 teachers in indigenous-education schools in one school division in the Philippines, and interviewed some of those teachers and other stakeholders. Teachers rated themselves highest on work within their reach, and progressively lower as the work depended on outsiders.",
+          links: [{ match: "surveyed 131 teachers in indigenous-education schools", href: "/en/research/indigenous-education-sdgs-philippines" }],
+        },
+        {
+          kind: "ul",
+          items: [
+            "Classroom management 4.36 out of 5, the highest area",
+            "Partnerships with outside institutions 3.44",
+            "Knowledge advancement 3.19, where the lowest item in the survey was conducting their own research on ancestral-domain resources, at 2.86",
+          ],
+        },
+        {
+          kind: "p",
+          text: "Teachers admitted their own knowledge of the Sustainable Development Goals might not be solid, yet had their own ways of making the goals happen: school vegetable gardens that reduce the hunger which leads children to drop out, and mother-tongue materials telling the community's own stories. What they did least was whatever demands resources, networks and time beyond a school's means.",
+        },
+        { kind: "h2", text: "Women entrepreneurs enter the market more easily, but worry most about reputation" },
+        {
+          kind: "p",
+          text: "The third study does not start from the Sustainable Development Goals. We read it as being about women's economic opportunity, the same ground as Goals 5 and 8. A study co-authored by Assoc. Prof. Dr Smith Boonchutima and Dr Muhammad Ibtesam Mazahir (published in 2025) conducted in-depth interviews with ten women entrepreneurs in Qatar in 2022. It builds on research by a student of the Faculty of Communication Arts, supervised by the centre's faculty.",
+          links: [{ match: "conducted in-depth interviews with ten women entrepreneurs in Qatar", href: "/en/research/women-entrepreneurs-qatar-social-media" }],
+        },
+        {
+          kind: "p",
+          text: "The participants used social media because it was convenient, the most cost-effective option available to them, and a source of business opportunities. What they felt most exposed on was not posting. It was handling negative comments and protecting their reputation. One participant warned that a single mistake can lead to a boycott of the business.",
+        },
+        { kind: "h2", text: "Four points for report writers and programme designers" },
+        {
+          kind: "tips",
+          items: [
+            {
+              title: "Give every goal a number and a deadline",
+              text: "Before publishing, ask the board member's question from the opening: how will we know next year that we succeeded? If the report cannot answer it, the goal is not yet a plan.",
+            },
+            {
+              title: "Compare goals with results in the same report",
+              text: "In the five-country study only about half the reports compared objectives with results. Showing the comparison is what separates a report from a promotional document.",
+            },
+            {
+              title: "Invest in the channels that bring outsiders in",
+              text: "Teachers already do well what lies within their reach. What is missing is the work that depends on outside institutions. Programmes that want results in communities should invest at that junction, and always respect the step of seeking community leaders' consent first.",
+            },
+            {
+              title: "Teach handling, not only audience growth",
+              text: "Training for small entrepreneurs should cover responding to negative comments and protecting reputation, the point where participants felt most exposed.",
+            },
+          ],
+        },
+        { kind: "h2", text: "Limits to keep in mind" },
+        {
+          kind: "p",
+          text: "The five-country study uses a single reporting year around 2015, before reporting frameworks tied to the Sustainable Development Goals became common, and its country figures are read from charts in the chapter. Today's picture may differ. The Philippine study is teachers' self-assessment in one school division, with no classroom observation and no measure of outcomes for learners. The Qatar study interviewed ten people and does not say how many raised each theme. Linking that study to Goals 5 and 8 is our reading, not the researchers' conclusion.",
+        },
+        { kind: "h2", text: "From story to plan" },
+        {
+          kind: "p",
+          text: "All three studies point the same way. Most people already know the goals, and many are already acting on the part within their reach. What is missing is the numbers that show how far they have come, and the resources for work beyond the means of one person or one school.",
+        },
+        {
+          kind: "note",
+          text: "If your organisation is writing a sustainability report or designing a programme whose results you want to measure, the Center of Excellence in Communication Innovation at Chulalongkorn University's Faculty of Communication Arts would be glad to talk and design it with you.",
+        },
+      ],
+    },
+  },
+  {
+    slug: "speech-on-someone-elses-platform",
+    date: "2026-12-16",
+    author: SMITH,
+    palette: [16, 10],
+    evidence: ["colorism-advertising-free-speech", "social-media-moderation-property-rights"],
+    th: {
+      title: "เมื่อโพสต์ถูกลบ ถามสองข้อก่อนเรียกว่าเซ็นเซอร์",
+      dek: "งานสองชิ้นที่นักวิจัยของศูนย์ฯ เขียนและร่วมเขียน ไม่ได้ให้คำตอบสำเร็จรูปเรื่องเสรีภาพในการแสดงออก แต่ให้วิธีแยกคำถาม และตัวเลขหนึ่งตัวที่ชวนให้ตรวจว่าวงถกเถียงของเราขาดเสียงของฝ่ายใดไป",
+      body: [
+        {
+          kind: "p",
+          text: "ผู้ดูแลเพจของแบรนด์แห่งหนึ่ง (สถานการณ์สมมติ) ตื่นมาพบว่าโพสต์โฆษณาชิ้นหนึ่งถูกแพลตฟอร์มลบ ในห้องแชตของทีม ครึ่งหนึ่งบอกว่านี่คือการเซ็นเซอร์ อีกครึ่งบอกว่าแพลตฟอร์มมีสิทธิ์ ทั้งสองฝ่ายใช้คำว่าเสรีภาพ แต่หมายถึงคนละเรื่อง",
+        },
+        {
+          kind: "p",
+          text: "บทความนี้เล่างานสองชิ้นของ รศ.ดร. Pavel Slutskiy ชิ้นแรกเป็นบทความเชิงแนวคิด ชิ้นที่สองเขียนร่วมกับผู้ร่วมวิจัยอีกหนึ่งท่าน และมีผลการวิเคราะห์เนื้อหาประกอบข้อโต้แย้ง ข้อเสนอในงานทั้งสองเป็นของผู้เขียน ไม่ใช่จุดยืนของศูนย์ฯ เราเล่าเพราะวิธีแยกคำถามในงานใช้ได้ แม้ผู้อ่านจะไม่เห็นด้วยกับข้อสรุป",
+        },
+        { kind: "h2", text: "ข้อเสนอ: เสรีภาพที่จะพูด ไม่ใช่สิทธิ์ที่จะถูกนำไปเผยแพร่" },
+        {
+          kind: "p",
+          text: "บทความเชิงแนวคิด (ตีพิมพ์ปี 2563) เสนอให้แยกสองคู่ คู่แรกคือเสรีภาพกับอำนาจ คนที่กระโดดข้ามมหาสมุทรไม่ได้ไม่ได้ขาดเสรีภาพ เขาขาดอำนาจที่จะทำ คู่ที่สองคือสิทธิ์ที่ขอเพียงให้คนอื่นไม่ขัดขวาง กับสิทธิ์ที่ต้องบังคับให้คนอื่นลงมือหรือจ่ายก่อนจึงจะเป็นจริง",
+          links: [{ match: "เสนอให้แยกสองคู่", href: "/research/social-media-moderation-property-rights" }],
+        },
+        {
+          kind: "p",
+          text: "จากสองคู่นี้ ผู้เขียนเสนอว่าการพูดเกิดขึ้นบนพื้นที่ของใครสักคนเสมอ แพลตฟอร์มเอกชนที่ไม่นำเนื้อหาไปเผยแพร่จึงเป็นการใช้สิทธิ์ในทรัพย์สินของตัวเอง ต่างจากรัฐที่ห้ามคนพูดบนพื้นที่ที่ผู้พูดเป็นเจ้าของ ผู้เขียนไปไกลถึงขั้นเสนอว่าการบังคับให้แพลตฟอร์มทิ้งนโยบายเนื้อหาจะคุกคามเสรีภาพในการแสดงออกยิ่งกว่าการลบโพสต์",
+        },
+        { kind: "h2", text: "หลักฐาน: จาก 70 ข้อความ ไม่มีสักข้อความที่พูดถึงเสรีภาพในการแสดงออก" },
+        {
+          kind: "p",
+          text: "งานชิ้นที่สอง (ตีพิมพ์ปี 2560) อ่านข้อความ 70 ชิ้นที่ถกเถียงเรื่องโฆษณาผลิตภัณฑ์ผิวขาวชิ้นหนึ่ง เป็นภาษาไทย 52 ชิ้นและภาษาอังกฤษ 18 ชิ้น จากสิ่งพิมพ์ สื่อออนไลน์ และโพสต์บนโซเชียลมีเดีย เกณฑ์การอ่านมีข้อเดียว ก่อนที่ข้อความจะเรียกร้องให้ใช้กฎหมาย มีการเอ่ยถึงคุณค่าของเสรีภาพในการแสดงออกหรือไม่ เราไม่ระบุชื่อแบรนด์และถ้อยคำบนโฆษณา เพราะบทเรียนที่ใช้ได้ไม่ต้องอาศัยทั้งสองอย่าง",
+          links: [{ match: "อ่านข้อความ 70 ชิ้นที่ถกเถียงเรื่องโฆษณาผลิตภัณฑ์ผิวขาวชิ้นหนึ่ง", href: "/research/colorism-advertising-free-speech" }],
+        },
+        {
+          kind: "chart",
+          chart: {
+            type: "race",
+            title: "ฝั่งหนึ่งของข้อถกเถียงไม่ปรากฏเลย",
+            subtitle: "จำนวนข้อความที่วิเคราะห์ในกรณีโฆษณาชิ้นหนึ่ง · สิ่งพิมพ์ สื่อออนไลน์ และโซเชียลมีเดีย",
+            alt: "กราฟแท่งแสดงจำนวนข้อความ ข้อความทั้งหมด 70 ชิ้น ภาษาไทย 52 ชิ้น ภาษาอังกฤษ 18 ชิ้น และข้อความที่พูดถึงเสรีภาพในการแสดงออก 0 ชิ้น",
+            source: "ที่มา: Slutskiy และ Hamilton (2017) International Journal of Social Sciences · กรณีเดียว 70 ข้อความ",
+            guess: "พูดถึงเสรีภาพในการแสดงออก",
+            prompt: "ลองทายก่อน: จาก 70 ข้อความ มีกี่ข้อความที่พูดถึงเสรีภาพในการแสดงออก",
+            guessMax: 70,
+            unit: " ข้อความ",
+            answerNote: "ไม่มีเลย ทั้งในข้อความภาษาไทยและภาษาอังกฤษ",
+            data: [
+              { label: "ข้อความทั้งหมด", value: 70 },
+              { label: "ภาษาไทย", value: 52 },
+              { label: "ภาษาอังกฤษ", value: 18 },
+              { label: "พูดถึงเสรีภาพในการแสดงออก", value: 0 },
+            ],
+          },
+        },
+        {
+          kind: "p",
+          text: "ผู้เขียนใช้ผลนี้สนับสนุนข้อเสนอของตนว่าไม่ควรออกกฎหมายควบคุมโฆษณาลักษณะนี้ ส่วนนั้นเป็นข้อโต้แย้งเชิงปรัชญา ไม่ใช่ผลของการวิเคราะห์เนื้อหา สิ่งที่นำไปใช้ได้โดยไม่ต้องเห็นด้วยกับผู้เขียนคือตัวเลขศูนย์จากเจ็ดสิบ มันคือภาพของวงสนทนาที่ฝั่งหนึ่งหายไปทั้งฝั่ง ไม่ใช่แค่เสียงน้อยกว่า",
+        },
+        { kind: "h2", text: "สามข้อสำหรับคนทำงานสื่อสาร" },
+        {
+          kind: "tips",
+          items: [
+            {
+              title: "ถามก่อนว่าพื้นที่นั้นเป็นของใคร",
+              text: "โพสต์บนเพจของเราอยู่บนพื้นที่ของแพลตฟอร์ม ข้อตกลงการใช้งานจึงเป็นเงื่อนไขของการอยู่ตรงนั้น แผนสื่อสารที่พึ่งช่องทางเดียวจึงเสี่ยงกว่าที่เห็น",
+            },
+            {
+              title: "ถามว่าเรากำลังขอให้ใครหยุด หรือขอให้ใครลงมือ",
+              text: "การขอให้รัฐไม่ห้ามพูด กับการขอให้เอกชนต้องเผยแพร่เนื้อหาของเรา เป็นคำขอคนละชนิด สองคำถามนี้แยกกรณีที่ดูเหมือนกันออกจากกันได้ และใช้ได้กับสื่อทุกประเภท",
+            },
+            {
+              title: "ตรวจว่าวงถกเถียงขาดจุดยืนใดไป",
+              text: "ก่อนสรุปว่าสังคมคิดอย่างไร ลองนับว่ามีจุดยืนที่ปกป้องได้ข้อใดบ้างที่ไม่ปรากฏในข้อความใดเลย วิธีนี้ใช้กับการรับฟังความเห็นและการสรุปข่าวได้ทุกประเด็น",
+            },
+          ],
+        },
+        { kind: "h2", text: "ข้อควรระวังในการอ่านข้อมูล" },
+        {
+          kind: "p",
+          text: "งานทั้งสองให้เหตุผลจากสำนักคิดเสรีนิยมคลาสสิกที่ยึดสิทธิ์ในทรัพย์สิน ซึ่งเป็นสำนักหนึ่งในหลายสำนัก สมมติฐานตั้งต้นที่ว่าสิทธิ์ทั้งหมดลดรูปเป็นสิทธิ์ในทรัพย์สินได้ เป็นข้อที่นักปรัชญาจำนวนมากไม่ยอมรับ บทความเชิงแนวคิดเขียนเมื่อปี 2563 จึงไม่ได้ตอบข้อโต้แย้งเรื่องอำนาจตลาดของแพลตฟอร์มขนาดใหญ่ที่ครองการถกเถียงในเวลาต่อมา ส่วนตัวเลขศูนย์จากเจ็ดสิบมาจากกรณีเดียว บทความไม่ได้ระบุช่วงเวลาเก็บข้อมูลและวิธีสุ่ม ตัวเลขนี้จึงบรรยายวงสนทนารอบกรณีนั้น ไม่ใช่การสนทนาสาธารณะของไทยทั้งหมด",
+        },
+        { kind: "h2", text: "แยกคำถามก่อนเลือกข้าง" },
+        {
+          kind: "p",
+          text: "ทีมในเรื่องเปิดเถียงกันไม่จบเพราะใช้คำเดียวกันกับคำถามสองข้อ ข้อหนึ่งคือใครมีสิทธิ์ตัดสินว่าอะไรอยู่บนพื้นที่นั้น อีกข้อคือเราอยากให้กติกาเป็นอย่างไร งานสองชิ้นนี้ไม่ได้ตอบข้อหลังแทนใคร แต่ช่วยให้เห็นว่ากำลังเถียงกันเรื่องใด",
+        },
+        {
+          kind: "note",
+          text: "หากหน่วยงานของคุณต้องการวิเคราะห์ว่าวงสนทนาสาธารณะในประเด็นของคุณมีเสียงของฝ่ายใดบ้าง ศูนย์ความเป็นเลิศด้านนวัตกรรมการสื่อสาร คณะนิเทศศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย ยินดีพูดคุยและออกแบบร่วมกับคุณ",
+        },
+      ],
+    },
+    en: {
+      title: "When a post is removed, ask two questions before calling it censorship",
+      dek: "Two papers written or co-written by one of the centre's researchers offer no ready-made answer on freedom of expression. They offer a way of splitting the question, and one number that invites us to check which side of a debate is missing.",
+      body: [
+        {
+          kind: "p",
+          text: "The manager of a brand's page (a fictional scenario) wakes to find that a platform has removed one of the brand's advertising posts. In the team chat, half say this is censorship and half say the platform is within its rights. Both sides use the word freedom, and they mean different things.",
+        },
+        {
+          kind: "p",
+          text: "This article presents two papers by Assoc. Prof. Dr Pavel Slutskiy. The first is a conceptual article; the second, written with a co-author, pairs a content analysis with an argument. The proposals in both belong to their authors and are not the centre's position. We present them because the way they split the question is useful even to readers who reject the conclusion.",
+        },
+        { kind: "h2", text: "The proposal: freedom to speak is not a right to be carried" },
+        {
+          kind: "p",
+          text: "The conceptual article (published in 2020) proposes two distinctions. The first is between freedom and power: a person who cannot leap an ocean does not lack freedom, they lack the power to do it. The second is between rights that ask only that others refrain from interfering, and rights that require someone else to act or pay before they become real.",
+          links: [{ match: "proposes two distinctions", href: "/en/research/social-media-moderation-property-rights" }],
+        },
+        {
+          kind: "p",
+          text: "From those two distinctions the author argues that speech always happens on someone's property. A private platform declining to carry content is therefore exercising its own property rights, unlike a government forbidding speech on property the speaker owns. The author goes as far as arguing that compelling platforms to abandon their content policies would threaten freedom of expression more than deleting posts does.",
+        },
+        { kind: "h2", text: "The evidence: of 70 texts, not one mentioned freedom of speech" },
+        {
+          kind: "p",
+          text: "The second paper (published in 2017) read 70 texts debating one skin-whitening advertisement, 52 in Thai and 18 in English, from print, online publications and social media posts. There was a single reading criterion: before a text called for legal action, did it mention the value of free speech? We do not name the brand or quote the wording of the advertisement, because the usable lesson needs neither.",
+          links: [{ match: "read 70 texts debating one skin-whitening advertisement", href: "/en/research/colorism-advertising-free-speech" }],
+        },
+        {
+          kind: "chart",
+          chart: {
+            type: "race",
+            title: "One side of the debate never appears",
+            subtitle: "Number of texts analysed in the case of one advertisement · print, online publications and social media",
+            alt: "Bar chart of the number of texts: 70 in total, 52 in Thai, 18 in English, and 0 that mentioned freedom of speech",
+            source: "Source: Slutskiy and Hamilton (2017), International Journal of Social Sciences · one case, 70 texts",
+            guess: "Mentioned freedom of speech",
+            prompt: "Guess first: of 70 texts, how many mentioned freedom of speech?",
+            guessMax: 70,
+            unit: " texts",
+            answerNote: "None, in either the Thai or the English texts",
+            data: [
+              { label: "All texts", value: 70 },
+              { label: "In Thai", value: 52 },
+              { label: "In English", value: 18 },
+              { label: "Mentioned freedom of speech", value: 0 },
+            ],
+          },
+        },
+        {
+          kind: "p",
+          text: "The authors use this result to support their own proposal that no law should be passed to regulate advertising of this kind. That part is a philosophical argument, not a result of the content analysis. What transfers without having to agree with the authors is the figure of zero out of seventy: a picture of a conversation in which one whole side is absent, not merely outnumbered.",
+        },
+        { kind: "h2", text: "Three points for communication professionals" },
+        {
+          kind: "tips",
+          items: [
+            {
+              title: "Ask first whose space it is",
+              text: "A post on our page sits on the platform's property, so the terms of use are a condition of being there. A communication plan that depends on one channel is riskier than it looks.",
+            },
+            {
+              title: "Ask whether we want someone to stop, or someone to act",
+              text: "Asking the state not to forbid speech and asking a private party to carry our content are different kinds of request. These two questions separate cases that look identical, and they apply to any medium.",
+            },
+            {
+              title: "Check which positions the debate is missing",
+              text: "Before concluding what society thinks, count which tenable positions appear in none of the texts at all. The check works for public consultation and news summaries on any issue.",
+            },
+          ],
+        },
+        { kind: "h2", text: "Limits to keep in mind" },
+        {
+          kind: "p",
+          text: "Both papers reason from a classical-liberal, property-rights position, one school among several. The founding assumption that all rights reduce to property rights is one many philosophers reject. The conceptual article was written in 2020, so it does not engage the market-power argument about very large platforms that came to dominate the later debate. The figure of zero out of seventy comes from a single case, and the paper does not state the collection window or the sampling method, so it describes the conversation around that case and not Thai public discourse as a whole.",
+        },
+        { kind: "h2", text: "Split the question before taking a side" },
+        {
+          kind: "p",
+          text: "The team in the opening could not settle their argument because they were using one word for two questions. One is who has the right to decide what sits in that space. The other is what we want the rules to be. These two papers do not answer the second on anyone's behalf, but they make it clearer which one is being argued.",
+        },
+        {
+          kind: "note",
+          text: "If your organisation wants to analyse which voices are present in the public conversation on your issue, the Center of Excellence in Communication Innovation at Chulalongkorn University's Faculty of Communication Arts would be glad to talk and design it with you.",
+        },
+      ],
+    },
+  },
 ];
 
 export const insightsSorted = [...insights].sort((a, b) => b.date.localeCompare(a.date));
