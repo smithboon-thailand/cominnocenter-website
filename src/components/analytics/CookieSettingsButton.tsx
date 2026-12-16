@@ -28,7 +28,7 @@ export default function CookieSettingsButton({ label }: { label: string }) {
     <button
       type="button"
       onClick={() => window.dispatchEvent(new Event(OPEN_CONSENT_EVENT))}
-      className="text-left underline-offset-2 hover:text-pink-400 hover:underline transition-colors"
+      className="inline-flex min-h-11 items-center text-left underline-offset-2 hover:text-pink-400 hover:underline transition-colors md:min-h-0"
     >
       {label}
     </button>

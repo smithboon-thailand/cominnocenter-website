@@ -246,7 +246,7 @@ export default function ExpertiseExplorer({ locale = "th" }: ExpertiseExplorerPr
                                   key={id}
                                   href={`${t.impactPath}?sdg=${id}`}
                                   aria-label={t.chipAria(id, sdgAria(id, locale))}
-                                  className="inline-flex items-center gap-1.5 text-[13px] font-medium text-ink-500
+                                  className="inline-flex min-h-11 items-center gap-1.5 px-1 text-[14px] font-medium text-ink-500 md:min-h-0 md:px-0 md:text-[13px]
                                     transition-colors duration-150 ease-brand hover:text-pink-700
                                     focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
                                 >
@@ -269,7 +269,7 @@ export default function ExpertiseExplorer({ locale = "th" }: ExpertiseExplorerPr
                                 onClick={() => setOpen(isOpen ? null : service.key)}
                                 aria-expanded={isOpen}
                                 aria-controls={`service-${service.key}-projects`}
-                                className="flex w-full items-center justify-between gap-2 text-[13px] font-medium leading-[1.4] text-pink-500
+                                className="flex min-h-11 w-full items-center justify-between gap-2 text-[14px] font-medium leading-[1.4] text-pink-500 md:min-h-0 md:text-[13px]
                                   transition-colors duration-150 ease-brand hover:text-pink-700
                                   focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
                               >

@@ -147,7 +147,7 @@ export function Waffle({ chart, locale }: { chart: InsightChartData; locale: Ful
               type="button"
               onClick={reveal}
               disabled={revealed}
-              className="rounded-full bg-pink-700 px-5 py-2 text-sm font-medium text-white hover:bg-pink-900 disabled:opacity-60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-900"
+              className="min-h-11 rounded-full bg-pink-700 px-5 py-2 text-sm font-medium text-white hover:bg-pink-900 disabled:opacity-60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-900"
             >
               {revealed ? t.revealed : t.reveal}
             </button>

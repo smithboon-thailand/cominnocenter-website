@@ -52,7 +52,7 @@ function AcademicLinks({ links }: { links: SocialLink[] }) {
           href={link.href}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center rounded border border-ink-300 bg-white px-3 py-1.5
+          className="inline-flex min-h-11 items-center rounded border border-ink-300 bg-white px-3 py-1.5 md:min-h-0
             text-[13px] font-medium text-ink-700 transition-colors duration-150
             hover:border-pink-300 hover:text-pink-700"
         >
@@ -286,7 +286,6 @@ export default function EnglishAboutPage() {
                       </div>
                     );
                   })()}
-                  </MobileCollapse>
 
                   <div className="mt-8">
                     <h4 className="mb-3 text-[15px] font-medium text-ink-900">
@@ -315,6 +314,7 @@ export default function EnglishAboutPage() {
                       ))}
                     </div>
                   </div>
+                  </MobileCollapse>
                 </div>
               </div>
             </article>
@@ -338,11 +338,12 @@ export default function EnglishAboutPage() {
             description="Researchers from many disciplines driving communication innovation, sustainability, and emerging technology"
           />
 
-          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 xl:grid-cols-4">
+          {/* จอเล็ก: แถวเดียวปัดซ้ายขวา (เดิมการ์ดเรียงลงมา 4 ใบ ยาวกว่า 4 จอ) · จอ md ขึ้นไปเป็นตารางเหมือนเดิม */}
+          <div className="-mx-6 mt-10 flex snap-x snap-mandatory scroll-pl-6 gap-4 overflow-x-auto px-6 pb-3 [scrollbar-width:thin] md:mx-0 md:mt-12 md:grid md:snap-none md:grid-cols-2 md:gap-8 md:overflow-visible md:px-0 md:pb-0 xl:grid-cols-4">
             {researchers.map((person) => (
               <div
                 key={person.nameEn}
-                className="paper-card h-full overflow-hidden rounded-lg border border-ink-300 bg-white"
+                className="paper-card h-auto w-[76vw] max-w-[300px] shrink-0 snap-start overflow-hidden rounded-lg border border-ink-300 bg-white md:h-full md:w-auto md:max-w-none"
               >
                 <div className="relative aspect-[4/5] bg-ink-100">
                   {person.image ? (
@@ -384,7 +385,7 @@ export default function EnglishAboutPage() {
                         href={link.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center rounded border border-ink-300 px-2.5 py-1
+                        className="inline-flex min-h-11 items-center rounded border border-ink-300 px-3 py-1 md:min-h-0 md:px-2.5
                           text-[13px] font-medium text-ink-700 transition-colors duration-150
                           hover:border-pink-300 hover:text-pink-700"
                       >

@@ -91,7 +91,7 @@ export default async function ChineseCaseStudyPage({ params }: Props) {
         <nav className="flex flex-wrap items-center gap-x-3 gap-y-2 text-[15px]" aria-label="面包屑导航">
           <Link
             href="/zh"
-            className="inline-flex items-center font-medium text-pink-500 hover:text-pink-700"
+            className="inline-flex min-h-11 items-center font-medium md:min-h-0 text-pink-500 hover:text-pink-700"
           >
             ← 返回首页
           </Link>
@@ -100,7 +100,7 @@ export default async function ChineseCaseStudyPage({ params }: Props) {
           </span>
           <Link
             href="/zh/impact"
-            className="inline-flex items-center font-medium text-ink-700 hover:text-pink-500"
+            className="inline-flex min-h-11 items-center font-medium md:min-h-0 text-ink-700 hover:text-pink-500"
           >
             返回项目成果
           </Link>
@@ -140,7 +140,7 @@ export default async function ChineseCaseStudyPage({ params }: Props) {
                 <Link
                   key={service.key}
                   href={`/zh/expertise#stage-${stage.key}`}
-                  className="rounded-full border border-ink-300 px-3 py-1 text-[13px] font-medium text-ink-700 transition-colors duration-150 ease-brand hover:border-pink-500 hover:text-pink-700 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
+                  className="inline-flex min-h-11 items-center rounded-full border border-ink-300 px-4 py-1 text-[14px] md:min-h-0 md:px-3 md:text-[13px] font-medium text-ink-700 transition-colors duration-150 ease-brand hover:border-pink-500 hover:text-pink-700 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
                 >
                   {service.titleZh}
                 </Link>

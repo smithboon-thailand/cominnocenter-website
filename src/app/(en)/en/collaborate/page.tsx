@@ -87,7 +87,7 @@ export default function EnglishCollaboratePage() {
                     <p className="mb-1 text-ink-500">Email</p>
                     <a
                       href={EMAIL_HREF}
-                      className="font-medium text-ink-900 hover:text-pink-500"
+                      className="inline-flex min-h-11 items-center font-medium text-ink-900 hover:text-pink-500 md:min-h-0"
                     >
                       {EMAIL}
                     </a>
@@ -96,7 +96,7 @@ export default function EnglishCollaboratePage() {
                     <p className="mb-1 text-ink-500">Phone</p>
                     <a
                       href={PHONE_HREF}
-                      className="font-medium text-ink-900 hover:text-pink-500"
+                      className="inline-flex min-h-11 items-center font-medium text-ink-900 hover:text-pink-500 md:min-h-0"
                     >
                       {PHONE_DISPLAY}
                     </a>
@@ -118,7 +118,7 @@ export default function EnglishCollaboratePage() {
                         href="https://www.instagram.com/comm.inno21/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="font-medium text-ink-900 hover:text-pink-500"
+                        className="inline-flex min-h-11 items-center font-medium text-ink-900 hover:text-pink-500 md:min-h-0"
                       >
                         Instagram
                       </a>
@@ -126,7 +126,7 @@ export default function EnglishCollaboratePage() {
                         href="https://www.facebook.com/comm.inno21"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="font-medium text-ink-900 hover:text-pink-500"
+                        className="inline-flex min-h-11 items-center font-medium text-ink-900 hover:text-pink-500 md:min-h-0"
                       >
                         Facebook
                       </a>
