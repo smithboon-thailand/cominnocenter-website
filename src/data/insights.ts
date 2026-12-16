@@ -5922,6 +5922,639 @@ export const insights: InsightPost[] = [
       ],
     },
   },
+  // ───────── ชุดที่ 8 (16 ธ.ค. 2569) — สามเรื่องจากบทสรุปงานวิจัยที่ยังไม่เคยใช้ 8 ชิ้น ─────────
+  // ยังไม่มี `cover` (รอภาพจาก Grok ที่ผู้ใช้เจนบนเครื่องตัวเอง) · palette ตั้งไว้ให้ตรงกับ prompt ของภาพ
+  {
+    slug: "health-messages-in-private-channels",
+    date: "2026-12-16",
+    author: SMITH,
+    palette: [3, 16],
+    evidence: ["dating-apps-disclosure-msm", "dating-apps-substance-persuasion"],
+    th: {
+      title: "ข้อความสุขภาพต้องไปถึงก่อนคำชวน บทเรียนจากช่องทางส่วนตัว",
+      dek: "งานวิจัยสองชิ้นเรื่องแอปหาคู่ชี้ว่าความเสี่ยงไม่ได้เริ่มที่พฤติกรรม แต่เริ่มที่ความไว้ใจและคำชวน ซึ่งเกิดในแชตส่วนตัวที่แคมเปญสาธารณะเข้าไม่ถึง",
+      body: [
+        {
+          kind: "p",
+          text: "เจ้าหน้าที่สื่อสารของหน่วยงานสุขภาพแห่งหนึ่ง (สถานการณ์สมมติ) เพิ่งปล่อยแคมเปญชวนตรวจสุขภาพทางเพศ มีทั้งป้าย โปสเตอร์ และคลิปบนเพจ ยอดเข้าถึงดี แต่จำนวนคนมาตรวจแทบไม่ขยับ เธอเริ่มสงสัยว่าคนที่เธออยากคุยด้วยตัดสินใจเรื่องนี้ที่ไหน และตอนนั้นข้อความของเธออยู่ตรงไหน",
+        },
+        {
+          kind: "p",
+          text: "งานวิจัยสองชิ้นที่ รศ.ดร.สมิทธิ์ บุญชุติมา ร่วมเขียน ให้คำตอบส่วนหนึ่ง ทั้งสองชิ้นสำรวจชายที่มีเพศสัมพันธ์กับชายในประเทศไทยที่ใช้แอปหาคู่ เราเล่างานนี้เพื่อบทเรียนด้านการออกแบบการสื่อสาร ไม่ใช่เพื่อตัดสินพฤติกรรมของใคร และไม่ระบุชื่อแอป เพราะข้อค้นพบเป็นเรื่องของสิ่งที่เกิดบนช่องทาง ไม่ใช่ตัวแพลตฟอร์ม",
+        },
+        { kind: "h2", text: "ความไว้ใจมาก่อน การป้องกันจึงลดลง" },
+        {
+          kind: "p",
+          text: "งานชิ้นแรก (ตีพิมพ์ปี 2559 เก็บข้อมูลต้นปี 2558) เป็นแบบสำรวจออนไลน์ไม่ระบุตัวตน มีผู้ผ่านเกณฑ์ 222 คน ทีมวิจัยพบว่าการเปิดเผยข้อมูลที่ระบุตัวได้ระหว่างแชต เช่น บัญชีเฟซบุ๊ก เบอร์มือถือ หรือที่อยู่ สัมพันธ์กับการมีเพศสัมพันธ์โดยไม่ป้องกัน ผู้ตอบ 88.3% ไม่บอกชื่อจริง แต่ 80% ใช้รูปจริงของตัวเอง",
+          links: [{ match: "เป็นแบบสำรวจออนไลน์ไม่ระบุตัวตน", href: "/research/dating-apps-disclosure-msm" }],
+        },
+        {
+          kind: "p",
+          text: "ข้อสังเกตที่มีผลต่อการออกแบบสารคือกลไก ไม่ใช่ช่องทาง การแลกข้อมูลส่วนตัวสร้างความรู้สึกว่ารู้จักกันแล้ว ข้อความที่พูดกับคนที่ \"กำลังจะเจอคนแปลกหน้า\" จึงพูดผิดคน เพราะในความรู้สึกของผู้รับ อีกฝ่ายไม่ใช่คนแปลกหน้าแล้ว",
+        },
+        {
+          kind: "chart",
+          chart: {
+            type: "bar",
+            title: "การใช้ถุงยางอนามัยกระจุกอยู่ที่กิจกรรมเดียว",
+            subtitle: "สัดส่วนผู้ตอบที่ใช้ถุงยางอนามัย แยกตามรูปแบบของเพศสัมพันธ์ · แบบสำรวจออนไลน์ ต้นปี 2558",
+            alt: "กราฟแท่งแสดงสัดส่วนการใช้ถุงยางอนามัย ทางทวารหนัก 91.5% ด้วยมือ 17.9% และทางปาก 13.2%",
+            source: "ที่มา: Boonchutima และคณะ (2016) Journal of Health Research · ข้อมูลปี 2558",
+            data: [
+              { label: "ทางทวารหนัก", value: 91.5, highlight: true },
+              { label: "ด้วยมือ", value: 17.9 },
+              { label: "ทางปาก", value: 13.2 },
+            ],
+          },
+        },
+        {
+          kind: "p",
+          text: "ช่องว่างในกราฟบอกว่าภาพของเส้นทางการติดเชื้อในใจผู้ตอบยังไม่ครบ และในหกเดือนก่อนตอบแบบสำรวจ ผู้ตอบ 37.3% ไม่เคยตรวจเอชไอวีเลย",
+        },
+        { kind: "h2", text: "คำชวนมีน้ำหนักกว่าทัศนคติ" },
+        {
+          kind: "p",
+          text: "งานชิ้นที่สองของ รศ.ดร.สมิทธิ์ บุญชุติมา และ ดร.วรรษยุต คงจันทร์ (ตีพิมพ์ปี 2560 เก็บข้อมูลต้นปี 2559) สำรวจ 350 คน เพื่อถามว่าช่องทางเดียวกันถูกใช้ชวนกันลองสารเสพติดหรือไม่",
+          links: [{ match: "สำรวจ 350 คน", href: "/research/dating-apps-substance-persuasion" }],
+        },
+        {
+          kind: "chart",
+          chart: {
+            type: "race",
+            title: "มากกว่าครึ่งเคยถูกชวนผ่านแอป",
+            subtitle: "สัดส่วนผู้ตอบแบบสำรวจ 350 คน · ต้นปี 2559",
+            alt: "กราฟแท่งแสดงสัดส่วนผู้ตอบ ใช้แอปหาคู่ในหกเดือนที่ผ่านมา 73.74% และเคยถูกชวนผ่านแอปให้ลองสารเสพติด 54.6%",
+            source: "ที่มา: Boonchutima และ Kongchan (2017) Psychology Research and Behavior Management · ข้อมูลปี 2559",
+            guess: "เคยถูกชวนผ่านแอปให้ลองสารเสพติด",
+            prompt: "ลองทายก่อน: กี่เปอร์เซ็นต์ของผู้ตอบเคยถูกชวนผ่านแอปให้ลองสารเสพติด",
+            answerNote: "มากกว่าครึ่งของผู้ตอบทั้งหมด",
+            data: [
+              { label: "ใช้แอปหาคู่ในหกเดือนที่ผ่านมา", value: 73.74 },
+              { label: "เคยถูกชวนผ่านแอปให้ลองสารเสพติด", value: 54.6 },
+            ],
+          },
+        },
+        {
+          kind: "p",
+          text: "ในกลุ่มที่เคยใช้สาร 82.9% ได้สารมาจากการแบ่งหรือซื้อร่วมกับคนที่เจอผ่านแอป ช่องทางนี้จึงทำหน้าที่ทั้งชวนและกระจาย และ 77.1% ของกลุ่มนี้ไม่ได้ตรวจเอชไอวีเลยในหกเดือนที่ผ่านมา",
+        },
+        {
+          kind: "p",
+          text: "ผลที่ทีมวิจัยให้น้ำหนักที่สุดมาจากการวิเคราะห์ถดถอย ตัวที่บอกพฤติกรรมการใช้สารได้ดีที่สุดสองตัวคือการตัดสินใจรับคำชวน และความพอใจเมื่อได้รับคำชวน แบบจำลองอธิบายพฤติกรรมได้ราว 60% คำชวนจึงมีน้ำหนักเกินกว่าทัศนคติที่มีอยู่เดิม",
+        },
+        { kind: "h2", text: "สามข้อสำหรับคนออกแบบแคมเปญสุขภาพ" },
+        {
+          kind: "tips",
+          items: [
+            {
+              title: "ไปอยู่ในที่ที่ผู้รับสารอยู่แล้ว",
+              text: "ทั้งสองงานแนะนำให้ย้ายการสื่อสารเข้าไปในช่องทางที่ผู้รับสารใช้จริง แทนการรอให้คนเดินมาหาข้อมูล งานป้องกันที่รอให้คนค้นหา จะมาถึงหลังคำชวนเสมอ",
+            },
+            {
+              title: "พูดกับความรู้สึกว่ารู้จักกันแล้ว",
+              text: "ข้อความเรื่องคนแปลกหน้าไม่ตรงกับประสบการณ์ของผู้รับ สารที่ใช้ได้ต้องยอมรับว่าความไว้ใจเกิดขึ้นแล้ว และชวนให้ป้องกันทั้งที่ไว้ใจ",
+            },
+            {
+              title: "ออกแบบจังหวะที่คำชวนมาถึง",
+              text: "จุดที่ควรเข้าไปคือวินาทีที่ได้รับคำชวน ไม่ใช่ตอนใช้ ข้อความเรื่องการตรวจและเรื่องสารเสพติดควรออกแบบด้วยกัน ไม่แยกเป็นสองแคมเปญ",
+            },
+          ],
+        },
+        { kind: "h2", text: "ข้อควรระวังในการอ่านข้อมูล" },
+        {
+          kind: "p",
+          text: "ทั้งสองงานรายงานความสัมพันธ์ ไม่ใช่เหตุและผล การเปิดเผยข้อมูลกับการไม่ป้องกันขยับไปด้วยกัน แต่ข้อมูลนี้ไม่ได้พิสูจน์ว่าอย่างหนึ่งทำให้เกิดอีกอย่าง ผู้ตอบมาจากการรับสมัครตามสะดวกผ่านเว็บบอร์ดและกลุ่มออนไลน์บางแห่ง ผู้วิจัยระบุเองว่าไม่ใช่ตัวแทนของประเทศ ข้อมูลเก็บเมื่อปี 2558 และ 2559 ทั้งแอปที่ใช้และวิธีป้องกันเอชไอวีเปลี่ยนไปมากแล้ว ตัวเลขจึงเหมาะกับการอ่านกลไก ไม่ใช่การบรรยายสถานการณ์วันนี้ บทคัดย่อของงานชิ้นแรกระบุผู้ตอบ 286 คน ซึ่งไม่ตรงกับเนื้อหาที่ระบุ 277 คนและผ่านเกณฑ์ 222 คน บทความนี้ใช้ตัวเลขจากเนื้อหา",
+        },
+        { kind: "h2", text: "ช่องทางส่วนตัวไม่ใช่ข้อยกเว้น" },
+        {
+          kind: "p",
+          text: "การตัดสินใจเรื่องสุขภาพจำนวนมากเกิดในบทสนทนาส่วนตัว ไม่ใช่หน้าโปสเตอร์ งานสองชิ้นนี้ศึกษากลุ่มเดียวและช่องทางเดียว แต่คำถามที่ทิ้งไว้ใช้ได้กว้างกว่านั้น ข้อความของเราอยู่ที่ไหนในวินาทีที่คนตัดสินใจ",
+        },
+        {
+          kind: "note",
+          text: "หากหน่วยงานของคุณกำลังออกแบบการสื่อสารสุขภาพกับกลุ่มที่แคมเปญสาธารณะเข้าไม่ถึง ศูนย์ความเป็นเลิศด้านนวัตกรรมการสื่อสาร คณะนิเทศศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย ยินดีพูดคุยและออกแบบร่วมกับคุณ",
+        },
+      ],
+    },
+    en: {
+      title: "Health messages have to arrive before the invitation does: lessons from private channels",
+      dek: "Two studies of dating apps suggest risk does not begin with behaviour. It begins with trust and with an invitation, both of which happen in private chats that public campaigns do not reach.",
+      body: [
+        {
+          kind: "p",
+          text: "A communications officer at a health agency (a fictional scenario) has just launched a campaign encouraging sexual-health testing, with billboards, posters and clips on the agency's page. Reach is good, but the number of people coming to test has barely moved. She begins to wonder where the people she wants to talk to actually make this decision, and where her message is at that moment.",
+        },
+        {
+          kind: "p",
+          text: "Two studies co-authored by Assoc. Prof. Dr Smith Boonchutima give part of the answer. Both surveyed men who have sex with men in Thailand who use dating apps. We present them for the communication-design lesson, not to judge anyone's behaviour, and we do not name the apps, because the findings concern what happens on the channel and not the platforms themselves.",
+        },
+        { kind: "h2", text: "Trust comes first, and protection drops after it" },
+        {
+          kind: "p",
+          text: "The first study (published in 2016, data collected in early 2015) was an anonymous online survey in which 222 people passed screening. The research team found that disclosing identifying information while chatting, such as a Facebook account, a mobile number or an address, correlated with unprotected sex. Of the respondents, 88.3% withheld their real name, yet 80% shared a real photograph of themselves.",
+          links: [{ match: "was an anonymous online survey", href: "/en/research/dating-apps-disclosure-msm" }],
+        },
+        {
+          kind: "p",
+          text: "The part that shapes the message is the mechanism, not the channel. Exchanging personal information builds the feeling of already knowing someone. A message addressed to a person who is \"about to meet a stranger\" is therefore addressed to the wrong person, because for the receiver the other party is no longer a stranger.",
+        },
+        {
+          kind: "chart",
+          chart: {
+            type: "bar",
+            title: "Condom use was concentrated on one activity",
+            subtitle: "Share of respondents using a condom, by type of sex · online survey, early 2015",
+            alt: "Bar chart of condom use: anal sex 91.5%, manual sex 17.9%, oral sex 13.2%",
+            source: "Source: Boonchutima et al. (2016), Journal of Health Research · 2015 data",
+            data: [
+              { label: "Anal sex", value: 91.5, highlight: true },
+              { label: "Manual sex", value: 17.9 },
+              { label: "Oral sex", value: 13.2 },
+            ],
+          },
+        },
+        {
+          kind: "p",
+          text: "The gap in the chart suggests respondents held an incomplete picture of transmission routes. In the six months before the survey, 37.3% had never tested for HIV.",
+        },
+        { kind: "h2", text: "The invitation outweighs the attitude" },
+        {
+          kind: "p",
+          text: "The second study, by Assoc. Prof. Dr Smith Boonchutima and Dr Wassayut Kongjan (published in 2017, data collected in early 2016), surveyed 350 people to ask whether the same channel is used to invite others to try illicit substances.",
+          links: [{ match: "surveyed 350 people", href: "/en/research/dating-apps-substance-persuasion" }],
+        },
+        {
+          kind: "chart",
+          chart: {
+            type: "race",
+            title: "More than half had been invited through an app",
+            subtitle: "Share of 350 survey respondents · early 2016",
+            alt: "Bar chart of the share of respondents: used a dating app in the previous six months 73.74%, had been urged through an app to try a substance 54.6%",
+            source: "Source: Boonchutima and Kongchan (2017), Psychology Research and Behavior Management · 2016 data",
+            guess: "Urged through an app to try a substance",
+            prompt: "Guess first: what share of respondents had been urged through an app to try a substance?",
+            answerNote: "More than half of all respondents",
+            data: [
+              { label: "Used a dating app in the previous six months", value: 73.74 },
+              { label: "Urged through an app to try a substance", value: 54.6 },
+            ],
+          },
+        },
+        {
+          kind: "p",
+          text: "Among those who had used substances, 82.9% obtained them by sharing with, or buying alongside, people they had met through the apps. The channel therefore both persuades and distributes. And 77.1% of that group had not tested for HIV at all in the previous six months.",
+        },
+        {
+          kind: "p",
+          text: "The result the research team weighs most heavily comes from the regression analysis. The two strongest predictors of substance use were the decision to accept an invitation and the satisfaction felt on receiving one, with the models accounting for roughly 60% of the behaviour. The invitation carries weight over and above existing attitudes.",
+        },
+        { kind: "h2", text: "Three points for health campaign designers" },
+        {
+          kind: "tips",
+          items: [
+            {
+              title: "Be where the audience already is",
+              text: "Both studies recommend moving communication into the channels the audience actually uses, rather than waiting for people to come looking. Prevention that waits to be searched for will always arrive after the invitation.",
+            },
+            {
+              title: "Speak to the feeling of already knowing someone",
+              text: "A message about strangers does not match the receiver's experience. A usable message accepts that trust has already formed, and asks for protection alongside it.",
+            },
+            {
+              title: "Design for the moment the invitation arrives",
+              text: "The point of intervention is the moment of being asked, not the moment of use. Testing messages and substance messages should be designed together, not run as two campaigns.",
+            },
+          ],
+        },
+        { kind: "h2", text: "Limits to keep in mind" },
+        {
+          kind: "p",
+          text: "Both studies report correlations, not causes. Disclosure and unprotected sex move together, but the data do not establish that one produces the other. Respondents were recruited by convenience through particular web boards and online groups, and the authors state they cannot stand for the country. The data were collected in 2015 and 2016; both the apps in use and the means of HIV prevention have changed substantially, so the figures are best read for the mechanism and not as a description of today. The first study's abstract states 286 respondents, which does not match the body's 277 respondents and 222 who passed screening. This article uses the body's figures.",
+        },
+        { kind: "h2", text: "Private channels are not the exception" },
+        {
+          kind: "p",
+          text: "Many health decisions are made in private conversation, not in front of a poster. These two studies examine one group and one channel, but the question they leave behind applies more widely: where is our message at the moment someone decides?",
+        },
+        {
+          kind: "note",
+          text: "If your organisation is designing health communication for groups that public campaigns do not reach, the Center of Excellence in Communication Innovation at Chulalongkorn University's Faculty of Communication Arts would be glad to talk and design it with you.",
+        },
+      ],
+    },
+  },
+  {
+    slug: "declare-the-plan-first",
+    date: "2026-12-16",
+    author: SMITH,
+    palette: [3, 17],
+    evidence: ["infectious-disease-stigma-scales", "fever-diagnostics-antibiotics-trial", "precede-proceed-myanmar-pt"],
+    th: {
+      title: "ประกาศแผนก่อนลงมือ สิ่งที่โครงการสื่อสารเรียนได้จากแผนวิจัย",
+      dek: "แผนวิจัยสองฉบับและโครงการอบรมหนึ่งโครงการ แสดงนิสัยเดียวกันสามข้อ คือบอกเกณฑ์ตัดสินไว้ล่วงหน้า ให้คนในชุมชนนั่งร่วมโต๊ะตั้งแต่แรก และหาสาเหตุก่อนออกแบบทางแก้",
+      body: [
+        {
+          kind: "p",
+          text: "ผู้จัดการโครงการรณรงค์แห่งหนึ่ง (สถานการณ์สมมติ) กำลังเขียนรายงานปิดโครงการ ตัวเลขออกมากลางๆ เธอรู้ว่าเขียนให้ดูเป็นความสำเร็จได้ เพราะตอนเริ่มโครงการไม่มีใครเขียนไว้ว่าเท่าไรจึงเรียกว่าสำเร็จ",
+        },
+        {
+          kind: "p",
+          text: "งานวิจัยด้านสุขภาพมีวิธีกันปัญหานี้ คือตีพิมพ์แผนก่อนเก็บข้อมูล งานสามชิ้นที่ ดร.พยู ฮนิน ไหล่ ร่วมเขียน แสดงนิสัยที่โครงการสื่อสารยืมไปใช้ได้ สองชิ้นแรกเป็นแผนวิจัยที่ยังไม่มีผล เราเล่าในฐานะแผน ไม่ใช่ข้อค้นพบ",
+        },
+        { kind: "h2", text: "บอกไว้ก่อนว่าเท่าไรจึงเรียกว่าสำเร็จ" },
+        {
+          kind: "p",
+          text: "แผนวิจัยชิ้นแรก (ตีพิมพ์ปี 2563) วางการทดลองในสถานพยาบาลเก้าแห่งในหกประเทศ รับผู้ป่วยอย่างน้อย 21,876 คน เพื่อทดสอบว่าชุดตรวจเร็ว แนวทางตัดสินใจทางคลินิก และการอบรมกับการสื่อสาร ลดการจ่ายยาปฏิชีวนะที่ไม่จำเป็นได้หรือไม่ เป้าหมายประกาศไว้ล่วงหน้าว่าต้องลดได้อย่างน้อย 30% จากค่าตั้งต้น ไม่ใช่แค่ลดได้บ้าง",
+          links: [{ match: "วางการทดลองในสถานพยาบาลเก้าแห่งในหกประเทศ", href: "/research/fever-diagnostics-antibiotics-trial" }],
+        },
+        {
+          kind: "p",
+          text: "แผนนี้มีผลลัพธ์หลักสองตัวที่ต้องอ่านคู่กัน คือสัดส่วนการจ่ายยาปฏิชีวนะ และสัดส่วนผู้ป่วยที่อาการดีในวันที่เจ็ด การจับคู่ตัววัดแบบนี้กันข้อสรุปที่ว่าจ่ายยาน้อยลง โดยไม่รู้ว่าผู้ป่วยแย่ลงหรือไม่",
+        },
+        { kind: "h2", text: "ให้คนในชุมชนนั่งร่วมโต๊ะตั้งแต่แรก" },
+        {
+          kind: "p",
+          text: "แผนวิจัยชิ้นที่สองของ ดร.พยู ฮนิน ไหล่ รศ.ดร.สมิทธิ์ บุญชุติมา และคณะ (ตีพิมพ์ปี 2569) ตั้งใจสร้างเครื่องมือวัดการตีตราระหว่างโรคระบาดเป็นภาษาไทยและภาษาพม่า สำหรับสองชุมชน คณะผู้เชี่ยวชาญที่ตรวจเครื่องมือมีแปดคนต่อคณะ และไม่ได้มีแต่นักวิชาการ",
+          links: [{ match: "ตั้งใจสร้างเครื่องมือวัดการตีตราระหว่างโรคระบาด", href: "/research/infectious-disease-stigma-scales" }],
+        },
+        {
+          kind: "chart",
+          chart: {
+            type: "race",
+            title: "คณะผู้เชี่ยวชาญแปดคน มีคนในชุมชนอยู่ด้วยตั้งแต่ต้น",
+            subtitle: "องค์ประกอบของคณะผู้เชี่ยวชาญหนึ่งคณะตามแผนวิจัย",
+            alt: "กราฟแท่งแสดงองค์ประกอบของคณะผู้เชี่ยวชาญแปดคน ผู้นำชุมชนที่มีประสบการณ์ตรง 2 คน ผู้เชี่ยวชาญด้านสุขภาพ 2 คน นักวิจัย 2 คน ผู้เชี่ยวชาญด้านภาษา 1 คน และผู้เชี่ยวชาญด้านวัฒนธรรม 1 คน",
+            source: "ที่มา: Hlaing และคณะ (2026) Wellcome Open Research · แผนวิจัย ยังไม่มีผล",
+            guess: "ผู้นำชุมชนที่มีประสบการณ์ตรง",
+            prompt: "ลองทายก่อน: ในคณะผู้เชี่ยวชาญแปดคน มีกี่คนที่เป็นผู้นำชุมชนซึ่งมีประสบการณ์ตรง",
+            guessMax: 8,
+            unit: " คน",
+            answerNote: "เท่ากับจำนวนนักวิจัยในคณะ",
+            data: [
+              { label: "ผู้นำชุมชนที่มีประสบการณ์ตรง", value: 2 },
+              { label: "ผู้เชี่ยวชาญด้านสุขภาพที่ทำงานกับกลุ่มนั้น", value: 2 },
+              { label: "นักวิจัย", value: 2 },
+              { label: "ผู้เชี่ยวชาญด้านภาษา", value: 1 },
+              { label: "ผู้เชี่ยวชาญด้านวัฒนธรรม", value: 1 },
+            ],
+          },
+        },
+        {
+          kind: "p",
+          text: "เกณฑ์ตัดสินของแผนนี้ประกาศไว้ล่วงหน้าเช่นกัน ข้อคำถามที่ได้คะแนนความตรงเชิงเนื้อหาต่ำกว่า 0.78 ต้องกลับไปแก้ ผู้เขียนให้เหตุผลของการทำแผนนี้ว่า เครื่องมือวัดการตีตราส่วนใหญ่มาถึงช้าเกินไป เพราะเริ่มออกแบบเมื่อโรคระบาดเกิดขึ้นแล้ว",
+        },
+        { kind: "h2", text: "หาสาเหตุก่อนออกแบบทางแก้" },
+        {
+          kind: "p",
+          text: "งานชิ้นที่สามมีผลแล้ว งานของ ดร.พยู ฮนิน ไหล่ และคณะ (ตีพิมพ์ปี 2562) ใช้แบบจำลองการวางแผนที่บังคับให้หาสาเหตุก่อน ทีมวิจัยสัมภาษณ์เชิงลึกนักกายภาพบำบัดในเมียนมา 18 คน ก่อนจะเขียนคู่มือ 14 บทและจัดอบรมเข้มข้นสี่วันกับผู้เข้าร่วม 34 คน",
+          links: [{ match: "ใช้แบบจำลองการวางแผนที่บังคับให้หาสาเหตุก่อน", href: "/research/precede-proceed-myanmar-pt" }],
+        },
+        {
+          kind: "p",
+          text: "สิ่งที่การสัมภาษณ์พบคือสาเหตุอยู่ที่วิธีสอนและที่ทำงาน ไม่ใช่ตัวบุคคล เนื้อหาอบรมจึงออกแบบมาแก้ตรงนั้น ทีมวิจัยวัดสามครั้ง คือก่อนอบรม หลังอบรมทันที และหนึ่งเดือนให้หลัง การเปลี่ยนแปลงยังอยู่เมื่อผ่านไปหนึ่งเดือน",
+        },
+        { kind: "h2", text: "สี่ข้อที่โครงการสื่อสารยืมไปใช้ได้" },
+        {
+          kind: "tips",
+          items: [
+            {
+              title: "เขียนเกณฑ์ความสำเร็จก่อนเริ่ม",
+              text: "ระบุตัวเลขและกำหนดเวลาไว้ในเอกสารที่คนนอกทีมเห็นได้ เกณฑ์ที่ตั้งหลังเห็นผลไม่ใช่เกณฑ์",
+            },
+            {
+              title: "จับคู่ตัววัดที่ถ่วงกัน",
+              text: "ถ้าวัดยอดเข้าถึง ให้วัดสิ่งที่อาจเสียไปด้วย เช่น ความเข้าใจผิดหรือความไว้ใจ แบบเดียวกับที่แผนวิจัยวัดการจ่ายยาคู่กับอาการของผู้ป่วย",
+            },
+            {
+              title: "ให้ผู้รับสารอยู่ในคณะที่ตัดสิน",
+              text: "ไม่ใช่แค่ถามความเห็นตอนท้าย คนที่มีประสบการณ์ตรงควรมีที่นั่งในคณะที่ตรวจเครื่องมือและข้อความตั้งแต่รอบแรก",
+            },
+            {
+              title: "วัดซ้ำหลังโครงการจบ",
+              text: "ผลหลังกิจกรรมทันทีบอกได้น้อย การวัดอีกครั้งเมื่อเวลาผ่านไปบอกว่าการเปลี่ยนแปลงอยู่ต่อหรือไม่",
+            },
+          ],
+        },
+        { kind: "h2", text: "ข้อควรระวังในการอ่านข้อมูล" },
+        {
+          kind: "p",
+          text: "แผนวิจัยทั้งสองฉบับยังไม่มีผล ณ วันที่ตีพิมพ์ การทำตามแผนได้จริงหรือไม่เป็นอีกเรื่องหนึ่ง แผนเครื่องมือวัดการตีตรายังรอการอนุมัติด้านจริยธรรมในวันที่ตีพิมพ์ งานอบรมนักกายภาพบำบัดมีผู้เข้าร่วม 34 คนในเมืองเดียว ไม่มีกลุ่มเปรียบเทียบ ติดตามนานที่สุดหนึ่งเดือน และวัดการปฏิบัติงาน ไม่ใช่ผลที่เกิดกับผู้ป่วย การนำนิสัยของงานวิจัยสุขภาพมาใช้กับโครงการสื่อสารเป็นข้อเสนอของเรา ไม่ใช่ข้อสรุปของผู้วิจัย",
+        },
+        { kind: "h2", text: "แผนที่ประกาศแล้วคือคำสัญญา" },
+        {
+          kind: "p",
+          text: "ผู้จัดการในเรื่องเปิดเขียนรายงานให้ดูดีได้ เพราะไม่มีใครรู้ว่าเธอสัญญาอะไรไว้ แผนที่ประกาศก่อนลงมือทำให้คำถามนั้นมีคำตอบตั้งแต่วันแรก และทำให้ผลที่ออกมากลางๆ ยังมีค่า เพราะทุกคนรู้ว่ากำลังเทียบกับอะไร",
+        },
+        {
+          kind: "note",
+          text: "หากหน่วยงานของคุณอยากวางแผนประเมินผลตั้งแต่ก่อนเริ่มโครงการ ศูนย์ความเป็นเลิศด้านนวัตกรรมการสื่อสาร คณะนิเทศศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย ยินดีพูดคุยและออกแบบร่วมกับคุณ",
+        },
+      ],
+    },
+    en: {
+      title: "Declare the plan before you start: what communication projects can learn from research protocols",
+      dek: "Two research protocols and one training programme show the same three habits: state the decision thresholds in advance, seat community members at the table from the start, and find the causes before designing the remedy.",
+      body: [
+        {
+          kind: "p",
+          text: "A campaign manager (a fictional scenario) is writing her closing report. The numbers came out middling. She knows she can write them up as a success, because when the project began nobody wrote down how much would count as one.",
+        },
+        {
+          kind: "p",
+          text: "Health research has a way of preventing that: publishing the plan before collecting data. Three pieces of work co-authored by Dr Phyu Hnin Hlaing show habits that communication projects can borrow. The first two are protocols with no results yet, and we present them as plans, not findings.",
+        },
+        { kind: "h2", text: "Say in advance how much counts as success" },
+        {
+          kind: "p",
+          text: "The first protocol (published in 2020) sets out a trial across nine clinical sites in six countries, enrolling at least 21,876 patients, to test whether rapid tests, a clinical algorithm, and training and communication can reduce unnecessary antibiotic prescribing. The target is declared in advance: a reduction of at least 30% from baseline, not merely some reduction.",
+          links: [{ match: "sets out a trial across nine clinical sites in six countries", href: "/en/research/fever-diagnostics-antibiotics-trial" }],
+        },
+        {
+          kind: "p",
+          text: "The plan has two primary outcomes that have to be read together: the proportion of antibiotic prescriptions, and the proportion of patients with a favourable outcome on day seven. Pairing the measures guards against concluding that prescribing fell without knowing whether patients did worse.",
+        },
+        { kind: "h2", text: "Seat community members at the table from the start" },
+        {
+          kind: "p",
+          text: "The second protocol, by Dr Phyu Hnin Hlaing, Assoc. Prof. Dr Smith Boonchutima and colleagues (published in 2026), sets out to build an instrument for measuring stigma during outbreaks in Thai and Burmese, for two communities. Each expert panel reviewing the instrument has eight members, and they are not all academics.",
+          links: [{ match: "sets out to build an instrument for measuring stigma during outbreaks", href: "/en/research/infectious-disease-stigma-scales" }],
+        },
+        {
+          kind: "chart",
+          chart: {
+            type: "race",
+            title: "A panel of eight, with community members in it from the outset",
+            subtitle: "Composition of one expert panel under the protocol",
+            alt: "Bar chart of the composition of an eight-member expert panel: 2 community leaders with lived experience, 2 health specialists, 2 researchers, 1 language expert and 1 cultural expert",
+            source: "Source: Hlaing et al. (2026), Wellcome Open Research · a protocol, no results yet",
+            guess: "Community leaders with lived experience",
+            prompt: "Guess first: of the eight panel members, how many are community leaders with lived experience?",
+            guessMax: 8,
+            unit: " people",
+            answerNote: "The same number as the researchers on the panel",
+            data: [
+              { label: "Community leaders with lived experience", value: 2 },
+              { label: "Health specialists working with that group", value: 2 },
+              { label: "Researchers", value: 2 },
+              { label: "Language expert", value: 1 },
+              { label: "Cultural expert", value: 1 },
+            ],
+          },
+        },
+        {
+          kind: "p",
+          text: "This plan's decision thresholds are declared in advance too: items scoring below 0.78 on content validity go back for revision. The authors' stated reason for the work is that most stigma instruments arrive too late, because design begins once the outbreak is already under way.",
+        },
+        { kind: "h2", text: "Find the causes before designing the remedy" },
+        {
+          kind: "p",
+          text: "The third piece of work has results. A study by Dr Phyu Hnin Hlaing and colleagues (published in 2019) used a planning model that forces you to find the causes first. The research team held in-depth interviews with 18 physical therapists in Myanmar before writing a 14-chapter workbook and running a four-day intensive workshop for 34 participants.",
+          links: [{ match: "used a planning model that forces you to find the causes first", href: "/en/research/precede-proceed-myanmar-pt" }],
+        },
+        {
+          kind: "p",
+          text: "What the interviews found was that the cause sat in how people were taught and where they worked, not in the individuals, so the training was built against that. The team measured three times: before the workshop, immediately after, and one month later. The change was still there after a month.",
+        },
+        { kind: "h2", text: "Four habits communication projects can borrow" },
+        {
+          kind: "tips",
+          items: [
+            {
+              title: "Write the success criteria before you begin",
+              text: "Put the number and the deadline in a document people outside the team can see. A criterion set after the results are in is not a criterion.",
+            },
+            {
+              title: "Pair measures that pull against each other",
+              text: "If you measure reach, also measure what might be lost, such as misunderstanding or trust, in the way the protocol measures prescribing alongside patient outcomes.",
+            },
+            {
+              title: "Put the audience on the panel that decides",
+              text: "Not only asked for an opinion at the end. People with lived experience should have a seat on the panel reviewing instruments and messages from the first round.",
+            },
+            {
+              title: "Measure again after the project ends",
+              text: "A result taken right after an activity says little. Measuring again later shows whether the change lasted.",
+            },
+          ],
+        },
+        { kind: "h2", text: "Limits to keep in mind" },
+        {
+          kind: "p",
+          text: "Neither protocol had results at publication, and whether a plan is carried out as written is a separate matter. The stigma-instrument protocol was still awaiting ethics approval when published. The physical-therapy workshop had 34 participants in one city, no comparison group and a longest follow-up of one month, and it measured practice, not patient outcomes. Applying the habits of health research to communication projects is our proposal, not the researchers' conclusion.",
+        },
+        { kind: "h2", text: "A declared plan is a promise" },
+        {
+          kind: "p",
+          text: "The manager in the opening could dress up her report because nobody knew what she had promised. A plan declared before the work starts answers that question on day one, and it makes a middling result still worth having, because everyone knows what it is being compared with.",
+        },
+        {
+          kind: "note",
+          text: "If your organisation wants to plan its evaluation before the project begins, the Center of Excellence in Communication Innovation at Chulalongkorn University's Faculty of Communication Arts would be glad to talk and design it with you.",
+        },
+      ],
+    },
+  },
+  {
+    slug: "i-did-not-mean-it",
+    date: "2026-12-16",
+    author: SMITH,
+    palette: [5, 16],
+    evidence: ["sexual-harassment-entertainment-tv", "unintentional-speech-acts-praxeology", "bayesian-probability-communication"],
+    th: {
+      title: "\"ไม่ได้ตั้งใจ\" ไม่ได้ทำให้ผลของคำพูดหายไป",
+      dek: "งานวิจัยเรื่องรายการบันเทิงไทยกับบทความเชิงแนวคิดสองชิ้น ให้คำถามสามข้อสำหรับรับมือคำแก้ตัวว่าแค่พูดเล่น และวิธีออกแบบสารที่ไม่ต้องมาแก้ทีหลัง",
+      body: [
+        {
+          kind: "p",
+          text: "ทีมผลิตรายการแห่งหนึ่ง (สถานการณ์สมมติ) นั่งประชุมฉุกเฉินหลังคลิปตอนล่าสุดถูกวิจารณ์หนัก พิธีกรบอกว่าแค่แซวเล่น ไม่ได้ตั้งใจให้ใครอึดอัด ฝ่ายประชาสัมพันธ์ร่างแถลงการณ์ที่ขึ้นต้นด้วยประโยคเดียวกัน คำถามที่ไม่มีใครในห้องถามคือ ผู้ชมสนใจเจตนาหรือสนใจสิ่งที่เกิดขึ้น",
+        },
+        {
+          kind: "p",
+          text: "บทความนี้เล่างานสามชิ้น ชิ้นแรกมีข้อมูลจากผู้ชมจริง อีกสองชิ้นเป็นบทความเชิงแนวคิดของ รศ.ดร. Pavel Slutskiy ซึ่งเป็นข้อเสนอของผู้เขียน ไม่ใช่จุดยืนของศูนย์ฯ เราไม่ระบุชื่อรายการ สถานี และบุคคลในงาน",
+        },
+        { kind: "h2", text: "เสียงหัวเราะไม่ได้ทำให้ผู้ชมมองข้าม" },
+        {
+          kind: "p",
+          text: "งานของ Jamjang และ ผศ.ดร.ธีรดา จงกลรัตนาภรณ์ (ตีพิมพ์ปี 2566) วิเคราะห์รายการบันเทิงแปดตอนที่ถูกวิจารณ์ในข่าวระหว่างปี 2559 ถึง 2563 และสำรวจผู้ชมในกรุงเทพฯ 425 คน ทีมวิจัยพบว่าองค์กรผู้ผลิตนำเสนอเนื้อหาการคุกคามทางเพศควบคู่กับความตลก เพื่อลดความรุนแรงลงพอให้ออกอากาศได้",
+          links: [{ match: "วิเคราะห์รายการบันเทิงแปดตอนที่ถูกวิจารณ์ในข่าว", href: "/research/sexual-harassment-entertainment-tv" }],
+        },
+        {
+          kind: "chart",
+          chart: {
+            type: "race",
+            title: "การคุกคามส่วนใหญ่มาในรูปคำพูด",
+            subtitle: "จำนวนครั้งที่พบในรายการแปดตอนที่ถูกวิจารณ์ในข่าว ปี 2559 ถึง 2563 แยกตามรูปแบบ",
+            alt: "กราฟแท่งแสดงจำนวนครั้งของการคุกคามแยกตามรูปแบบ ทางวาจา 45 ครั้ง ไม่ใช้วาจา 9 ครั้ง หลายรูปแบบร่วมกัน 8 ครั้ง และทางกาย 7 ครั้ง",
+            source: "ที่มา: Jamjang และ Chongkolrattanaporn (2023) Journal of Communication Arts · แปดตอนที่เลือกเพราะเป็นข่าวแล้ว",
+            guess: "ทางวาจา",
+            prompt: "ลองทายก่อน: จากทั้งหมด 69 ครั้ง มีกี่ครั้งที่เป็นการคุกคามทางวาจา",
+            guessMax: 69,
+            unit: " ครั้ง",
+            answerNote: "มากกว่ารูปแบบอื่นทั้งหมดรวมกัน",
+            data: [
+              { label: "ทางวาจา", value: 45 },
+              { label: "ไม่ใช้วาจา", value: 9 },
+              { label: "หลายรูปแบบร่วมกัน", value: 8 },
+              { label: "ทางกาย", value: 7 },
+            ],
+          },
+        },
+        {
+          kind: "p",
+          text: "เหตุผลที่อยู่เบื้องหลังแทบทุกกรณีเหมือนกัน คือทำจนเป็นนิสัย และทำเพื่อความบันเทิงตามรูปแบบรายการ ฝั่งผู้ชม ทัศนคติเชิงลบต่อองค์กรขยับไปทางเดียวกับพฤติกรรมไม่สนับสนุนองค์กร (r = 0.683) อายุ การศึกษา และรายได้ ไม่ทำให้การรับรู้เนื้อหาต่างกัน ส่วนเพศทำให้ต่าง โดยผู้ชมที่มีความหลากหลายทางเพศรับรู้เนื้อหานี้ในระดับสูงกว่ากลุ่มอื่น",
+        },
+        { kind: "h2", text: "ข้อเสนอ: ไม่ตั้งใจ แต่ผลยังต้องรับ" },
+        {
+          kind: "p",
+          text: "บทความเชิงแนวคิดชิ้นแรก (ตีพิมพ์ปี 2567) ถามว่าการใช้คำพูดเพื่อทำบางอย่าง เช่น สัญญา สั่ง หรือขอ ต้องมีเจตนาเสมอหรือไม่ ผู้เขียนเสนอว่าถ้าไม่มีเจตนาก็ไม่นับเป็นการกระทำทางคำพูด แต่ผลที่ตามมายังต้องรับผิดชอบ เหมือนอุบัติเหตุที่ทำของคนอื่นเสียหาย ความรับผิดมาจากความเชื่อมโยงเชิงเหตุผล ไม่ได้มาจากเจตนา",
+          links: [{ match: "ถามว่าการใช้คำพูดเพื่อทำบางอย่าง", href: "/research/unintentional-speech-acts-praxeology" }],
+        },
+        {
+          kind: "p",
+          text: "ตัวอย่างในบทความคือลูกค้าร้านอาหารที่สั่งผิดโดยไม่ตั้งใจ แต่ทำตามขั้นตอนการสั่งครบ เขายังต้องจ่าย ธรรมเนียมที่ทุกคนเข้าใจร่วมกันทำให้ผลเกิดขึ้นแม้ไม่มีเจตนา ข้อเสนอนี้ใช้ได้ต่อเมื่อยอมรับสมมติฐานของผู้เขียนว่าการกระทำต้องมีเป้าหมายเสมอ ซึ่งนักปรัชญาภาษาหลายคนไม่เห็นด้วย",
+        },
+        { kind: "h2", text: "ข้อเสนอ: ทุกครั้งที่สื่อสารคือการทดสอบความเชื่อเรื่องผู้รับ" },
+        {
+          kind: "p",
+          text: "บทความเชิงแนวคิดชิ้นที่สอง (ตีพิมพ์ปี 2567) เสนอให้ย้ายความน่าจะเป็นในการสื่อสารมาไว้ที่ผู้ส่ง ผู้ส่งลงมือบนความเชื่อตั้งต้นว่าผู้รับรู้อะไรและใช้รหัสเดียวกันหรือไม่ เก็บหลักฐานจากเสียงตอบรับ แล้วปรับความเชื่อใหม่ การสื่อสารแต่ละครั้งจึงเป็นการทดสอบสมมติฐานของผู้ส่งเอง",
+          links: [{ match: "เสนอให้ย้ายความน่าจะเป็นในการสื่อสารมาไว้ที่ผู้ส่ง", href: "/research/bayesian-probability-communication" }],
+        },
+        {
+          kind: "p",
+          text: "เมื่ออ่านคู่กับงานเรื่องรายการบันเทิง เราเห็นว่ามุกที่เคยผ่านคือความเชื่อตั้งต้นที่ไม่เคยถูกปรับ เหตุผลว่าทำจนเป็นนิสัยแปลได้ว่าไม่มีใครกลับไปดูเสียงตอบรับ การอ่านแบบนี้เป็นของเรา ไม่ใช่ข้อสรุปของงานชิ้นใด",
+        },
+        { kind: "h2", text: "สามคำถามเมื่อมีคนบอกว่าไม่ได้ตั้งใจ" },
+        {
+          kind: "tips",
+          items: [
+            {
+              title: "มีเจตนาให้เกิดผลนั้นหรือไม่",
+              text: "คำถามนี้ตัดสินน้ำเสียงของคำขอโทษ แต่ไม่ได้ตัดสินว่าต้องขอโทษหรือไม่",
+            },
+            {
+              title: "มีเจตนาใช้ธรรมเนียมนั้นหรือไม่",
+              text: "การแซวออกอากาศคือการใช้รูปแบบรายการอย่างตั้งใจ แม้ไม่ได้ตั้งใจทำร้ายใคร ผู้ผลิตจึงอ้างว่าเป็นอุบัติเหตุได้ยาก",
+            },
+            {
+              title: "ผลเกิดขึ้นแล้วหรือยัง",
+              text: "ถ้าเกิดแล้ว ให้เริ่มจากผล ไม่ใช่จากเจตนา แถลงการณ์ที่ขึ้นต้นด้วยเจตนากำลังตอบคำถามที่ผู้ชมไม่ได้ถาม",
+            },
+          ],
+        },
+        { kind: "h2", text: "ข้อควรระวังในการอ่านข้อมูล" },
+        {
+          kind: "p",
+          text: "งานเรื่องรายการบันเทิงเลือกแปดตอนที่เป็นข่าวแล้ว จึงบอกไม่ได้ว่าเนื้อหาแบบนี้พบบ่อยแค่ไหนในรายการไทยโดยรวม ผู้ตอบแบบสำรวจ 425 คนอยู่ในกรุงเทพฯ 72.24% เป็นผู้หญิง และวัดพฤติกรรมจากการรายงานตนเอง ค่าความสัมพันธ์ไม่ได้พิสูจน์ว่าทัศนคติทำให้คนเลิกสนับสนุน บทความเชิงแนวคิดทั้งสองไม่มีข้อมูลเชิงประจักษ์ และตั้งอยู่บนสำนักคิดเดียว",
+        },
+        { kind: "h2", text: "เริ่มจากสิ่งที่เกิดขึ้น" },
+        {
+          kind: "p",
+          text: "ผู้วิจัยเรื่องรายการบันเทิงแนะนำให้ยึดมาตรฐานจริยธรรมสื่อตั้งแต่ขั้นผลิต แทนการแก้เมื่อเรื่องเป็นข่าว ผู้ชมมองรายการเป็นสินค้าขององค์กร เมื่อสินค้าขาดความรับผิดชอบ คำว่าไม่ได้ตั้งใจจึงไม่ได้เรียกการสนับสนุนกลับมา",
+        },
+        {
+          kind: "note",
+          text: "หากหน่วยงานของคุณต้องการทบทวนเนื้อหาก่อนเผยแพร่ หรือวางแนวทางรับมือเมื่อสารถูกตีความต่างจากที่ตั้งใจ ศูนย์ความเป็นเลิศด้านนวัตกรรมการสื่อสาร คณะนิเทศศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย ยินดีพูดคุยและออกแบบร่วมกับคุณ",
+        },
+      ],
+    },
+    en: {
+      title: "\"I didn't mean it\" does not make the effect of words go away",
+      dek: "A study of Thai entertainment programmes and two conceptual articles offer three questions for handling the just-joking defence, and a way of designing messages that do not need repairing afterwards.",
+      body: [
+        {
+          kind: "p",
+          text: "A production team (a fictional scenario) is in an emergency meeting after a clip from the latest episode drew heavy criticism. The host says it was only teasing and was never meant to make anyone uncomfortable. The publicity team drafts a statement that opens with the same sentence. The question nobody in the room asks is whether viewers care about the intention or about what happened.",
+        },
+        {
+          kind: "p",
+          text: "This article presents three pieces of work. The first has data from real viewers. The other two are conceptual articles by Assoc. Prof. Dr Pavel Slutskiy; their proposals belong to the author and are not the centre's position. We do not name the programmes, channels or people in the research.",
+        },
+        { kind: "h2", text: "Laughter does not make viewers look away" },
+        {
+          kind: "p",
+          text: "A study by Jamjang and Asst. Prof. Dr Teerada Chongkolrattanaporn (published in 2023) analysed eight entertainment programme episodes that had drawn criticism in the news between 2016 and 2020, and surveyed 425 viewers in Bangkok. The research team found that the producing organisations delivered sexual harassment content alongside comedy, to soften its severity enough to be broadcast.",
+          links: [{ match: "analysed eight entertainment programme episodes that had drawn criticism in the news", href: "/en/research/sexual-harassment-entertainment-tv" }],
+        },
+        {
+          kind: "chart",
+          chart: {
+            type: "race",
+            title: "Most of the harassment came as words",
+            subtitle: "Instances found in eight episodes criticised in the news, 2016 to 2020, by form",
+            alt: "Bar chart of harassment instances by form: verbal 45, non-verbal 9, combined forms 8, physical 7",
+            source: "Source: Jamjang and Chongkolrattanaporn (2023), Journal of Communication Arts · eight episodes selected because they had already become news",
+            guess: "Verbal",
+            prompt: "Guess first: of 69 instances in total, how many were verbal harassment?",
+            guessMax: 69,
+            unit: " instances",
+            answerNote: "More than all the other forms combined",
+            data: [
+              { label: "Verbal", value: 45 },
+              { label: "Non-verbal", value: 9 },
+              { label: "Combined forms", value: 8 },
+              { label: "Physical", value: 7 },
+            ],
+          },
+        },
+        {
+          kind: "p",
+          text: "Almost every case shared the same underlying reasons: the behaviour had become habitual, and it was done to entertain within the programme's format. On the viewers' side, a negative attitude towards the organisation moved in the same direction as unsupportive behaviour towards it (r = 0.683). Age, education and income made no difference to how the content was perceived. Gender did, with viewers of diverse gender identity perceiving it at a higher level than other groups.",
+        },
+        { kind: "h2", text: "The proposal: unintended, but still to be answered for" },
+        {
+          kind: "p",
+          text: "The first conceptual article (published in 2024) asks whether using words to do something, such as promising, ordering or requesting, must always be intentional. The author argues that without intention there is no speech act, yet the consequences still have to be answered for, as with an accident that damages someone else's property. Responsibility follows from the causal link, not from intention.",
+          links: [{ match: "asks whether using words to do something", href: "/en/research/unintentional-speech-acts-praxeology" }],
+        },
+        {
+          kind: "p",
+          text: "The article's example is a diner who orders by mistake but follows the ordering procedure correctly, and must still pay. A convention everyone shares makes the effect happen even where intention is absent. The proposal holds only if one accepts the author's premise that action is always goal-directed, which many philosophers of language do not.",
+        },
+        { kind: "h2", text: "The proposal: every act of communication tests a belief about the receiver" },
+        {
+          kind: "p",
+          text: "The second conceptual article (published in 2024) proposes moving probability in communication to the sender. The sender acts on a prior belief about what the receiver knows and whether they share a code, gathers evidence from feedback, and updates the belief. Each exchange is therefore a test of the sender's own hypothesis.",
+          links: [{ match: "proposes moving probability in communication to the sender", href: "/en/research/bayesian-probability-communication" }],
+        },
+        {
+          kind: "p",
+          text: "Read alongside the entertainment study, a joke that used to pass looks like a prior belief that was never updated. The reason that the behaviour had become habitual translates as nobody going back to look at the feedback. That reading is ours, not a conclusion of any of the three pieces.",
+        },
+        { kind: "h2", text: "Three questions when someone says they didn't mean it" },
+        {
+          kind: "tips",
+          items: [
+            {
+              title: "Was there an intention to produce that effect?",
+              text: "This question decides the tone of the apology. It does not decide whether an apology is owed.",
+            },
+            {
+              title: "Was there an intention to use that convention?",
+              text: "Teasing on air is a deliberate use of the programme's format, even when nobody means harm. A producer can hardly call it an accident.",
+            },
+            {
+              title: "Has the effect already happened?",
+              text: "If it has, start from the effect, not from the intention. A statement that opens with intention answers a question viewers did not ask.",
+            },
+          ],
+        },
+        { kind: "h2", text: "Limits to keep in mind" },
+        {
+          kind: "p",
+          text: "The entertainment study selected eight episodes that had already become news, so it cannot say how common this content is across Thai programmes generally. The 425 survey respondents were in Bangkok, 72.24% of them women, and behaviour was self-reported. The correlation does not show that attitude causes people to withdraw support. Both conceptual articles have no empirical data and rest on a single school of thought.",
+        },
+        { kind: "h2", text: "Start from what happened" },
+        {
+          kind: "p",
+          text: "The authors of the entertainment study recommend holding production to media ethics standards from the outset, rather than fixing things once the story breaks. Viewers treat a programme as the organisation's product. When the product lacks responsibility, saying it was not meant does not bring their support back.",
+        },
+        {
+          kind: "note",
+          text: "If your organisation wants to review content before release, or to set out how to respond when a message is read differently from how it was meant, the Center of Excellence in Communication Innovation at Chulalongkorn University's Faculty of Communication Arts would be glad to talk and design it with you.",
+        },
+      ],
+    },
+  },
 ];
 
 export const insightsSorted = [...insights].sort((a, b) => b.date.localeCompare(a.date));
