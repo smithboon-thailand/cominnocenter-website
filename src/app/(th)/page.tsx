@@ -2,6 +2,7 @@ import Image from "next/image";
 import HeroArtwork from "@/components/effects/HeroArtwork";
 import CtaBackdrop from "@/components/effects/CtaBackdrop";
 import Link from "next/link";
+import HomeSdgExplorer from "@/components/sdg/HomeSdgExplorer";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import DisplayHeading from "@/components/ui/DisplayHeading";
@@ -150,6 +151,11 @@ export default function HomePage() {
           <Stat value="10,000+" unit="คน" label="บุคลากรที่ผ่านการอบรม" delay={240} />
           <Stat value={`${coveredGoals}/17`} unit="เป้าหมาย" label="SDG ที่ครอบคลุม" delay={360} />
         </div>
+      </section>
+
+      {/* วงล้อ SDG แบบสำรวจ — กดซี่แล้วเห็นโครงการจริงของเป้าหมายนั้น (ช่วงที่ 4) */}
+      <section className="mx-auto max-w-7xl px-6 pb-16 md:pb-24">
+        <HomeSdgExplorer />
       </section>
 
       {/* ผลงานเด่น */}

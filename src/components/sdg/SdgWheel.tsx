@@ -8,6 +8,18 @@ import type { Locale } from "@/lib/locale";
 
 type SdgWheelProps = {
   locale?: Locale;
+  /**
+   * โหมดเลือก (หน้าแรก) — ส่งคู่กับ `onSelect`: กดซี่แล้วเรียก `onSelect` แทนการเลื่อนไป anchor
+   * ซี่ที่เลือกค้างสถานะเด่นไว้ · ไม่มี JS ลิงก์ยังพาไป `selectHref(id)` ตามปกติ
+   */
+  selected?: SdgId | null;
+  onSelect?: (id: SdgId) => void;
+  selectHref?: (id: SdgId) => string;
+  /**
+   * "full" = ทุกซี่เป็นสีของเป้าหมาย (หน้า /sdg — หน้าเดียวที่ BRAND.md PART H ให้ใช้ 17 สีเต็ม)
+   * "mono" = ซี่เป็นสีเทาของกระดาษ มีสีเฉพาะซี่ที่เลือก/ชี้อยู่ — อยู่ในเพดาน ≤ 6 สี SDG ต่อ viewport
+   */
+  tone?: "full" | "mono";
 };
 
 /** จำนวนโครงการต่อเป้าหมาย (นับทั้งเป้าหมายหลักและรอง — เกณฑ์เดียวกับ SdgPosterGrid) */
@@ -44,8 +56,17 @@ function arcPath(r0: number, r1: number, a0: number, a1: number): string {
  * hover/focus = ชื่อเป้าหมาย+จำนวนแสดงกลางวงล้อ · คลิก = anchor ไปการ์ดเป้าหมายนั้นด้านล่าง
  * ตัวอักษรใช้สี deep เท่านั้น · แอนิเมชันปิดอัตโนมัติเมื่อ prefers-reduced-motion
  */
-export default function SdgWheel({ locale = "th" }: SdgWheelProps) {
-  const [hovered, setHovered] = useState<SdgId | null>(null);
+export default function SdgWheel({
+  locale = "th",
+  selected = null,
+  onSelect,
+  selectHref,
+  tone = "full",
+}: SdgWheelProps) {
+  const [hoveredRaw, setHovered] = useState<SdgId | null>(null);
+  // ซี่ที่ชี้อยู่มาก่อน ถ้าไม่ได้ชี้อะไรให้แสดงซี่ที่เลือกไว้ (โหมดเลือก)
+  const hovered = hoveredRaw ?? selected;
+  // โหมดเลือก + สีเต็ม: ซี่อื่นจางเบาๆ เมื่อแค่ "เลือกค้างไว้" และจางชัดเฉพาะตอนชี้จริง ไม่งั้นวงล้อทั้งวงดูซีดตลอดเวลา
 
   const counts = Object.fromEntries(SDG_IDS.map((id) => [id, projectCount(id)])) as Record<
     SdgId,
@@ -93,7 +114,18 @@ export default function SdgWheel({ locale = "th" }: SdgWheelProps) {
           return (
             <a
               key={id}
-              href={`#sdg-${id}`}
+              href={onSelect && selectHref ? selectHref(id) : `#sdg-${id}`}
+              aria-current={onSelect && selected === id ? "true" : undefined}
+              onClick={
+                onSelect
+                  ? (e) => {
+                      // ปล่อยให้ ctrl/cmd-click เปิดลิงก์จริงในแท็บใหม่ได้
+                      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+                      e.preventDefault();
+                      onSelect(id);
+                    }
+                  : undefined
+              }
               aria-label={`${sdgAria(id, locale)} — ${has ? t.projects(count) : t.open}`}
               onMouseEnter={() => setHovered(id)}
               onMouseLeave={() => setHovered(null)}
@@ -107,9 +139,13 @@ export default function SdgWheel({ locale = "th" }: SdgWheelProps) {
               >
                 <path
                   d={arcPath(R_INNER, r1, a0, a1)}
-                  fill={goal.pure}
-                  className="transition-opacity duration-150 ease-brand"
-                  opacity={dimOthers ? 0.25 : has ? (hovered === id ? 1 : 0.92) : 0.3}
+                  fill={tone === "mono" && hovered !== id ? (has ? "var(--ink-300)" : "var(--ink-100)") : goal.pure}
+                  className="transition-[opacity,fill] duration-150 ease-brand"
+                  opacity={
+                    tone === "mono"
+                      ? hovered === id || has ? 1 : 0.9
+                      : dimOthers ? (hoveredRaw !== null ? 0.25 : has ? 0.6 : 0.25) : has ? (hovered === id ? 1 : 0.92) : 0.3
+                  }
                 />
                 <text
                   x={lx}
@@ -118,9 +154,9 @@ export default function SdgWheel({ locale = "th" }: SdgWheelProps) {
                   dominantBaseline="central"
                   fontSize="13"
                   fontWeight="500"
-                  fill={goal.deep}
+                  fill={tone === "mono" && hovered !== id ? "var(--ink-700)" : goal.deep}
                   className="transition-opacity duration-150 ease-brand"
-                  opacity={dimOthers ? 0.3 : 1}
+                  opacity={tone === "mono" ? 1 : dimOthers ? (hoveredRaw !== null ? 0.3 : 0.75) : 1}
                 >
                   {id}
                 </text>
