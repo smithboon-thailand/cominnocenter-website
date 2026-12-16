@@ -1,4 +1,4 @@
-import Image from "next/image";
+import ProjectCover from "./ProjectCover";
 import TransitionLink from "@/components/effects/TransitionLink";
 import { SDG, type SdgId } from "@/data/sdg";
 import SdgBadge from "./SdgBadge";
@@ -51,12 +51,10 @@ export default function ProjectCard({
     >
       <span aria-hidden className="block h-1" style={{ backgroundColor: pure }} />
       <span data-vt-media className="relative block aspect-[16/10] overflow-hidden">
-        <Image
+        <ProjectCover
           src={image}
           alt={alt}
-          fill
-          className="object-cover"
-          sizes="(max-width: 768px) 100vw, 33vw"
+          sizes="(max-width: 768px) calc(100vw - 48px), 400px"
           priority={priority}
         />
       </span>

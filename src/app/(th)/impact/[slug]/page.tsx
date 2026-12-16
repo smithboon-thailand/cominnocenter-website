@@ -1,4 +1,4 @@
-import Image from "next/image";
+import ProjectCover from "@/components/ui/ProjectCover";
 import StoryThread from "@/components/effects/StoryThread";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -127,13 +127,12 @@ export default async function CaseStudyPage({ params }: Props) {
 
       <section className="mx-auto max-w-7xl px-6 pb-12">
         <div className="vt-media relative aspect-[21/9] overflow-hidden rounded-lg border border-ink-300 md:aspect-[2.4/1]">
-          <Image
+          <ProjectCover
             src={project.image}
             alt={project.alt}
-            fill
-            className="scroll-settle object-cover"
-            sizes="100vw"
+            sizes="(max-width: 1280px) calc(100vw - 48px), 1232px"
             priority
+            className="scroll-settle"
           />
         </div>
       </section>
