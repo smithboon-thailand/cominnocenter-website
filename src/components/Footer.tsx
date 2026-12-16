@@ -67,12 +67,12 @@ export default function Footer({ locale = "th" }: FooterProps) {
           <div className="text-sm">
             <div className="text-white font-medium mb-3">{t.contact}</div>
             <p>
-              <a href={EMAIL_HREF} className="hover:text-pink-400 transition-colors">
+              <a href={EMAIL_HREF} className="inline-flex min-h-11 items-center hover:text-pink-400 transition-colors md:min-h-0">
                 {EMAIL}
               </a>
             </p>
             <p className="mt-1">
-              <a href={PHONE_HREF} className="hover:text-pink-400 transition-colors">
+              <a href={PHONE_HREF} className="inline-flex min-h-11 items-center hover:text-pink-400 transition-colors md:min-h-0">
                 {PHONE_DISPLAY}
               </a>
             </p>
@@ -85,7 +85,7 @@ export default function Footer({ locale = "th" }: FooterProps) {
                   href={c.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-pink-400 transition-colors"
+                  className="inline-flex min-h-11 items-center hover:text-pink-400 transition-colors md:min-h-0"
                 >
                   {c.label}
                 </a>
@@ -108,7 +108,7 @@ export default function Footer({ locale = "th" }: FooterProps) {
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <a
               href={t.privacyHref}
-              className="underline-offset-2 transition-colors hover:text-pink-400 hover:underline"
+              className="inline-flex min-h-11 items-center underline-offset-2 transition-colors hover:text-pink-400 hover:underline md:min-h-0"
             >
               {t.privacy}
             </a>

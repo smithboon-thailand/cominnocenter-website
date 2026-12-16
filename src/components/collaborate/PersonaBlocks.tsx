@@ -55,7 +55,7 @@ export default function PersonaBlocks({ locale = "th" }: PersonaBlocksProps) {
               </div>
               <Link
                 href={`${impactPath}/${p.caseSlug}`}
-                className="mt-5 inline-block text-[13px] font-medium text-pink-500 transition-colors duration-150 ease-brand hover:text-pink-700 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
+                className="mt-3 inline-flex min-h-11 items-center text-[14px] font-medium text-pink-500 md:mt-5 md:min-h-0 md:text-[13px] transition-colors duration-150 ease-brand hover:text-pink-700 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
               >
                 {caseTitle} →
               </Link>

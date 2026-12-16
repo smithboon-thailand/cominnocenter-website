@@ -90,7 +90,7 @@ export default function ChineseCollaboratePage() {
                     <p className="mb-1 text-ink-500">电子邮件</p>
                     <a
                       href={EMAIL_HREF}
-                      className="font-medium text-ink-900 hover:text-pink-500"
+                      className="inline-flex min-h-11 items-center font-medium text-ink-900 hover:text-pink-500 md:min-h-0"
                     >
                       {EMAIL}
                     </a>
@@ -100,7 +100,7 @@ export default function ChineseCollaboratePage() {
                     {/* รูปแบบสากล — ผู้อ่านจีนโทรจากต่างประเทศ */}
                     <a
                       href={PHONE_HREF}
-                      className="font-medium text-ink-900 hover:text-pink-500"
+                      className="inline-flex min-h-11 items-center font-medium text-ink-900 hover:text-pink-500 md:min-h-0"
                     >
                       {PHONE_DISPLAY_INTL}
                     </a>
@@ -120,7 +120,7 @@ export default function ChineseCollaboratePage() {
                         href="https://www.instagram.com/comm.inno21/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="font-medium text-ink-900 hover:text-pink-500"
+                        className="inline-flex min-h-11 items-center font-medium text-ink-900 hover:text-pink-500 md:min-h-0"
                       >
                         Instagram
                       </a>
@@ -128,7 +128,7 @@ export default function ChineseCollaboratePage() {
                         href="https://www.facebook.com/comm.inno21"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="font-medium text-ink-900 hover:text-pink-500"
+                        className="inline-flex min-h-11 items-center font-medium text-ink-900 hover:text-pink-500 md:min-h-0"
                       >
                         Facebook
                       </a>

@@ -153,7 +153,7 @@ export default function VideoShowcase({
           {active.href ? (
             <Link
               href={active.href}
-              className="inline-flex items-center gap-1 text-pink-500 transition-colors duration-150 ease-brand hover:text-pink-700 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
+              className="inline-flex min-h-11 items-center gap-1 text-pink-500 md:min-h-0 transition-colors duration-150 ease-brand hover:text-pink-700 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
             >
               {t.readSummary}
               <span aria-hidden>→</span>
@@ -163,7 +163,7 @@ export default function VideoShowcase({
             href={youtubeWatchUrl(active.id)}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 text-pink-500 transition-colors duration-150 ease-brand hover:text-pink-700 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
+            className="inline-flex min-h-11 items-center gap-1 text-pink-500 md:min-h-0 transition-colors duration-150 ease-brand hover:text-pink-700 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
           >
             {t.watchOnYouTube}
             <span aria-hidden>↗</span>
@@ -174,7 +174,7 @@ export default function VideoShowcase({
       {/* รายการเลือก — จอเล็กเป็นแถวปัดซ้ายขวา (เดิมเรียงลงมา 25 รายการ ยาว 6 จอมือถือ)
           จอ lg ขึ้นไปเป็นรายการแนวตั้งข้างจอหลักเหมือนเดิม */}
       <ul
-        className="-mx-6 flex min-w-0 snap-x snap-mandatory gap-2 overflow-x-auto px-6 pb-3 [scrollbar-width:thin] lg:col-span-5 lg:mx-0 lg:block lg:max-h-[520px] lg:snap-none lg:space-y-1 lg:overflow-x-visible lg:overflow-y-auto lg:px-0 lg:pb-0 lg:pr-1"
+        className="-mx-6 flex min-w-0 snap-x snap-mandatory scroll-pl-6 gap-2 overflow-x-auto px-6 pb-3 [scrollbar-width:thin] lg:col-span-5 lg:mx-0 lg:block lg:max-h-[520px] lg:snap-none lg:space-y-1 lg:overflow-x-visible lg:overflow-y-auto lg:px-0 lg:pb-0 lg:pr-1"
         aria-label={t.listLabel}
       >
         {videos.map((video) => {

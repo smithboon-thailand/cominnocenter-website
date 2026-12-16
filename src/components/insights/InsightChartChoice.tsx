@@ -210,7 +210,7 @@ export function Pick({ chart, locale }: { chart: InsightChartData; locale: FullL
               <button
                 type="button"
                 onClick={compare}
-                className="rounded-full bg-pink-700 px-5 py-2 text-sm font-medium text-white hover:bg-pink-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-900"
+                className="min-h-11 rounded-full bg-pink-700 px-5 py-2 text-sm font-medium text-white hover:bg-pink-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-900"
               >
                 {t.compare}
               </button>

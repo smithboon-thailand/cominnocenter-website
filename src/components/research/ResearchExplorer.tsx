@@ -375,7 +375,7 @@ export default function ResearchExplorer({ locale = "th" }: ResearchExplorerProp
                             {summary ? (
                               <Link
                                 href={`${base}/${summary.slug}`}
-                                className="inline-flex items-center gap-1.5 text-[15px] font-medium leading-[1.6]
+                                className="inline-flex min-h-11 items-center gap-1.5 text-[15px] font-medium leading-[1.6] md:min-h-0
                                   text-pink-500 transition-colors duration-150 ease-brand hover:text-pink-700
                                   focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
                               >
@@ -393,7 +393,7 @@ export default function ResearchExplorer({ locale = "th" }: ResearchExplorerProp
                                 type="button"
                                 onClick={() => setCiteFor(open ? null : key)}
                                 aria-expanded={open}
-                                className="inline-flex items-center gap-1.5 text-[15px] font-medium leading-[1.6]
+                                className="inline-flex min-h-11 items-center gap-1.5 text-[15px] font-medium leading-[1.6] md:min-h-0
                                   text-pink-500 transition-colors duration-150 ease-brand hover:text-pink-700
                                   focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
                               >

@@ -96,7 +96,7 @@ export default async function CaseStudyPage({ params }: Props) {
         <nav className="flex flex-wrap items-center gap-x-3 gap-y-2 text-[15px]" aria-label="breadcrumb">
           <Link
             href="/"
-            className="inline-flex items-center font-medium text-pink-500 hover:text-pink-700"
+            className="inline-flex min-h-11 items-center font-medium md:min-h-0 text-pink-500 hover:text-pink-700"
           >
             ← กลับหน้าหลัก
           </Link>
@@ -105,7 +105,7 @@ export default async function CaseStudyPage({ params }: Props) {
           </span>
           <Link
             href="/impact"
-            className="inline-flex items-center font-medium text-ink-700 hover:text-pink-500"
+            className="inline-flex min-h-11 items-center font-medium md:min-h-0 text-ink-700 hover:text-pink-500"
           >
             กลับไปหน้าผลงาน
           </Link>
@@ -148,7 +148,7 @@ export default async function CaseStudyPage({ params }: Props) {
                 <Link
                   key={service.key}
                   href={`/expertise#stage-${stage.key}`}
-                  className="rounded-full border border-ink-300 px-3 py-1 text-[13px] font-medium text-ink-700 transition-colors duration-150 ease-brand hover:border-pink-500 hover:text-pink-700 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
+                  className="inline-flex min-h-11 items-center rounded-full border border-ink-300 px-4 py-1 text-[14px] md:min-h-0 md:px-3 md:text-[13px] font-medium text-ink-700 transition-colors duration-150 ease-brand hover:border-pink-500 hover:text-pink-700 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
                 >
                   {service.titleTh}
                 </Link>

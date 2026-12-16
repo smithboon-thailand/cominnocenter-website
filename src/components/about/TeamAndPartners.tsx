@@ -151,7 +151,7 @@ function MemberCard({ person, locale }: { person: TeamMember; locale: Locale }) 
                 href={link.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center rounded border border-ink-300 px-2 py-0.5
+                className="inline-flex min-h-11 items-center rounded border border-ink-300 px-3 py-0.5 md:min-h-0 md:px-2
                   text-[13px] font-medium text-ink-700 transition-colors duration-150
                   hover:border-pink-300 hover:text-pink-700"
               >

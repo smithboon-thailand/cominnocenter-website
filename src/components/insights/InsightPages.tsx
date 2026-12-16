@@ -171,13 +171,13 @@ export function InsightArticlePage({ post, locale }: { post: InsightPost; locale
         <article>
           <section className="max-w-7xl mx-auto px-6 pt-16 pb-10 md:pt-24">
             <nav className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm" aria-label="breadcrumb">
-              <Link href={locale === "th" ? "/" : "/en"} className="font-medium text-pink-500 hover:text-pink-600">
+              <Link href={locale === "th" ? "/" : "/en"} className="inline-flex min-h-11 items-center font-medium text-pink-500 hover:text-pink-600 md:min-h-0">
                 {t.home}
               </Link>
               <span className="text-neutral-300" aria-hidden>
                 |
               </span>
-              <Link href={t.base} className="font-medium text-neutral-600 hover:text-pink-500">
+              <Link href={t.base} className="inline-flex min-h-11 items-center font-medium text-neutral-600 hover:text-pink-500 md:min-h-0">
                 {t.all}
               </Link>
             </nav>
