@@ -5929,10 +5929,13 @@ export const insights: InsightPost[] = [
     date: "2026-12-16",
     author: SMITH,
     palette: [3, 16],
+    cover: "/images/insights/health-messages-in-private-channels-hero",
     evidence: ["dating-apps-disclosure-msm", "dating-apps-substance-persuasion"],
     th: {
       title: "ข้อความสุขภาพต้องไปถึงก่อนคำชวน บทเรียนจากช่องทางส่วนตัว",
       dek: "งานวิจัยสองชิ้นเรื่องแอปหาคู่ชี้ว่าความเสี่ยงไม่ได้เริ่มที่พฤติกรรม แต่เริ่มที่ความไว้ใจและคำชวน ซึ่งเกิดในแชตส่วนตัวที่แคมเปญสาธารณะเข้าไม่ถึง",
+      coverAlt: "ภาพประกอบกระดาษ กล่องคำพูดสีน้ำเงินสองกล่องซ้อนทับกัน มีกระดาษพับสีเขียวชิ้นเล็กวางอยู่ตรงรอยต่อ บนพื้นกระดาษสีครีม",
+      coverCaption: "ภาพประกอบสร้างด้วย AI",
       body: [
         {
           kind: "p",
@@ -6039,6 +6042,8 @@ export const insights: InsightPost[] = [
     en: {
       title: "Health messages have to arrive before the invitation does: lessons from private channels",
       dek: "Two studies of dating apps suggest risk does not begin with behaviour. It begins with trust and with an invitation, both of which happen in private chats that public campaigns do not reach.",
+      coverAlt: "Paper-craft illustration on cream paper: two overlapping blue speech bubbles with a small folded green paper note resting where they meet",
+      coverCaption: "Illustration generated with AI",
       body: [
         {
           kind: "p",
@@ -6148,10 +6153,13 @@ export const insights: InsightPost[] = [
     date: "2026-12-16",
     author: SMITH,
     palette: [3, 17],
+    cover: "/images/insights/declare-the-plan-first-hero",
     evidence: ["infectious-disease-stigma-scales", "fever-diagnostics-antibiotics-trial", "precede-proceed-myanmar-pt"],
     th: {
       title: "ประกาศแผนก่อนลงมือ สิ่งที่โครงการสื่อสารเรียนได้จากแผนวิจัย",
       dek: "แผนวิจัยสองฉบับและโครงการอบรมหนึ่งโครงการ แสดงนิสัยเดียวกันสามข้อ คือบอกเกณฑ์ตัดสินไว้ล่วงหน้า ให้คนในชุมชนนั่งร่วมโต๊ะตั้งแต่แรก และหาสาเหตุก่อนออกแบบทางแก้",
+      coverAlt: "ภาพประกอบกระดาษ แผ่นรองเขียนสีกรมท่ามีกระดาษเปล่าสีขาวหนึ่งแผ่น และมีธงกระดาษสีเขียวปักอยู่ที่ขอบบน บนพื้นกระดาษสีครีม",
+      coverCaption: "ภาพประกอบสร้างด้วย AI",
       body: [
         {
           kind: "p",
@@ -6254,6 +6262,8 @@ export const insights: InsightPost[] = [
     en: {
       title: "Declare the plan before you start: what communication projects can learn from research protocols",
       dek: "Two research protocols and one training programme show the same three habits: state the decision thresholds in advance, seat community members at the table from the start, and find the causes before designing the remedy.",
+      coverAlt: "Paper-craft illustration on cream paper: a navy board holding one blank white sheet, with a small green paper flag planted at its top edge",
+      coverCaption: "Illustration generated with AI",
       body: [
         {
           kind: "p",
@@ -6359,10 +6369,13 @@ export const insights: InsightPost[] = [
     date: "2026-12-16",
     author: SMITH,
     palette: [5, 16],
+    cover: "/images/insights/i-did-not-mean-it-hero",
     evidence: ["sexual-harassment-entertainment-tv", "unintentional-speech-acts-praxeology", "bayesian-probability-communication"],
     th: {
       title: "\"ไม่ได้ตั้งใจ\" ไม่ได้ทำให้ผลของคำพูดหายไป",
       dek: "งานวิจัยเรื่องรายการบันเทิงไทยกับบทความเชิงแนวคิดสองชิ้น ให้คำถามสามข้อสำหรับรับมือคำแก้ตัวว่าแค่พูดเล่น และวิธีออกแบบสารที่ไม่ต้องมาแก้ทีหลัง",
+      coverAlt: "ภาพประกอบกระดาษ กล่องคำพูดสีแดงส้มวางอยู่บนกระดาษสีน้ำเงินที่มีรอยยับและรอยพับรอบกล่อง บนพื้นกระดาษสีครีม",
+      coverCaption: "ภาพประกอบสร้างด้วย AI",
       body: [
         {
           kind: "p",
@@ -6460,6 +6473,8 @@ export const insights: InsightPost[] = [
     en: {
       title: "\"I didn't mean it\" does not make the effect of words go away",
       dek: "A study of Thai entertainment programmes and two conceptual articles offer three questions for handling the just-joking defence, and a way of designing messages that do not need repairing afterwards.",
+      coverAlt: "Paper-craft illustration on cream paper: a red-orange speech bubble lying on a sheet of blue paper that is creased and dented around it",
+      coverCaption: "Illustration generated with AI",
       body: [
         {
           kind: "p",
