@@ -1,4 +1,6 @@
 import Link from "next/link";
+import TransitionLink from "@/components/effects/TransitionLink";
+import StoryThread from "@/components/effects/StoryThread";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/seo/JsonLd";
@@ -110,19 +112,21 @@ export function InsightListPage({ locale }: { locale: FullLocale }) {
             {insightsSorted.map((post) => {
               const c = post[locale];
               return (
-                <Link
+                <TransitionLink
                   key={post.slug}
                   href={`${t.base}/${post.slug}`}
                   className="paper-card group rounded-2xl border border-neutral-200 overflow-hidden bg-white hover:shadow-lg transition-shadow duration-300"
                 >
                   {post.cover && (
-                    <ResponsiveArtwork
-                      base={post.cover}
-                      alt={c.coverAlt ?? ""}
-                      sizes="(max-width: 768px) 100vw, 33vw"
-                      aspect="aspect-[16/9]"
-                      height={900}
-                    />
+                    <div data-vt-media className="overflow-hidden">
+                      <ResponsiveArtwork
+                        base={post.cover}
+                        alt={c.coverAlt ?? ""}
+                        sizes="(max-width: 768px) 100vw, 33vw"
+                        aspect="aspect-[16/9]"
+                        height={900}
+                      />
+                    </div>
                   )}
                   <div className="p-6">
                     <p className="text-xs font-medium text-neutral-500 mb-2">{formatDate(post.date, locale)}</p>
@@ -132,7 +136,7 @@ export function InsightListPage({ locale }: { locale: FullLocale }) {
                     <p className="mt-3 text-neutral-600 leading-relaxed">{c.dek}</p>
                     <p className="mt-4 text-sm font-medium text-pink-500">{t.read} →</p>
                   </div>
-                </Link>
+                </TransitionLink>
               );
             })}
           </div>
@@ -192,19 +196,23 @@ export function InsightArticlePage({ post, locale }: { post: InsightPost; locale
 
           {post.cover && (
             <section className="max-w-5xl mx-auto px-6 pb-10">
-              <ResponsiveArtwork
-                base={post.cover}
-                alt={c.coverAlt ?? ""}
-                sizes="(max-width: 1024px) 100vw, 1024px"
-                aspect="aspect-[16/9]"
-                height={900}
-                className="rounded-2xl"
-                priority
-              />
+              <div className="vt-media overflow-hidden rounded-2xl">
+                <ResponsiveArtwork
+                  base={post.cover}
+                  alt={c.coverAlt ?? ""}
+                  sizes="(max-width: 1024px) 100vw, 1024px"
+                  aspect="aspect-[16/9]"
+                  height={900}
+                  className="rounded-2xl"
+                  priority
+                />
+              </div>
               {c.coverCaption && <p className="mt-2 text-xs text-ink-500">{c.coverCaption}</p>}
             </section>
           )}
 
+          <div className="story-thread-scope">
+          <StoryThread />
           <section className="max-w-3xl mx-auto px-6 pb-12">
             <InsightBody blocks={c.body} locale={locale} palette={postPalette(post.palette)} />
 
@@ -274,7 +282,8 @@ export function InsightArticlePage({ post, locale }: { post: InsightPost; locale
                 {t.collaborate}
               </Link>
             </div>
-          </section>
+           </section>
+          </div>
         </article>
       </main>
       <Footer locale={locale} />
