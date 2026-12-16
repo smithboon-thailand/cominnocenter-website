@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import Link from "next/link";
 import SdgWheel from "@/components/sdg/SdgWheel";
 import { SDG, SDG_IDS, sdgAria, type SdgId } from "@/data/sdg";
@@ -49,12 +49,9 @@ const COPY = {
  * ค่าเริ่มต้น = เป้าหมายที่มีโครงการมากที่สุด เพื่อให้ HTML ที่ build ออกมามีแผงที่เต็มตั้งแต่แรก
  *
  * **เรื่องสี (BRAND.md PART H): หน้าแรกมีเพดาน 6 สี SDG ต่อ viewport** และ /sdg เป็นหน้าเดียวที่ใช้ 17 สีเต็ม
- * ค่าเริ่มต้นจึงเป็น `tone="mono"` — ซี่เป็นสีเทากระดาษ มีสีเฉพาะซี่ที่เลือก/ชี้ กับแผงของเป้าหมายนั้น
- * ฉบับ 17 สีเต็ม (`tone="full"`) ดูเทียบได้บน Preview ด้วย `?wheel=full` เท่านั้น
- * จะใช้จริงได้ต่อเมื่อผู้ใช้อนุมัติแก้ PART H
+ * จึงใช้ `tone="mono"` — ซี่เป็นสีเทากระดาษ มีสีเฉพาะซี่ที่เลือก/ชี้ กับแผงของเป้าหมายนั้น
+ * ผู้ใช้เทียบกับฉบับ 17 สีเต็มบน Preview แล้วเลือกโทนเทา (16 ธ.ค. 2569) — ตัวสลับสำหรับเทียบถอดออกแล้ว
  */
-const PREVIEW = process.env.NEXT_PUBLIC_VERCEL_ENV === "preview" || process.env.NODE_ENV !== "production";
-
 export default function HomeSdgExplorer({ locale = "th" }: { locale?: Locale }) {
   const t = COPY[locale];
 
@@ -69,10 +66,6 @@ export default function HomeSdgExplorer({ locale = "th" }: { locale?: Locale }) 
     [byGoal]
   );
   const [selected, setSelected] = useState<SdgId>(initial);
-  const [tone, setTone] = useState<"mono" | "full">("mono");
-  useEffect(() => {
-    if (PREVIEW && new URLSearchParams(window.location.search).get("wheel") === "full") setTone("full");
-  }, []);
 
   const goal = SDG[selected];
   const list = byGoal.get(selected) ?? [];
@@ -87,7 +80,7 @@ export default function HomeSdgExplorer({ locale = "th" }: { locale?: Locale }) 
         <div className="mt-8">
           <SdgWheel
             locale={locale}
-            tone={tone}
+            tone="mono"
             selected={selected}
             onSelect={setSelected}
             selectHref={impactHref}
