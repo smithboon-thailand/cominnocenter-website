@@ -15,6 +15,15 @@ export function coverSrcSet(src: string): string | undefined {
   return `${base}-800.webp 800w, ${base}-1200.webp 1200w, ${src} 1600w`;
 }
 
+/**
+ * srcset ของภาพย่อในแกลเลอรี — ภาพแกลเลอรีทุกใบใน `/images/projects/` มีไฟล์คู่
+ * `<ชื่อ>-800.webp` (ไม่มี -1200 เพราะช่องภาพย่อกว้างไม่เกิน ~400px ส่วนภาพเต็มเปิดใน lightbox)
+ */
+export function thumbSrcSet(src: string): string | undefined {
+  if (!src.startsWith("/images/projects/") || !src.endsWith(".webp")) return undefined;
+  return `${src.slice(0, -".webp".length)}-800.webp 800w, ${src} 1600w`;
+}
+
 export default function ProjectCover({
   src,
   alt,

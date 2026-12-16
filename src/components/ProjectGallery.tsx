@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import type { Locale } from "@/lib/locale";
+import { thumbSrcSet } from "@/components/ui/ProjectCover";
 
 type GalleryImage = {
   src: string;
@@ -72,12 +73,17 @@ export default function ProjectGallery({
             className="group relative aspect-[4/3] overflow-hidden rounded-lg border border-ink-300 text-left
               focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
           >
-            <Image
+            {/* ภาพย่อโหลดไฟล์ 800px — `sizes` บนมือถือจงใจบอกแคบกว่าช่องจริง (ช่อง ~342px)
+                ไม่งั้นจอ DPR3 จะข้ามไฟล์ 800 ไปโหลดต้นฉบับเต็มขนาด ภาพเต็มดูได้ใน lightbox */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
               src={img.src}
+              srcSet={thumbSrcSet(img.src)}
+              sizes="(max-width: 640px) 60vw, (max-width: 1024px) 45vw, 400px"
               alt={img.alt}
-              fill
-              className="object-cover transition-transform duration-300 ease-brand group-hover:scale-105 motion-reduce:group-hover:scale-100"
-              sizes="(max-width: 768px) 100vw, 33vw"
+              loading="lazy"
+              decoding="async"
+              className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 ease-brand group-hover:scale-105 motion-reduce:group-hover:scale-100"
             />
             <span className="absolute inset-0 bg-black/0 transition-colors duration-150 group-hover:bg-black/20" />
             <span className="absolute bottom-3 right-3 rounded bg-white/90 px-2 py-1 text-[13px] font-medium text-ink-900 opacity-0 transition-opacity duration-150 group-hover:opacity-100">
