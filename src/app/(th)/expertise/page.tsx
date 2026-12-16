@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Button from "@/components/ui/Button";
 import PageHero from "@/components/ui/PageHero";
+import ServiceFinder from "@/components/expertise/ServiceFinder";
 import ExpertiseExplorer from "@/components/expertise/ExpertiseExplorer";
 import SectionIcon from "@/components/ui/SectionIcon";
 
@@ -28,6 +29,10 @@ export default function ExpertisePage() {
         title="เก้าบริการ ครบทั้งกระบวนการสื่อสาร"
         lede="จากงานวิจัยถึงการลงมือทำ เราดูแลครบทั้ง 4 ช่วงของกระบวนการสื่อสาร — เข้าใจและออกแบบ ผลิตสื่อ ขับเคลื่อน และส่งต่อความรู้ ทุกบริการมีผลงานจริงรองรับ กดที่การ์ดเพื่อกางรายชื่อโครงการ หรือกดจุดสีเพื่อดูผลงานตามเป้าหมาย SDG"
       />
+
+      <section className="mx-auto max-w-7xl px-6 pb-12 md:pb-16">
+        <ServiceFinder />
+      </section>
 
       <section className="mx-auto max-w-7xl px-6 pb-24">
         <ExpertiseExplorer />

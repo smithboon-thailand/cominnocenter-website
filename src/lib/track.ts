@@ -28,7 +28,9 @@ export type SiteEvent =
   /** กดคัดลอกหรือดาวน์โหลดรายการอ้างอิง */
   | "citation_copy"
   /** กดเล่นวิดีโอเล่าสาระหลักของบทความ (facade สร้าง iframe ตอนนี้เท่านั้น) */
-  | "video_play";
+  | "video_play"
+  /** ตอบตัวช่วยหาบริการครบสามข้อ (ส่งคีย์บริการ + ช่วงเวลา จากรายการตายตัว) */
+  | "service_finder";
 
 type EventData = Record<string, string | number | boolean>;
 
