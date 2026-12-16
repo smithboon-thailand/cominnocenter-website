@@ -515,7 +515,7 @@ export default function ResearchExplorer({ locale = "th" }: ResearchExplorerProp
                               target="_blank"
                               rel="noopener noreferrer"
                               title={p.doi ? t.doi : t.index}
-                              className="transition-colors duration-150 ease-brand hover:text-pink-700
+                              className="-my-2 block py-2 md:my-0 md:inline md:py-0 transition-colors duration-150 ease-brand hover:text-pink-700
                                 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
                             >
                               {p.title}
