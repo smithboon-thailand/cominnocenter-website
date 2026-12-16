@@ -53,8 +53,8 @@ export default function CiteScoreNote({
         target="_blank"
         rel="noopener noreferrer"
         title={{ th: "หน้าข้อมูลวารสารบน Scopus", en: "Journal page on Scopus", zh: "Scopus 上的期刊页面" }[locale]}
-        className="font-medium text-ink-700 transition-colors duration-150 ease-brand
-          hover:text-pink-700 focus-visible:outline-none
+        className="-my-3 inline-block py-3 font-medium text-ink-700 transition-colors duration-150 ease-brand
+          hover:text-pink-700 md:my-0 md:inline md:py-0 focus-visible:outline-none
           focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
       >
         CiteScore {m.citeScore.toFixed(1)}
