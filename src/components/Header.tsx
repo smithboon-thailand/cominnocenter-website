@@ -1,5 +1,6 @@
 "use client";
 
+import { PHRA_KIAO_ALT, PHRA_KIAO_SRC } from "@/components/ui/ChulaAffiliation";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
@@ -153,6 +154,17 @@ export default function Header({ active, locale = "th", switchHrefs }: HeaderPro
           onClick={() => setOpen(false)}
           aria-label={t.homeAria}
         >
+          {/* ตราพระเกี้ยว + เส้นคั่น + โลโก้ศูนย์ฯ — ตราสูงเท่าโลโก้ เว้นระยะสองข้างเส้นคั่นเท่ากัน
+              ซ่อนช่วง 768–1279px: วัดแล้วเมนูชิดกันจนช่องว่างเป็น 0 และหน้าอังกฤษล้นจอ 49px ที่ 768 */}
+          {/* eslint-disable-next-line @next/next/no-img-element -- ไฟล์เดียวขนาดเล็ก */}
+          <img
+            src={PHRA_KIAO_SRC}
+            alt={PHRA_KIAO_ALT[locale]}
+            width={318}
+            height={480}
+            className="h-10 w-auto md:hidden xl:block xl:h-12"
+          />
+          <span aria-hidden className="mx-3 h-8 w-px bg-neutral-300 md:hidden xl:block xl:mx-4 xl:h-10" />
           <Image
             src={LOGO_SRC}
             alt={t.logoAlt}
