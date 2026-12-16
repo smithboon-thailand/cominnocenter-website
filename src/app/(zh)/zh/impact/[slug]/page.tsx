@@ -124,6 +124,7 @@ export default async function ChineseCaseStudyPage({ params }: Props) {
             alt={`${copy.title}——项目封面照片`}
             sizes="(max-width: 1280px) calc(100vw - 48px), 1232px"
             priority
+            variant="hero"
             className="scroll-settle"
           />
         </div>
