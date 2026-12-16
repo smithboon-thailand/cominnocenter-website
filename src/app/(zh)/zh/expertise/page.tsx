@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Button from "@/components/ui/Button";
 import PageHero from "@/components/ui/PageHero";
+import ServiceFinder from "@/components/expertise/ServiceFinder";
 import ExpertiseExplorer from "@/components/expertise/ExpertiseExplorer";
 import SectionIcon from "@/components/ui/SectionIcon";
 
@@ -33,6 +34,10 @@ export default function ChineseExpertisePage() {
         title="覆盖传播全流程的九项服务"
         lede="从研究到交付，我们覆盖传播流程的四个阶段——理解与设计、内容制作、推动传播、知识传承。每项服务都有真实交付的项目作为佐证：打开卡片查看相关项目，或点击彩色圆点按可持续发展目标浏览。"
       />
+
+      <section className="mx-auto max-w-7xl px-6 pb-12 md:pb-16">
+        <ServiceFinder locale="zh" />
+      </section>
 
       <section className="mx-auto max-w-7xl px-6 pb-24">
         <ExpertiseExplorer locale="zh" />

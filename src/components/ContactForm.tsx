@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useId, useState } from "react";
+import { getServiceByKey } from "@/data/services";
+import { WHEN_KEYS, WHEN_LABEL, type WhenKey } from "@/components/expertise/ServiceFinder";
 import Button from "@/components/ui/Button";
 import { processSteps } from "@/data/process";
 import { EMAIL } from "@/data/contact";
@@ -103,6 +105,33 @@ export default function ContactForm({ locale = "th" }: ContactFormProps) {
     if (/^[a-z0-9-]{1,64}$/.test(value)) setRef(value);
   }, []);
 
+  /**
+   * ค่าที่ตัวช่วยหาบริการส่งมา (?service=…&when=…) — เติมประเภทความสนใจและข้อความเปิดให้
+   * **ไม่เชื่อข้อความจาก URL**: รับเฉพาะคีย์ที่อยู่ในรายการของเราเอง แล้วสร้างข้อความจากข้อมูลในคลัง
+   * ผู้ใช้แก้หรือลบข้อความที่เติมให้ได้ตามปกติ (ช่องเป็น uncontrolled · `key` บังคับให้ค่าเริ่มต้นใหม่มีผล)
+   */
+  const [prefill, setPrefill] = useState<{ type: string; message: string } | null>(null);
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const service = getServiceByKey(params.get("service") ?? "");
+    if (!service) return;
+    const whenParam = params.get("when") ?? "";
+    const when = (WHEN_KEYS as readonly string[]).includes(whenParam) ? (whenParam as WhenKey) : null;
+    const title = { th: service.titleTh, en: service.title, zh: service.titleZh }[locale];
+    const lines = {
+      th: [`บริการที่สนใจ: ${title}`, when ? `อยากเริ่ม: ${WHEN_LABEL.th[when]}` : "", "โจทย์ของเรา: "],
+      en: [`Service of interest: ${title}`, when ? `Preferred start: ${WHEN_LABEL.en[when]}` : "", "Our brief: "],
+      zh: [`感兴趣的服务：${title}`, when ? `希望开始时间：${WHEN_LABEL.zh[when]}` : "", "我们的需求："],
+    }[locale];
+    const type =
+      service.key === "training" || service.key === "seminar"
+        ? "training"
+        : service.key === "research-evaluation"
+          ? "research"
+          : "partnership";
+    setPrefill({ type, message: lines.filter(Boolean).join("\n") });
+  }, [locale]);
+
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setStatus("loading");
@@ -156,7 +185,7 @@ export default function ContactForm({ locale = "th" }: ContactFormProps) {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-5">
+    <form id="contact-form" onSubmit={handleSubmit} className="scroll-mt-28 space-y-5">
       <input type="hidden" name="ref" value={ref} readOnly />
 
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
@@ -202,7 +231,14 @@ export default function ContactForm({ locale = "th" }: ContactFormProps) {
             *
           </span>
         </label>
-        <select id={f("type")} name="type" required className={field}>
+        <select
+          id={f("type")}
+          name="type"
+          required
+          className={field}
+          key={prefill ? "prefilled" : "empty"}
+          defaultValue={prefill?.type ?? ""}
+        >
           <option value="">{t.interestPlaceholder}</option>
           <option value="partnership">{t.partnership}</option>
           <option value="training">{t.training}</option>
@@ -223,6 +259,8 @@ export default function ContactForm({ locale = "th" }: ContactFormProps) {
           name="message"
           required
           rows={5}
+          key={prefill ? "prefilled" : "empty"}
+          defaultValue={prefill?.message ?? ""}
           className={`${field} resize-y`}
           placeholder={t.messagePlaceholder}
         />
