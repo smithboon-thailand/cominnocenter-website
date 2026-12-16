@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import AnalyticsConsent from "@/components/analytics/AnalyticsConsent";
 import BackToTop from "@/components/ui/BackToTop";
+import PaperMotion from "@/components/effects/PaperMotion";
 import JsonLd from "@/components/seo/JsonLd";
 import { siteVerification } from "@/lib/siteVerification";
 import { kanit } from "@/lib/fonts";
@@ -80,6 +81,7 @@ export default function ThaiRootLayout({
         {/* GA4 โหลดเฉพาะเมื่อผู้ใช้กดยอมรับ และเฉพาะเมื่อตั้ง NEXT_PUBLIC_GA_ID แล้ว
             ต้องใส่ทั้งสอง root layout — เว็บนี้มีสองตัว ใส่ที่เดียวจะได้แค่ภาษาเดียว */}
         <BackToTop locale="th" />
+        <PaperMotion />
         <AnalyticsConsent locale="th" />
       </body>
     </html>

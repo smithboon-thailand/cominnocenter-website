@@ -342,7 +342,7 @@ export default function EnglishAboutPage() {
             {researchers.map((person) => (
               <div
                 key={person.nameEn}
-                className="h-full overflow-hidden rounded-lg border border-ink-300 bg-white"
+                className="paper-card h-full overflow-hidden rounded-lg border border-ink-300 bg-white"
               >
                 <div className="relative aspect-[4/5] bg-ink-100">
                   {person.image ? (

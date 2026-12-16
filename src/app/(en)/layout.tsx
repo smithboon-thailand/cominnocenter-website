@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import AnalyticsConsent from "@/components/analytics/AnalyticsConsent";
 import BackToTop from "@/components/ui/BackToTop";
+import PaperMotion from "@/components/effects/PaperMotion";
 import JsonLd from "@/components/seo/JsonLd";
 import { siteVerification } from "@/lib/siteVerification";
 import { kanit } from "@/lib/fonts";
@@ -69,6 +70,7 @@ export default function EnglishRootLayout({
         {/* คู่กับ (th)/layout.tsx — ดูคำอธิบายที่นั่น */}
         <Analytics />
         <BackToTop locale="en" />
+        <PaperMotion />
         <AnalyticsConsent locale="en" />
       </body>
     </html>

@@ -263,3 +263,44 @@ html[lang="zh-Hans"] .font-sans {
 @media (prefers-reduced-motion: no-preference) {
   main { animation: page-enter 320ms cubic-bezier(0.2, 0, 0, 1) backwards; }
 }
+
+/* ───────── การ์ดกระดาษ: คลี่ + ลอย (ช่วงที่ 3 · คู่กับ src/components/effects/PaperMotion.tsx) ─────────
+   ทุกกฎผูกกับ html.paper-ready ซึ่ง PaperMotion ใส่ให้เมื่อ JS ทำงานและผู้ใช้ไม่ได้ตั้งค่าลดการเคลื่อนไหว
+   → ไม่มี JS หรือ reduced-motion การ์ดแสดงปกติทุกใบ
+   specificity สูงกว่า utility ของ Tailwind โดยตั้งใจ: การ์ดบางใบมี hover:-translate-y เดิม
+   ถ้าปล่อยให้ชนกันจะกระตุก จึงให้ชุดนี้เป็นเจ้าของ transform ของการ์ดแต่ผู้เดียว */
+html.paper-ready .paper-card {
+  transition:
+    transform 180ms ease-out,
+    box-shadow 220ms ease-out,
+    opacity 320ms ease-out;
+}
+/* พับรออยู่ใต้ขอบจอ */
+html.paper-ready .paper-card.paper-folded {
+  transform-origin: 50% 0;
+  transform: perspective(1100px) rotateX(-68deg);
+  opacity: 0;
+  box-shadow: 0 28px 28px -22px rgba(26, 23, 20, 0.28);
+}
+/* กำลังคลี่ — transition ยาวกว่าตอนเอียงตามเมาส์ */
+html.paper-ready .paper-card.paper-unfolding {
+  transform-origin: 50% 0;
+  transform: perspective(1100px) rotateX(0deg);
+  transition:
+    transform 720ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 320ms ease-out,
+    box-shadow 720ms ease-out;
+}
+/* เอียงตามเมาส์/ตำแหน่งบนจอ — ใส่ transform เฉพาะตอนเอียง การ์ดที่อยู่นิ่งไม่มี transform ตัวอักษรจึงคมเท่าเดิม */
+html.paper-ready .paper-card.paper-tilt {
+  transform: perspective(900px) rotateX(var(--paper-rx, 0deg)) rotateY(var(--paper-ry, 0deg));
+}
+@media (hover: hover) {
+  html.paper-ready .paper-card.paper-tilt:hover {
+    transform: perspective(900px) rotateX(var(--paper-rx, 0deg)) rotateY(var(--paper-ry, 0deg)) translate3d(0, -4px, 0);
+    box-shadow: 0 18px 30px -14px rgba(26, 23, 20, 0.28);
+  }
+  html.paper-ready .animate-hero-drift {
+    transition: translate 500ms ease-out;
+  }
+}

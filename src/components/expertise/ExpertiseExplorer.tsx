@@ -203,7 +203,7 @@ export default function ExpertiseExplorer({ locale = "th" }: ExpertiseExplorerPr
                     return (
                       <Reveal key={service.key} delay={i * 60}>
                         <div
-                          className="group relative flex h-full flex-col overflow-hidden rounded-lg border border-ink-300 bg-white
+                          className="paper-card group relative flex h-full flex-col overflow-hidden rounded-lg border border-ink-300 bg-white
                             transition-transform duration-150 ease-brand hover:-translate-y-0.5
                             has-[:focus-visible]:shadow-[0_0_0_3px_var(--pink-100)]
                             motion-reduce:hover:translate-y-0"
