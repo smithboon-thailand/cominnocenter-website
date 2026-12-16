@@ -45,7 +45,7 @@ export default function NewsPage() {
             <Link
               key={post.slug}
               href={`/news/${post.slug}`}
-              className="group rounded-2xl border border-neutral-200 overflow-hidden bg-white hover:shadow-lg transition-shadow duration-300"
+              className="paper-card group rounded-2xl border border-neutral-200 overflow-hidden bg-white hover:shadow-lg transition-shadow duration-300"
             >
               <div className="relative h-52 overflow-hidden">
                 <Image

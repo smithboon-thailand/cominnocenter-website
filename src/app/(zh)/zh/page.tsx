@@ -178,7 +178,7 @@ export default function ChineseHomePage() {
         </div>
         <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {expertiseItems.map((item) => (
-            <div key={item.number} className="overflow-hidden rounded-lg border border-ink-300 bg-white">
+            <div key={item.number} className="paper-card overflow-hidden rounded-lg border border-ink-300 bg-white">
               <div className="relative aspect-[4/3] sm:aspect-[16/10]">
                 <Image
                   src={item.image}
@@ -218,7 +218,7 @@ export default function ChineseHomePage() {
               <Link
                 key={person.slug}
                 href={`/zh/about#${person.slug}`}
-                className="group overflow-hidden rounded-lg border border-ink-300 bg-white transition-all duration-150 ease-brand hover:-translate-y-0.5 hover:border-ink-500 hover:shadow-sm focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
+                className="paper-card group overflow-hidden rounded-lg border border-ink-300 bg-white transition-all duration-150 ease-brand hover:-translate-y-0.5 hover:border-ink-500 hover:shadow-sm focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]"
               >
                 <div className="relative aspect-[4/5] overflow-hidden bg-ink-100">
                   <Image

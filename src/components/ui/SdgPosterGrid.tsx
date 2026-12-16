@@ -123,7 +123,7 @@ export default function SdgPosterGrid({ locale = "th" }: SdgPosterGridProps) {
               id={`sdg-${id}`}
               href={`${t.collaboratePath}?ref=sdg-${id}`}
               aria-label={`${sdgAria(id, locale)} — ${status}`}
-              className="sdg-tile group flex scroll-mt-28 flex-col overflow-hidden rounded-lg border border-ink-300 bg-white
+              className="paper-card sdg-tile group flex scroll-mt-28 flex-col overflow-hidden rounded-lg border border-ink-300 bg-white
                 transition-transform duration-150 ease-brand hover:-translate-y-0.5
                 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]
                 motion-reduce:hover:translate-y-0"
@@ -143,7 +143,7 @@ export default function SdgPosterGrid({ locale = "th" }: SdgPosterGridProps) {
           <div
             key={id}
             id={`sdg-${id}`}
-            className="sdg-tile flex scroll-mt-28 flex-col overflow-hidden rounded-lg border border-ink-300 bg-white
+            className="paper-card sdg-tile flex scroll-mt-28 flex-col overflow-hidden rounded-lg border border-ink-300 bg-white
               transition-transform duration-150 ease-brand hover:-translate-y-0.5
               has-[:focus-visible]:shadow-[0_0_0_3px_var(--pink-100)]
               motion-reduce:hover:translate-y-0"

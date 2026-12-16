@@ -43,7 +43,7 @@ export default function ProjectCard({
     <Link
       href={href}
       style={{ "--card-sdg": pure } as React.CSSProperties}
-      className="group block overflow-hidden rounded-lg border border-ink-300 bg-white
+      className="paper-card group block overflow-hidden rounded-lg border border-ink-300 bg-white
         transition-[border-color,transform] duration-150 ease-brand
         hover:-translate-y-0.5 hover:border-[var(--card-sdg)]
         focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]

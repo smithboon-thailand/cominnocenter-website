@@ -51,7 +51,7 @@ export default function EnglishCollaboratePage() {
       <section className="mx-auto max-w-7xl px-6 pb-16">
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
           {collaborationWays.map((item) => (
-            <div key={item.title} className="rounded-lg border border-ink-300 bg-white p-6">
+            <div key={item.title} className="paper-card rounded-lg border border-ink-300 bg-white p-6">
               <h2 className="text-h3-m md:text-h3 text-ink-900">{item.title}</h2>
               <p className="mt-2 text-[15px] leading-[1.6] text-ink-700">{item.description}</p>
             </div>

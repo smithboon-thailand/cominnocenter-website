@@ -114,7 +114,7 @@ function MemberCard({ person, locale }: { person: TeamMember; locale: Locale }) 
     (person.nameEn.split(" ").filter(Boolean).slice(-1)[0] || "R").charAt(0).toUpperCase();
 
   return (
-    <div className="h-full overflow-hidden rounded-lg border border-ink-300 bg-white">
+    <div className="paper-card h-full overflow-hidden rounded-lg border border-ink-300 bg-white">
       <div className="relative aspect-[4/5] bg-ink-100">
         {person.image ? (
           <Image

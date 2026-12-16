@@ -121,7 +121,7 @@ export default function ProjectFooterNav({ slug, locale = "th" }: ProjectFooterN
             <Link
               key={key}
               href={`${t.impactPath}/${project.slug}`}
-              className={`group flex max-w-sm flex-col gap-1 rounded-lg border border-ink-300 bg-white p-4
+              className={`paper-card group flex max-w-sm flex-col gap-1 rounded-lg border border-ink-300 bg-white p-4
                 transition-colors duration-150 ease-brand hover:border-ink-500
                 focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_var(--pink-100)]
                 ${key === "next" ? "sm:items-end sm:text-right" : ""}`}

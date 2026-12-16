@@ -113,7 +113,7 @@ export function InsightListPage({ locale }: { locale: FullLocale }) {
                 <Link
                   key={post.slug}
                   href={`${t.base}/${post.slug}`}
-                  className="group rounded-2xl border border-neutral-200 overflow-hidden bg-white hover:shadow-lg transition-shadow duration-300"
+                  className="paper-card group rounded-2xl border border-neutral-200 overflow-hidden bg-white hover:shadow-lg transition-shadow duration-300"
                 >
                   {post.cover && (
                     <ResponsiveArtwork
