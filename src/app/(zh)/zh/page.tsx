@@ -1,3 +1,4 @@
+import ChulaAffiliation from "@/components/ui/ChulaAffiliation";
 import Image from "next/image";
 import HeroArtwork from "@/components/effects/HeroArtwork";
 import HeroDepth from "@/components/effects/HeroDepth";
@@ -81,9 +82,7 @@ export default function ChineseHomePage() {
         {/* เศษกระดาษพับลอยคนละระยะหน้าภาพ hero — ขยับตามเมาส์/การเลื่อนเฉพาะเครื่องที่ไหว */}
         <HeroDepth className="absolute inset-x-0 bottom-0 h-[340px] md:inset-0 md:h-auto" />
         <div className="relative mx-auto max-w-7xl px-6 pb-60 pt-14 md:py-32">
-        <p className="mb-4 text-[13px] font-medium leading-[1.4] tracking-[0.12em] text-pink-500">
-          朱拉隆功大学传播艺术学院
-        </p>
+        <ChulaAffiliation locale="zh" variant="kicker" className="mb-4" />
         <DisplayHeading primary="传播创新" secondary="助力可持续的生活质量" />
         <p className="mt-6 max-w-prose text-[17px] leading-[1.7] text-ink-700">
           一个把传播学研究转化为切实改变人们生活的实用工具的卓越中心。每个项目都可衡量，并与联合国可持续发展目标相衔接。

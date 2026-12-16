@@ -1,3 +1,4 @@
+import ChulaAffiliation from "@/components/ui/ChulaAffiliation";
 import Image from "next/image";
 import HeroArtwork from "@/components/effects/HeroArtwork";
 import HeroDepth from "@/components/effects/HeroDepth";
@@ -91,9 +92,7 @@ export default function HomePage() {
         {/* เศษกระดาษพับลอยคนละระยะหน้าภาพ hero — ขยับตามเมาส์/การเลื่อนเฉพาะเครื่องที่ไหว */}
         <HeroDepth className="absolute inset-x-0 bottom-0 h-[340px] md:inset-0 md:h-auto" />
         <div className="relative mx-auto max-w-7xl px-6 pb-60 pt-14 md:py-32">
-        <p className="mb-4 text-[13px] font-medium leading-[1.4] tracking-[0.12em] text-pink-500">
-          คณะนิเทศศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย
-        </p>
+        <ChulaAffiliation locale="th" variant="kicker" className="mb-4" />
         <DisplayHeading
           primary="นวัตกรรมการสื่อสาร"
           secondary="เพื่อคุณภาพชีวิตที่ยั่งยืน"

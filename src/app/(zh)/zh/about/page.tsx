@@ -1,3 +1,4 @@
+import ChulaAffiliation from "@/components/ui/ChulaAffiliation";
 import MobileCollapse from "@/components/ui/MobileCollapse";
 import Image from "next/image";
 import Link from "next/link";
@@ -114,6 +115,7 @@ export default function ChineseAboutPage() {
                 我们通过研究、工具开发、培训与合作网络，与政府、企业和公民社会携手，让传播创新切实惠及泰国社会与本地区。
               </p>
             </div>
+            <ChulaAffiliation locale="zh" className="mt-8 border-t border-ink-300 pt-6" />
           </Reveal>
           <Reveal delay={stagger(1)} className="rounded-lg border border-ink-300 bg-white p-8 md:p-10">
             <h3 className="text-h3-m md:text-h3 text-ink-900">愿景</h3>

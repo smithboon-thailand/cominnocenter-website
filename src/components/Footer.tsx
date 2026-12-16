@@ -1,3 +1,4 @@
+import ChulaAffiliation from "@/components/ui/ChulaAffiliation";
 import Image from "next/image";
 import NewsletterForm from "./NewsletterForm";
 import CookieSettingsButton from "./analytics/CookieSettingsButton";
@@ -62,6 +63,7 @@ export default function Footer({ locale = "th" }: FooterProps) {
               className="h-12 w-auto object-contain brightness-0 invert opacity-90"
             />
             <p className="mt-4 text-sm max-w-xs leading-relaxed">{t.blurb}</p>
+            <ChulaAffiliation locale={locale} variant="plate" className="mt-6" />
           </div>
 
           <div className="text-sm">
