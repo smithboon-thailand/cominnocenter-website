@@ -419,3 +419,18 @@ html.vt-active main { animation: none; }
     }
   }
 }
+
+/* ── แผนที่เครือข่ายความร่วมมือ (/impact) ──
+   เส้นด้ายเปลี่ยนสีแบบนุ่ม และเส้นที่ถูกเลือก "วาดตัวเอง" จากซ้ายไปขวา
+   ผู้ที่ตั้งลดการเคลื่อนไหวจะเห็นเส้นเปลี่ยนสีทันทีโดยไม่มีการวาด */
+.connection-edge { transition: opacity 0.25s ease, stroke 0.25s ease; }
+@media (prefers-reduced-motion: no-preference) {
+  .connection-edge-on {
+    stroke-dasharray: 1;
+    animation: connection-draw 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+}
+@keyframes connection-draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
