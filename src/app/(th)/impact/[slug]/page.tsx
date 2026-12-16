@@ -132,6 +132,7 @@ export default async function CaseStudyPage({ params }: Props) {
             alt={project.alt}
             sizes="(max-width: 1280px) calc(100vw - 48px), 1232px"
             priority
+            variant="hero"
             className="scroll-settle"
           />
         </div>

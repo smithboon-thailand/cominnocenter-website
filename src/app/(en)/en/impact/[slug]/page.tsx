@@ -124,6 +124,7 @@ export default async function EnglishCaseStudyPage({ params }: Props) {
             alt={`${project.titleEn} — project cover photo`}
             sizes="(max-width: 1280px) calc(100vw - 48px), 1232px"
             priority
+            variant="hero"
             className="scroll-settle"
           />
         </div>

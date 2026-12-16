@@ -24,12 +24,26 @@ export function thumbSrcSet(src: string): string | undefined {
   return `${src.slice(0, -".webp".length)}-800.webp 800w, ${src} 1600w`;
 }
 
+/**
+ * srcset ของภาพหัวหน้ารายละเอียดโครงการ — ไฟล์ที่**ครอปเป็น 21:9 ไว้แล้ว** (`-hero-800/1200/1600.webp`)
+ *
+ * ช่องภาพหัวเป็นแถบกว้างเตี้ย (21:9 บนมือถือ · 2.4:1 บนจอใหญ่) แต่ไฟล์ปกส่วนใหญ่เป็น 4:3 หรือ 3:2
+ * เดิมเบราว์เซอร์โหลดทั้งใบแล้วครอปทิ้งเกือบครึ่ง ไฟล์ชุดนี้ครอปกึ่งกลางแบบเดียวกับ `object-cover`
+ * ภาพที่เห็นจึงเหมือนเดิม แต่ไฟล์เล็กลง · ปกใหม่ต้องสร้างสามไฟล์นี้ด้วย (`check:images` ฟ้องถ้าขาด)
+ */
+export function heroSrcSet(src: string): string | undefined {
+  if (!src.startsWith("/images/projects/") || !src.endsWith(".webp")) return undefined;
+  const base = src.slice(0, -".webp".length);
+  return `${base}-hero-800.webp 800w, ${base}-hero-1200.webp 1200w, ${base}-hero-1600.webp 1600w`;
+}
+
 export default function ProjectCover({
   src,
   alt,
   sizes,
   priority = false,
   className = "",
+  variant = "cover",
 }: {
   src: string;
   alt: string;
@@ -38,12 +52,14 @@ export default function ProjectCover({
   /** เปิดเมื่อภาพอยู่เหนือเส้นพับ */
   priority?: boolean;
   className?: string;
+  /** "hero" = ใช้ไฟล์ที่ครอป 21:9 ไว้แล้ว สำหรับภาพหัวหน้ารายละเอียด */
+  variant?: "cover" | "hero";
 }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
       src={src}
-      srcSet={coverSrcSet(src)}
+      srcSet={variant === "hero" ? heroSrcSet(src) : coverSrcSet(src)}
       sizes={sizes}
       alt={alt}
       loading={priority ? "eager" : "lazy"}
