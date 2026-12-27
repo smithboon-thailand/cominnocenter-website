@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Button from "@/components/ui/Button";
 import JsonLd from "@/components/seo/JsonLd";
+import PaperSdg from "@/components/research/PaperSdg";
 import PaperSummaryBody, { plainText } from "@/components/research/PaperSummaryBody";
 import CitationTool from "@/components/research/CitationTool";
 import PaperVideo from "@/components/research/PaperVideo";
@@ -205,6 +206,9 @@ export default async function PaperSummaryPageEn({ params }: Props) {
               ) : null}
             </div>
           </div>
+
+          <PaperSdg slug={summary.slug} locale="en" />
+
 
           <PaperSummaryBody copy={summary.en} locale="en" kind={summary.kind} />
 
